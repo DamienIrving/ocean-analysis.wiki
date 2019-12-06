@@ -1,0 +1,106 @@
+### Title ideas 
+
+Ocean freshwater budget changes under different external forcing...
+
+### Intro
+
+Levang2015: The water cycle is made up of all transports and fluxes of freshwater, and therefore “intensification” of the water cycle is generally used to describe, in addition to globally increased atmospheric moisture (W), an increase in total precipitation and evaporation, amplification of the existing E − P pattern, and enhanced atmospheric vapor transport Q.
+
+Levang2015: Several caveats should be noted regarding the representation of the water cycle in GCMs. First, although model resolution has improved in recent generations, current grid sizes still require significant topographical smoothing. Therefore, steep mountain ranges such as the Andes are represented with reduced peak heights, and narrow oceanic throughflows like the Bering Strait and Strait of Gibraltar have greatly simplified geometry. A modeling study by Schmittner et al. (2011) demonstrated that alterations to global topography can substantially change water vapor fluxes, ocean circulation, and the climate system as a whole. The highest South American peak in models presented here ranges from 3916 to 4591 m, while the Andes reach an actual height of 6962 m. This discrepancy may result in excess moisture transport across ranges such as the Andes, as discussed by Richter and Xie (2010). To combat these problems, modelers sometimes enhance orography at the expense of increasing the mean height of continents, resulting in a dry bias of atmospheric vapor content over land (Gaffen et al. 1997). In general, however, GCMs display a slightly overactive water cycle, with greater total precipitation and greater rainfall frequency than observations (Stephens et al. 2010; Tian et al. 2013; Demory et al. 2014). Nearly all current GCMs have well-documented issues with simulating tropical precipitation dynamics, particularly in the Pacific Ocean (Lin 2007; Pincus et al. 2008; Collins et al. 2011; Brown et al. 2013; Flato et al. 2013; Li and Xie 2014). A set of connected biases combine to produce an excessive cold tongue in the eastern Pacific, overly strong low-level trade winds, and an unrealistic double ITCZ flanking the equatorial Pacific (Lin 2007; Hwang and Frierson 2013).
+
+From Sobel2019: Our analysis (of tropical cyclone potential intensity, PI) is closely related to recent studies of the global hydrological cycle. Greenhouse gas warming accelerates Earth’s hydrologic cycle — increasing the rates of surface evaporation and precipitation — and aerosol cooling decelerates it. As in the case of PI, aerosols are about 2–3 times as effective in changing the hydrologic cycle per degree surface temperature change than are greenhouse gases (e.g., Feichter and Roeckner 2004; Liepert and Previdi 2009); this is relevant, for example, to proposed solar radiation management schemes for “geoengineering” (e.g., Bala et al. 2008). Some understanding of this difference has been gained by separating changes in the global energy budget into “fast” or “temperature-independent” and “slow” or “temperature-dependent” components (e.g., Andrews et al. 2009; O’Gorman et al. 2012; Samset et al. 2016). The temperature-independent radiative effect of a given forcing agent at the top of the atmosphere (TOA), or at the surface, is the change in the TOA or surface radiative flux that would occur in the absence of any changes in the global mean surface temperature. In practice, the temperature-independent effect is often estimated as the change that occurs at the very beginning of a simulation in which the radiative forcing agent is switched on abruptly [e.g., using a “Gregory-type” approach (Gregory et al. 2004)], or by running a simulation in which the forcing agent is introduced and SSTs are held fixed. The temperature-dependent effect can be estimated as the change in radiative flux at equilibrium (or some other intermediate state in which there has been a finite temperature change) minus the temperature-independent effect. The temperature-dependent effect depends not only on surface temperature, but also on state variables related to it such as atmospheric temperature and water vapor. These influence TOA and surface radiation through feedbacks that have been extensively defined and documented in the literature, such as the water vapor feedback and lapse rate feedback. Studies with single forcings (e.g., Andrews et al. 2009; Previdi 2010; O’Gorman et al. 2012) show that these temperature-dependent feedbacks are similar for different radiative forcings. The temperature-independent effects of shortwave and longwave forcings, on the other hand, are different, and these differences lead to the differences in the hydrologic cycle response.
+
+The different effects of shortwave and longwave forcings on the global hydrologic cycle can be understood either from the point of view of the tropospheric heat budget or the surface energy budget. In the global mean, over any time scale of interest for climate studies, the tropospheric heat budget requires that the vertically integrated radiative cooling of the atmosphere be balanced by the sum of latent heating due to water condensation and surface sensible heat flux. To the extent that sensible heat flux is small, then, the radiative cooling closely constrains precipitation (Allen and Ingram 2002).
+
+The surface energy budget, on the other hand, requires that the sum of surface latent and sensible heat fluxes balance net surface radiation, after accounting for ocean heat transport and storage. In the global mean, the surface energy budget constrains precipitation as well, since precipitation and surface evaporation must balance on climatically relevant time scales. The relationship between the surface turbulent fluxes and potential intensity, on the other hand, is local. While our analysis bears considerable similarity to those in the hydrologic cycle literature, it differs in our focus on the tropics, and in particular on individual hemispheres of the tropics during the seasons in which TCs are most active. This local focus is facilitated by our use of the surface energy budget rather than the global heat budget. Particularly when considering only a single hemisphere and season at a time within the tropics as we do, we anticipate that the energy transports due to the Hadley cell and extratropical eddies would make it challenging to interpret PI in terms of the atmospheric heat budget. The surface energy balance, though also not without complications (in this case due to ocean heat transport, as will be seen below), appears to us more straightforward. In any case, the local analysis yields results that are quantitatively, and in some respects even qualitatively different from those in the global mean. To illustrate this, we conclude our study with a direct comparison of tropical seasonal results with global annual mean results obtained using an analysis approach that is otherwise—that is, in all ways besides the averaging domain—identical to that used for the tropical results.
+
+Me: Not sure if there are any papers looking at interhemispheric differences in water cycle response??? Given the high hydrological sensitivity to aerosols, you'd think there would be pronounced hemispheric differences...
+
+
+#### Previous analysis of changes to freshwater fluxes in CMIP5 models
+
+\cite{Levang2015} provides a detailed analysis of water cycle change under the RCP8.5 experiment.
+- They make sure the atmospheric budget doesn't drift (by only using models cleared by Liepert2013) but don't consider ocean drfit at all
+  (That's possibly fine - I should check - for such strong forcing but wouldn't be for the historical period.)
+- They use 6 hourly atmospheric data to calculate the atmospheric transports 
+  - (The computational expense restricted the size of their ensemble.)
+  - Atmospheric vapor transport Q can be separated into mean and eddy components via Reynolds decomposition (i.e. Qbar and Qdash)
+    With respect to zonal transport, Qdash is small in the tropics but is pretty much equal in size to Qbar in the mid latitudes. 
+    To fully capture the meridional transport then, the data used for this calculation must be sampled at higher resolution
+    than typical time scales of synoptic weather systems. In this study, 6-hourly model outputs have been used.
+- They use the wfo data to infer the ocean transports (i.e. they don't use the vo or uo data) for climatologies of different timeseries (i.e. assume no change in so / ocean freshwater redistribution)
+- They use a bunch of different obs/reanalysis products to get an observational estimate for P, E and R (and from that infer ocean transport)
+- "Integrated over each basin, the Atlantic becomes 0.20 Sv more evaporative, the Pacific 0.16 Sv more precipitative, the Indian Ocean 0.08 Sv more evaporative, and the Arctic Ocean 0.05 Sv more precipitative."
+
+
+### Data
+
+#### Water flux into sea water (wfo)
+
+This variable represents the net freshwater flux at the ocean surface.
+In other words, it is ("probably" - direct quote from CMIP5 docs) the sum of:
+* pr: rainfall flux
+* prsn: snowfall flux
+* evs: water evaporation flux
+* friver: water flux into seawater from rivers
+* ficeberg: water flux into seawater from ice bergs
+* fsitherm: water flux into sea water due to sea ice thermodynamics
+
+All of these are second priority variables (as is wfo) except for fsitherm (first priority),
+which means if wfo isn't archived there's not much chance all the components are.
+Also, most models that do archive wfo don't archive all the components,
+but you could probably get a good picture just from pr, evs and friver.
+
+### My approach
+
+A key advance from my excess energy paper is that by using the netTOA, ocean surface heat flux and OHC data,
+you can infer anomalous heat transports rather than having to calculate them directly
+(which is computationally expensive due to the hourly timescales involved and
+also many models don't archive all the required variables).
+The restriction associated with this approach is that you have to span the entire globe
+because the inference is a cumulative calculation from north to south (for a zonal integral)
+or east to west (for a meridional integral). 
+
+For the freshwater change budget,
+we have the freshwater flux into sea water (wfo) and can infer the change in ocean freshwater content
+from the ocean salinity data (so). This allows us to infer the anomalous freshwater transport in the ocean.
+
+The changes in ocean freshwater content at any given latitude look relatively small
+compared to the cumulative change in surface freshwater flux.
+It might therefore seem reasonable to simply assume that there is no freshwater reorganisation in the ocean.
+However, if you do this by setting the zonally integrated change in salinity to zero everywhere (for instance)
+- which means calculating the cumulative sum of the cumulative change in surface freshwater flux from south to north -
+then the curve you get deviates from the true value (i.e. the ocean reorganisation matters).
+
+In order to capture the freshwater reorganisation outside of the ocean (i.e. atmosphere, soil, land ice, land snow, sea ice)
+you'd need a whole bunch of variables: 
+    prw: atmosphere_water_vapour_content (water vapour path; Amon)
+    clwvi: atmosphere_cloud_condensed_water_content (mass of condensed (liquid + ice) water in the column; Amon)
+    mrso: soil_moisture_content (total soil moisture content; Lmon)
+    lwsnl: liquid_water_content_of_snow_layer (LImon)
+    pflw: liquid_water_content_of_permafrost_layer (LImon)
+    sim: sea_ice_and_surface_snow_amount (OImon)
+    more ???
+
+Not all of these are archived.
+
+I'm not sure how realistic it would be to assume the freshwater reorganisation outside of the ocean
+is zero everywhere.
+
+Do I need to look at budget closure as well as drift? (Like Liepert 2012, 2013)
+
+The meridional sum plots didn't work that well - better to look at whole basins like Levang.
+
+
+### Analysis
+
+Use Sverdrup units (10^6 m3 s-1) for climatology flux plots? (Instead of an average annual accumulation.)
+
+He2019 (in the context of ocean heat transport) look at the transport inferred from surface fluxes alone (OHT_FX),
+from inhomogenous heat storage alone (OHT_HC) and the true advective flux (OHT_VT) which takes into account both.
+I could use a similar language. (They make a big deal out of the fact that there's a big difference between OHT_FX and OHT_VT.)
+
+
+### Random notes
+
+There's now a better reference for size of aerosol forcing: [Bellouin2019](https://onlinelibrary.wiley.com/doi/abs/10.1029/2019RG000660)
