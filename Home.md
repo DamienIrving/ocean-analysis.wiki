@@ -25,7 +25,7 @@ Jan is leading this paper and I'm providing the model data. It will define a bun
 Irving, Hobbs et al (in prep). A mass and energy conservation analysis of ocean drift in the CMIP6 global coupled models. Journal of Climate.
 
 
-### Paper 4: Global water cycle response to GHG and AA forcing
+### [Paper 4](wiki/paper-notes:-water-cycle): Global water cycle response to GHG and AA forcing
 
 I'm leading this paper.
 
