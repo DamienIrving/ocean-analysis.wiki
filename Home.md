@@ -39,4 +39,5 @@ Could consider fidelity compared to observations, single forcing, variability
 
 This will involve running ACCESS-OM2.
 
+[Pathways paper notes](wiki/paper-notes:-pathways)
 
