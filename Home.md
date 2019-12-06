@@ -39,3 +39,7 @@ Could consider fidelity compared to observations, single forcing, variability
 
 This will involve running ACCESS-OM2.
 
+### Other interesting things we could look at...
+
+Fig 13.4a of AR5. Some models have no thermal expansion over 20th century... 
+- Are the differences in thermal expansion due to aerosol forcing or climate sensitivity?
