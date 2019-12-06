@@ -104,3 +104,5 @@ I could use a similar language. (They make a big deal out of the fact that there
 ### Random notes
 
 There's now a better reference for size of aerosol forcing: [Bellouin2019](https://onlinelibrary.wiley.com/doi/abs/10.1029/2019RG000660)
+
+In Chris Bladwell's analysis of the climatological water cycle, essentially all the ITCZ freshwater is transported south. (I think my accumulated freshwater flux analysis might show something similar. We get used to looking at the zonal mean P-E - which is hemispherically very symmetrical - but don't account for the fact that the surface area of the southern mid-latitudes is much larger than the northern.) 
