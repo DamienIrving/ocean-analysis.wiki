@@ -1,5 +1,4 @@
-Fig 13.4a of AR5. Some models have no thermal expansion over 20th century... 
-- Are the differences in thermal expansion due to aerosol forcing or climate sensitivity?
+In fig 13.4a of AR5, some models have no thermal expansion over 20th century. Are the differences in thermal expansion due to aerosol forcing or climate sensitivity?
 
 _Problem_: Huge spread in zostoga spatial pattern among models.  
 _Question_: Do we know why? (Is there a water mass answer we should come up with?)  
