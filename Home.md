@@ -20,7 +20,7 @@ Irving D, Wijffels S, Church JA (2019). Anthropogenic aerosols, greenhouse gases
 Jan is leading this paper and I'm providing the model data. It will define a bunch of useful metrics we can use in future papers. (i.e. metrics that the models do a decent job representing when compared to observations)
 
 
-### Paper 3: Drift
+### [Paper 3](wiki/paper-notes:-drift): Drift
 
 Irving, Hobbs et al (in prep). A mass and energy conservation analysis of ocean drift in the CMIP6 global coupled models. Journal of Climate.
 
