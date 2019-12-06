@@ -35,9 +35,7 @@ I'm leading this paper.
 Could consider fidelity compared to observations, single forcing, variability
 
 
-### Paper 6: Energy and water cycle anomaly pathways
+### [Paper 6](wiki/paper-notes:-pathways): Energy and water cycle anomaly pathways
 
 This will involve running ACCESS-OM2.
-
-[Pathways paper notes](wiki/paper-notes:-pathways)
 
