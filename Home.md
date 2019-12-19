@@ -10,15 +10,14 @@ To tackle this question, we need:
 (I'm supposed to look at variability in water masses too.)
 
 
-### Paper 1: Global energy cycle response to GHG and AA forcing
+> ### Paper 1: Global energy cycle response to GHG and AA forcing
+>
+>Irving D, Wijffels S, Church JA (2019). Anthropogenic aerosols, greenhouse gases and the uptake, transport and storage of excess heat in the climate system. Geophysical Research Letters. 46(9), 4894-4903. doi:10.1029/2019GL082015
 
-Irving D, Wijffels S, Church JA (2019). Anthropogenic aerosols, greenhouse gases and the uptake, transport and storage of excess heat in the climate system. Geophysical Research Letters. 46(9), 4894-4903. doi:10.1029/2019GL082015
 
+### Paper 2: Observed water mass changes with comparison to models
 
-### Paper 2: Observed water mass changes with brief comparison to models
-
-Jan is leading this paper and I'm providing the model data. It will define a bunch of useful metrics we can use in future papers. (i.e. metrics that the models do a decent job representing when compared to observations)
-
+Jan is leading a paper looking at observed water mass changes. As part of this paper (or a Part 2 paper) we'll look at how the models (i.e. historical experiment and perhaps HighResMIP) compare. This work will define a bunch of useful metrics that we can use in future papers. 
 
 ### [Paper 3](wiki/paper-notes:-drift): Drift
 
