@@ -15,13 +15,9 @@ To tackle this question, we need:
 >Irving D, Wijffels S, Church JA (2019). Anthropogenic aerosols, greenhouse gases and the uptake, transport and storage of excess heat in the climate system. Geophysical Research Letters. 46(9), 4894-4903. doi:10.1029/2019GL082015
 
 
-### Paper/s 2: Water mass changes in observations and CMIP6 models
+### [Paper/s 2](wiki/paper-notes:-water-masses): Water mass changes in observations and CMIP6 models
 
-Jan is leading a paper looking at observed water mass changes. As part of this paper (or as a Part 2 paper) we'll look at how the models compare. We could consider:
-* model fidelity compared to observed mean state 
-* modeled trends (in historical and perhaps HighResMIP experiments) versus observed trends
-* influence of different forcings (DAMIP, SSPs) 
-* water mass variability
+Jan is leading a paper looking at observed water mass changes. As part of this paper (or as a Part 2 paper) we'll look at how the models compare.
 
 ### [Paper 3](wiki/paper-notes:-drift): Drift
 
