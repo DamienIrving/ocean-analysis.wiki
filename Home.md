@@ -15,25 +15,22 @@ To tackle this question, we need:
 >Irving D, Wijffels S, Church JA (2019). Anthropogenic aerosols, greenhouse gases and the uptake, transport and storage of excess heat in the climate system. Geophysical Research Letters. 46(9), 4894-4903. doi:10.1029/2019GL082015
 
 
-### Paper 2: Observed water mass changes with comparison to models
+### Paper/s 2: Water mass changes in observations and CMIP6 models
 
-Jan is leading a paper looking at observed water mass changes. As part of this paper (or a Part 2 paper) we'll look at how the models (i.e. historical experiment and perhaps HighResMIP) compare. This work will define a bunch of useful metrics that we can use in future papers. 
+Jan is leading a paper looking at observed water mass changes. As part of this paper (or as a Part 2 paper) we'll look at how the models compare. We could consider:
+* model fidelity compared to observed mean state 
+* modeled trends (in historical and perhaps HighResMIP experiments) versus observed trends
+* influence of different forcings (DAMIP, SSPs) 
+* water mass variability
 
 ### [Paper 3](wiki/paper-notes:-drift): Drift
 
 Irving, Hobbs et al (in prep). A mass and energy conservation analysis of ocean drift in the CMIP6 global coupled models. Journal of Climate.
 
-
 ### [Paper 4](wiki/paper-notes:-water-cycle): Global water cycle response to GHG and AA forcing
 
 I'm leading this paper.
 
-
-### Paper 5: Water masses in the CMIP models
-
-Could consider fidelity compared to observations, single forcing, variability
-
-
-### [Paper 6](wiki/paper-notes:-pathways): Energy and water cycle anomaly pathways
+### [Paper 5](wiki/paper-notes:-pathways): Energy and water cycle anomaly pathways
 
 This will involve running ACCESS-OM2.
