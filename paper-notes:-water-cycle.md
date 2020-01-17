@@ -26,11 +26,13 @@ The surface energy budget, on the other hand, requires that the sum of surface l
 
 Me: Not sure if there are any papers looking at interhemispheric differences in water cycle response??? Given the high hydrological sensitivity to aerosols, you'd think there would be pronounced hemispheric differences...
 
-##### General notes on AA versus GHG forcing
+##### General notes on AA versus GHG forcing from AMS 2020
 
-From AMS 2020: Seems like Venkatachalam Ramaswamy is an authority on this topic.
+Venkatachalam Ramaswamy is an authority on this topic
 - He mentioned that the aerosol effect on global rainfall rivals that of GHGs, unlike surface temperature (where GHGs have a bigger influence)
-- README: Persad et al 2018 looks at why GHG and AA forcing are so similar.
+- README: Persad et al 2018 looks at why GHG and AA forcing are so similar
+
+Allen2019 talks about the fact that the total aerosol burden actually go up in GHG runs. Aerosol removal from the atmosphere depends on rainfall frequency (which is decreasing), not intensity (which is increasing). Allen (at AMS) estimated that it might offset ~10% of the effect of GHGs (i.e. non-trivial but not huge).
 
 
 ##### Previous analysis of changes to freshwater fluxes in CMIP5 models
