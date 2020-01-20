@@ -109,6 +109,9 @@ Do I need to look at budget closure as well as drift? (Like Liepert 2012, 2013)
 
 The meridional sum plots didn't work that well - better to look at whole basins like Levang.
 
+### Questions to answer
+
+Look at correlations between E-P over the ocean and E-P over land. i.e. how strong is the correspondence between an amplification of the water cycle as measured by ocean salinity and changes in net water availability as felt by the terrestrial sphere.
 
 ### Analysis
 
