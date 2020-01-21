@@ -111,8 +111,8 @@ The meridional sum plots didn't work that well - better to look at whole basins 
 
 ### Questions to answer
 
-Look at correlations between E-P over the ocean and E-P over land. i.e. how strong is the correspondence between an amplification of the water cycle as measured by ocean salinity and changes in net water availability as felt by the terrestrial sphere.
-
+We might want to distinguish between changes in P-E over land and ocean? In terms of the background here, Michael Roderick from ANU had [a letter](https://science.sciencemag.org/content/336/6086/1230.2) published in response to Paul Durack’s Science paper which said “we need to stop the simple extrapolation of results from ocean studies to the land and vice versa.” A couple of years later he published a general framework for understanding the response of the water cycle to global warming over land and ocean ([Roderick et al 2014](https://www.hydrol-earth-syst-sci.net/18/1575/2014/)) and there’s also another relatively highly cited paper on the same topic ([Byrne & O'Gorman, 2015](https://journals.ametsoc.org/doi/full/10.1175/JCLI-D-15-0369.1)).
+ 
 ### Analysis
 
 Use Sverdrup units (10^6 m3 s-1) for climatology flux plots? (Instead of an average annual accumulation.)
