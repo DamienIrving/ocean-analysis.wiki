@@ -26,6 +26,10 @@ The surface energy budget, on the other hand, requires that the sum of surface l
 
 Me: Not sure if there are any papers looking at interhemispheric differences in water cycle response??? Given the high hydrological sensitivity to aerosols, you'd think there would be pronounced hemispheric differences...
 
+##### How do salinity anomalies get moved around?
+
+[Levang and Schmidt (2020). Intergyre Salt Transport in the Climate Warming Response. Journal of Climate.](https://journals.ametsoc.org/doi/abs/10.1175/JPO-D-19-0166.1)
+
 ##### General notes on AA versus GHG forcing from AMS 2020
 
 Venkatachalam Ramaswamy is an authority on this topic
