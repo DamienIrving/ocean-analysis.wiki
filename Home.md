@@ -14,14 +14,13 @@ To tackle this question, we need:
 >
 >Irving D, Wijffels S, Church JA (2019). Anthropogenic aerosols, greenhouse gases and the uptake, transport and storage of excess heat in the climate system. Geophysical Research Letters. 46(9), 4894-4903. doi:10.1029/2019GL082015
 
+### [Paper 2](wiki/paper-notes:-drift): Drift
 
-### [Paper/s 2](wiki/paper-notes:-water-masses): Water mass changes in observations and CMIP6 models
+Irving D, Hobbs W, Church J, Zika J (in prep). A mass and energy conservation analysis of ocean drift in the CMIP6 global coupled models. Journal of Climate.
+
+### [Paper/s 3](wiki/paper-notes:-water-masses): Water mass changes in observations and CMIP6 models
 
 Jan is leading a paper looking at observed water mass changes. As part of this paper (or as a Part 2 paper) we'll look at how the models compare.
-
-### [Paper 3](wiki/paper-notes:-drift): Drift
-
-Irving, Hobbs et al (in prep). A mass and energy conservation analysis of ocean drift in the CMIP6 global coupled models. Journal of Climate.
 
 ### [Paper 4](wiki/paper-notes:-water-cycle): Global water cycle response to GHG and AA forcing
 
