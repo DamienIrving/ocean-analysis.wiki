@@ -130,6 +130,31 @@ The other (relatively rare) model type in the CMIP ensemble is non-Boussinesq oc
 
 ##### Leakage
 
+My thoughts...
+
+Why don’t the energy and mass budgets close? 
+The potential causes are many and varied, but to my mind they fall into two categories.
+
+1. Deficiencies in model coupling, numerical schemes and physical processes
+
+When precipitation forms in the cool upper troposphere in the ACCESS-CM2 model (and presumably other models) and falls onto the relatively warm ocean surface, it is immediately warmed to that surface temperature without the necessary energy actually coming from anywhere. 
+
+Luciarni2011: The inconsistency in the net energy balance of the atmosphere is mainly related to the fact that kinetic energy dissipated by various processes, including viscosity and diffusion, cloud parameterization, and interaction with the boundary layer, is not exactly reinjected in the system as thermal energy. (Becker 2003)
+
+Eden2014: It is common for the dissipation of the (available) potential energy of the turbulent balanced flow in ocean models by an additional mesoscale eddy-driven advection velocity (Gent et al. 1995), the dissipation of resolved kinetic energy by harmonic or biharmonic lateral friction, and the dissipation of energy in bottom boundary layers. For all those processes, the kinetic and potential energy that is dissipated is simply lost instead of being transferred to the relevant connecting dynamical regime or to a different form of energy. On the other hand, at other places and for other parameterizations, this missing energy needs to be artificially created again. The most prominent example is the unaccounted supply of energy that is needed to mix the density in ocean models, but the same holds for almost any other parameterization and dynamical regime. In other words, current ocean models have no complete account on the energy cycle and are thus inconsistent in this way. [Not sure if that means the ocean doesn't conserve heat on the whole and the fake energy is created to exactly balance the missing?]
+
+I’d refer to that as “real” leakage, as opposed “apparent” leakage related to data issues that have nothing to do with deficiencies in the actual model. For instance…
+
+2. Data issues 
+
+Missing diagnostics: e.g. If a model hasn’t saved/archived the upward geothermal heat flux at sea floor (hfgeou), does that mean there is no geothermal heat flux, or they just haven’t uploaded it to the ESGF?
+
+Vague definitions: the document defining the CMIP5 standard output says the water flux into the ocean diagnostic (wfo) should ‘probably’ be the sum of the precipitation flux (pr), snowfall flux (prsn), evaporation flux (evs), river flux (friver) and iceberg flux (ficeberg) diagnostics
+
+Data errors: These are especially important for cumulative totals (e.g. netTOA, surface heat and freshwater fluxes). Bogus values at just a couple of time steps can throw off the cumulative sum (but these are relatively easy to catch – we excluded some models on that basis).
+
+Other random notes:
+
 Run on their own, we would expect the latest state-of-the-art climate models to conserve mass and salt. (Noting that the state-of-the-art models have a free surface instead of rigid lid, which means the are able to incorporate changes in mass through freshwater input.) The ocean model leakage in a coupled setup is therefore likely best interpreted as an "apparent" as opposed to real leakage, due to a mismatch between the reported boundary forcing (i.e. wfo or no variable for salt flux) and the actual boundary forcing. 
 
 Interpretation of energy leakage is a little more complex, as it likely arises from a combination of real \citep{Eden2014} and apparent leakage.
