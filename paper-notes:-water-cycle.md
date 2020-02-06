@@ -113,10 +113,12 @@ Do I need to look at budget closure as well as drift? (Like Liepert 2012, 2013)
 
 The meridional sum plots didn't work that well - better to look at whole basins like Levang.
 
-### Questions to answer
+### Side questions to answer?
 
 We might want to distinguish between changes in P-E over land and ocean? In terms of the background here, Michael Roderick from ANU had [a letter](https://science.sciencemag.org/content/336/6086/1230.2) published in response to Paul Durack’s Science paper which said “we need to stop the simple extrapolation of results from ocean studies to the land and vice versa.” A couple of years later he published a general framework for understanding the response of the water cycle to global warming over land and ocean ([Roderick et al 2014](https://www.hydrol-earth-syst-sci.net/18/1575/2014/)) and there’s also another relatively highly cited paper on the same topic ([Byrne & O'Gorman, 2015](https://journals.ametsoc.org/doi/full/10.1175/JCLI-D-15-0369.1)).
  
+I think we need to relate the ocean surface salinity distribution to the land precipitation distribution (or P-E; but E is so small can probably just to P). I'm not sure that those papers have done that.
+
 ### Analysis
 
 Use Sverdrup units (10^6 m3 s-1) for climatology flux plots? (Instead of an average annual accumulation.)
