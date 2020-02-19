@@ -1,4 +1,4 @@
-![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/cmip6_water_budget.png)
+![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/cmip6_water_budget.svg)
 
 The diagram above is an attempt to map the global mass budget using (monthly timescale) CMIP6 diagnostics
 (see diagnostic definitions below).
