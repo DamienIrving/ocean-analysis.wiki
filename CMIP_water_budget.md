@@ -12,7 +12,7 @@ and thus many/most modeling groups didn't archive them (e.g. mrtws).
 
 It is possible, however, to fully characterize the mass budget of the atmosphere and ocean.
 The residual between the moisture flux out of the atmosphere (pr - evspsbl)
-and into the ocean (wfo)
+and into the ocean (wfo) on decadal and longer timescales
 represents some combination of a change to terrestrial water storage,
 the volume of global ice (in the form of ice sheets, sea ice and icebergs)
 and/or mass leakage within the model.
