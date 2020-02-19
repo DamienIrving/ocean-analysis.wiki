@@ -15,7 +15,7 @@ The residual between the moisture flux out of the atmosphere (pr - evspsbl)
 and into the ocean (wfo) on decadal and longer timescales
 represents some combination of a change to terrestrial water storage,
 the volume of global ice (in the form of ice sheets, sea ice and icebergs)
-and/or mass leakage within the model.
+and/or mass leakage within/between the land and/or ice components of the model.
 A residual much larger than current observed changes in terrestrial water storage
 and the volume of global ice would suggest significant mass leakage. 
 
