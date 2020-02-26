@@ -48,12 +48,13 @@ much larger in magnitude than the drift/change in the mass of the ocean/atmosphe
 * After dedrifting there is typically good closure of the ocean mass budget
 but not the atmosphere.
 
-Looking at the E and P timeseries separately (Figure 3),
-in general they will trend/drift in the same direction as the atmospheric water content,
+Looking at the E and P timeseries separately,
+in general they will trend/drift in the same direction as the atmospheric water content
+(e.g. in Figure 3 all timeseries show an increase over time),
 but the slight offset between E and P accumulates over time,
 hence the budget non-closure.
 
-
+![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/budget_raw_cmip6_ACCESS-CM2_r1i1p1f1_cropped.png)
 
 **Figure 3.** *Individual atmospheric mass budget terms
 for the ACCESS-CM2 pre-industrial control experiment.*
