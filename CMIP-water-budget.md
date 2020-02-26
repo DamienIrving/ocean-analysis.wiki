@@ -35,6 +35,8 @@ and/or mass leakage within/between the land and/or ice components of the model.
 
 **Figure 2.** *Annual-mean, globally integrated energy and mass budget terms
 for the ACCESS-CM2 pre-industrial control experiment.
+The dedrifting is performed by fitting (and then subtracting) a cubic polynomial
+to (from) the corresponding timeseries in the panel above.
 A 10-year running mean has been applied to the timeseries in panel (f).
 If a model is mass/water conserving,
 then the timeseries in panels (b), (c), (e) and (f) should lie on top of one another.* 
