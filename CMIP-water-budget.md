@@ -67,7 +67,7 @@ which is something that was noted by
 for the CMIP3 ensemble.
 They note that the extra "ghost" moisture that must be added to the atmosphere to compensate
 for the E-P leakage
-(the majority of models have larger global P than E, just like ACESS-CM2),
+(the majority of models have larger global P than E, just like ACCESS-CM2)
 is typically associated with a latent energy release (of condensation) of about 0.1 W m-2.
 Some models approach or exceed this value in CMIP6, but most are much smaller.
 In other words,
