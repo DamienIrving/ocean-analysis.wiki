@@ -7,7 +7,7 @@ Water reservoirs are shown in boxes and arrows represent the fluxes between them
 Bold text indicates the name of the corresponding (monthly timescale) model diagnostic/s
 (see definitions in Appendix).* 
 
-The diagram above is an attempt to map the global mass budget using CMIP6 diagnostics.
+Figure 1 is an attempt to map the global mass budget using CMIP6 diagnostics.
 As it stands, the suite of CMIP6 diagnostics is not sufficient to characterize the full mass budget
 (shown on the left side of vertical dashed line).
 One of the reservoirs doesn't map to any diagnostic (mass of icebergs)
@@ -30,9 +30,12 @@ and/or mass leakage within/between the land and/or ice components of the model.
 
 ## Budget closure
 
-Most models behave similar to the one shown below:
+Most models behave similar to the one shown in Figure 2.
 
-TODO add figure
+![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/budget_comparison_cmip6_ACCESS-CM2_r1i1p1f1.png)
+
+**Figure 2.** *Annual-mean, globally integrated energy and mass budget terms
+for the ACCESS-CM2 pre-industrial control experiment.* 
 
 Key points are as follows:
 * Neither the atmosphere or ocean mass budget closes before de-drifting.
