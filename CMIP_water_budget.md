@@ -37,7 +37,9 @@ Most models behave similar to the one shown in Figure 2.
 
 **Figure 2.** *Annual-mean, globally integrated energy and mass budget terms
 for the ACCESS-CM2 pre-industrial control experiment.
-A 10-year running mean has been applied to the timeseries in panel (f).* 
+A 10-year running mean has been applied to the timeseries in panel (f).
+If a model is mass/water conserving,
+then the timeseries in panels (b), (c), (e) and (f) should lie on top of one another.* 
 
 Key points are as follows:
 * Neither the atmosphere or ocean mass budget closes before de-drifting.
