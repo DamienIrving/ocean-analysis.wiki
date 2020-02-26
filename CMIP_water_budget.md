@@ -1,11 +1,15 @@
+## Model diagnostics
+
 ![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/cmip6_water_budget.svg)
 
-The diagram above is an attempt to map the global mass budget using (monthly timescale) CMIP6 diagnostics
-(see diagnostic definitions below).
+**Figure 1.** *The global water budget as represented in CMIP coupled climate models.
+Water reservoirs are shown in boxes and arrows represent the fluxes between them.
+Bold text indicates the name of the corresponding (monthly timescale) model diagnostic/s
+(see definitions in Appendix).* 
+
+The diagram above is an attempt to map the global mass budget using CMIP6 diagnostics.
 As it stands, the suite of CMIP6 diagnostics is not sufficient to characterize the full mass budget
-(shown on the left side of vertical dashed line),
-which consists of a number of water reservoirs
-(atmosphere, land, sea ice, icebergs, ocean) and the fluxes between them.
+(shown on the left side of vertical dashed line).
 One of the reservoirs doesn't map to any diagnostic (mass of icebergs)
 and a number of other budget terms weren't listed as high priority diagnostics
 and thus many/most modeling groups didn't archive them (e.g. `mrtws`).
@@ -13,7 +17,7 @@ and thus many/most modeling groups didn't archive them (e.g. `mrtws`).
 It is possible, however,
 to fully characterize and assess closure of the mass budget for the
 atmosphere and ocean:
-- A cumulative atmospheric mass flux (`pr - evspsbl`) should be reflected
+- A cumulative atmospheric mass flux (`evspsbl - pr`) should be reflected
 in a corresponding change in storage (`clwvi + prw`)
 - A cumulative ocean mass flux (`wfo`) should be reflected
 in a corresponding change in ocean mass (`masso`)
@@ -23,8 +27,26 @@ and into the ocean (`wfo`) on decadal and longer timescales
 represents some combination of a change to terrestrial water storage,
 the volume of global ice (in the form of ice sheets, sea ice and icebergs)
 and/or mass leakage within/between the land and/or ice components of the model.
-A residual much larger than current observed changes in terrestrial water storage
-and ice volume would suggest significant mass leakage. 
+
+## Budget closure
+
+Most models behave similar to the one shown below:
+
+TODO add figure
+
+Key points are as follows:
+* Neither the atmosphere or ocean mass budget closes before de-drifting.
+* In most cases, the cumulative change in water flux into the ocean/atmosphere is
+much larger in magnitude than the drift/change in the mass of the ocean/atmosphere.
+* After dedrifting there is typically good closure of the ocean mass budget
+but not the atmosphere.
+
+
+To put the atmospheric leakage into context,
+the discrepancy between atmospheric water content and the flux of water in/out
+is negligible compared to the annual global rainfall
+
+## Appendix
 
 | Variable name | Units | Long name | Standard name | Model realm | Comments |
 | ---           | ---   | ---       | ---           | ---         | ---      |
