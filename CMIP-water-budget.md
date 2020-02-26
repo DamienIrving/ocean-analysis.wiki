@@ -49,6 +49,19 @@ much larger in magnitude than the drift/change in the mass of the ocean/atmosphe
 * After dedrifting there is typically good closure of the ocean mass budget
 but not the atmosphere.
 
+To put the atmospheric mass drifts in context,
+they can be compared to recent trends in atmospheric water vapor.
+For the 2000-2014 period, the largest trend estimate from the various
+observational and reanalysis products is +1.84 % per decade
+[(Chen and Liu, 2016)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016JD024917).
+Assuming that the mass of water vapor in the atmosphere is approximately 1.2 x 10^16 kg,
+this corresponds to a trend of 2.2 x 10^14 kg yr-1.
+The model drift in atmospheric water vapor represents a negligible fraction
+of these observed trends (e.g. ACCESS-CM2 is 3.2 x 10^11 kg yr-1),
+but the magnitude of the linear trend in the cumulative water flux into the
+atmosphere (E-P) approaches or is even larger than observed trends for some models
+(e.g. ACCESS-CM2 is -1.8 x 10^14 kg yr-1).
+
 Looking at the E and P timeseries separately,
 in general they will trend/drift in the same direction as the atmospheric water content
 (e.g. in Figure 3 all timeseries show an increase over time),
