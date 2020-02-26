@@ -31,8 +31,6 @@ and/or mass leakage within/between the land and/or ice components of the model.
 
 ## Budget closure
 
-Most models behave similar to the one shown in Figure 2.
-
 ![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/budget_comparison_cmip6_ACCESS-CM2_r1i1p1f1.png)
 
 **Figure 2.** *Annual-mean, globally integrated energy and mass budget terms
@@ -41,9 +39,10 @@ A 10-year running mean has been applied to the timeseries in panel (f).
 If a model is mass/water conserving,
 then the timeseries in panels (b), (c), (e) and (f) should lie on top of one another.* 
 
+Most models behave similar to the one shown in Figure 2.
 Key points are as follows:
 * Neither the atmosphere or ocean mass budgets close before de-drifting.
-* In most cases, the cumulative change in water flux into the ocean/atmosphere is
+* In most models, the cumulative change in water flux into the ocean/atmosphere is
 much larger in magnitude than the drift/change in the mass of the ocean/atmosphere.
 * After dedrifting there is typically good closure of the ocean mass budget
 but not the atmosphere.
