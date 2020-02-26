@@ -5,9 +5,9 @@
 **Figure 1.** *The global water budget as represented in CMIP coupled climate models.
 Water reservoirs are shown in boxes and arrows represent the fluxes between them.
 Bold text indicates the name of the corresponding (monthly timescale) model diagnostic/s
-(see definitions in Appendix).* 
+(see definitions in Appendix below).* 
 
-Figure 1 is an attempt to map the global mass budget using CMIP6 diagnostics.
+Figure 1 is an attempt to map the global water mass budget using CMIP6 diagnostics.
 As it stands, the suite of CMIP6 diagnostics is not sufficient to characterize the full mass budget
 (shown on the left side of vertical dashed line).
 One of the reservoirs doesn't map to any diagnostic (mass of icebergs)
