@@ -57,7 +57,8 @@ hence the budget non-closure.
 ![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/budget_raw_cmip6_ACCESS-CM2_r1i1p1f1_cropped.png)
 
 **Figure 3.** *Individual atmospheric mass budget terms
-for the ACCESS-CM2 pre-industrial control experiment.*
+for the ACCESS-CM2 pre-industrial control experiment.
+All timeseries represent the annual-mean global integral.*
 
 All the models show relatively little drift in atmospheric water content,
 which is something that was noted by
