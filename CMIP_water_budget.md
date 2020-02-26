@@ -16,7 +16,8 @@ and thus many/most modeling groups didn't archive them (e.g. `mrtws`).
 
 It is possible, however,
 to fully characterize and assess closure of the mass budget for the
-atmosphere and ocean:
+atmosphere and ocean
+(shown on the right side of vertical dashed line):
 - A cumulative atmospheric mass flux (`evspsbl - pr`) should be reflected
 in a corresponding change in storage (`clwvi + prw`)
 - A cumulative ocean mass flux (`wfo`) should be reflected
@@ -35,7 +36,8 @@ Most models behave similar to the one shown in Figure 2.
 ![](https://github.com/DamienIrving/ocean-analysis/blob/master/visualisation/drift_paper/budget_comparison_cmip6_ACCESS-CM2_r1i1p1f1.png)
 
 **Figure 2.** *Annual-mean, globally integrated energy and mass budget terms
-for the ACCESS-CM2 pre-industrial control experiment.* 
+for the ACCESS-CM2 pre-industrial control experiment.
+A 10-year running mean has been applied to the timeseries in panel (f).* 
 
 Key points are as follows:
 * Neither the atmosphere or ocean mass budget closes before de-drifting.
