@@ -19,7 +19,7 @@ to fully characterize and assess closure of the mass budget for the
 atmosphere and ocean
 (shown on the right side of vertical dashed line):
 - A cumulative atmospheric mass flux (`evspsbl - pr`) should be reflected
-in a corresponding change in storage (`clwvi + prw`)
+in a corresponding change in storage (`clwvi + prw`; or just `prw` since globally integrated `clwvi` is negligible in comparison)
 - A cumulative ocean mass flux (`wfo`) should be reflected
 in a corresponding change in ocean mass (`masso`)
 
@@ -42,16 +42,35 @@ If a model is mass/water conserving,
 then the timeseries in panels (b), (c), (e) and (f) should lie on top of one another.* 
 
 Key points are as follows:
-* Neither the atmosphere or ocean mass budget closes before de-drifting.
+* Neither the atmosphere or ocean mass budgets close before de-drifting.
 * In most cases, the cumulative change in water flux into the ocean/atmosphere is
 much larger in magnitude than the drift/change in the mass of the ocean/atmosphere.
 * After dedrifting there is typically good closure of the ocean mass budget
 but not the atmosphere.
 
+Looking at the E and P timeseries separately (Figure 3),
+in general they will trend/drift in the same direction as the atmospheric water content,
+but the slight offset between E and P accumulates over time,
+hence the budget non-closure.
 
-To put the atmospheric leakage into context,
-the discrepancy between atmospheric water content and the flux of water in/out
-is negligible compared to the annual global rainfall
+
+
+**Figure 3.** *Individual atmospheric mass budget terms
+for the ACCESS-CM2 pre-industrial control experiment.*
+
+All the models show relatively little drift in atmospheric water content,
+which is something that was noted by
+[Liepert and Previdi (2012)](https://iopscience.iop.org/article/10.1088/1748-9326/7/1/014006)
+for the CMIP3 ensemble.
+They note that the extra "ghost" moisture that must be added to the atmosphere to compensate
+for the E-P leakage
+(the majority of models have larger global P than E, just like ACESS-CM2),
+is typically associated with a latent energy release (of condensation) of about 0.1 W m-2.
+Some models approach or exceed this value in CMIP6, but most are much smaller.
+In other words,
+for most CMIP6 models the latent heat release associated with condensation of this "ghost" moisture
+does not explain an appreciable fraction of the energy leakage between the
+top of the atmosphere and ocean surface. 
 
 ## Appendix
 
