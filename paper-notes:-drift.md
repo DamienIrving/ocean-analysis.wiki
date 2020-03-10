@@ -352,6 +352,8 @@ Couldn't find anything about water conservation or drift in the papers about the
 
 ### Methods
 
+Calculate the reference observed trend in atmospheric water content by multiplying the 1990-2019 surface air temperature trend [0.2C/decade](https://www.ncdc.noaa.gov/cag/global/time-series/globe/land_ocean/ann/1/1990-2020?trend=true&trend_base=10&begtrendyear=1990&endtrendyear=2020), estimated mass of water in the atmosphere (1.2 X 10^16 kg; from raw CMIP6 data) and the Clausius–Clapeyron scaling (7% C−1).
+
 From SenGupta2013: The quantification of drift requires the examination of control simulations in which forcing terms (e.g., solar irradiance, greenhouse gases) are maintained at fixed levels. Any long-term trend in these control simulations will be due to climate drift (and possibly low-frequency variability). Forced simulations that are initialized from these control simulations will therefore also contain a trend component that is spurious and associated with drift.
 
 PRINCIPLE: Most of the models are Boussinesq, which means they conserve volume (rather than mass).
