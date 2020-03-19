@@ -8,7 +8,7 @@ In terms of the CMIP6 analysis, we could consider:
 
 ## Data
 
-From the README at `/short/public/dbi599`...
+From the README at `/scratch/public/dbi599`...
 
 Each of the data files has extensive documentation in the file metadata.
 
