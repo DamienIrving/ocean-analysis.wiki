@@ -26,6 +26,9 @@ Note that the coordinates used in the data files include:
   - 15: indian
   - 16: arctic
   - 17: marginal_seas_and_land
+  - 18: globe
+
+(Where the globe includes everything except marginal seas and land.)
 
 The code used for defining the basins can be found at:  
 https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin.py
