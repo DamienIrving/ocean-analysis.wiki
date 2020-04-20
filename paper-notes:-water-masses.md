@@ -6,6 +6,38 @@ In terms of the CMIP6 analysis, we could consider:
 * influence of different forcings (DAMIP, SSPs) 
 * water mass variability
 
+## Models
+
+First batch (models with historical and ssp585 data for wfo and thetao/so):
+- ACCESS-CM2
+- ACCESS-ESM1-5
+- CanESM5
+- CNRM-CM6-1
+- CNRM-ESM2-1
+- EC-Earth3-Veg
+- IPSL-CM6A-LR
+- GISS-E2-1-G (bad wfo - pr dominates)
+- GISS-E2-1-G-CC (bad wfo - pr dominates)
+- MIROC-ES2L
+- MPI-ESM1-2-HR
+- SAM0-UNICON (bad wfo data)
+- UKESM1-0-LL
+
+Second batch (historical data for wfo and thetao/so):
+- NorESM2-LM
+- NorESM2-MM
+- GISS-E2-2-G (request)
+- MRI-ESM2-0 (request)
+- MPI-ESM1-2-LR
+- MPI-ESM1-2-HAM
+- EC-Earth
+- E3SM-1-0
+- E3SM-1-1
+- FGOALS-g3 (ESGF)
+- FGOALS-f3-L
+- CNRM-CM6-1-HR (request)
+- NESM3
+
 ## Data
 
 From the README at `/scratch/public/dbi599`...
