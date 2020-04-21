@@ -16,18 +16,18 @@ First batch (models with historical and ssp585 data for wfo and thetao/so):
 - CNRM-ESM2-1
 - EC-Earth3-Veg
 - IPSL-CM6A-LR
-- GISS-E2-1-G (bad wfo - pr dominates)
-- GISS-E2-1-G-CC (bad wfo - pr dominates)
+> - GISS-E2-1-G (bad wfo - pr dominates)
+> - GISS-E2-1-G-CC (bad wfo - pr dominates)
 - MIROC-ES2L
 - MPI-ESM1-2-HR
-- SAM0-UNICON (bad wfo data)
+> - SAM0-UNICON (bad wfo data)
 - UKESM1-0-LL
 
 Second batch (historical data for wfo and thetao/so):
 - NorESM2-LM
 - NorESM2-MM
 - GISS-E2-2-G (request)
-- MRI-ESM2-0 (request)
+> - MRI-ESM2-0 (calculated volume slightly too large - try gr)
 - MPI-ESM1-2-LR
 - MPI-ESM1-2-HAM
 - EC-Earth
