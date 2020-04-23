@@ -1,42 +1,44 @@
-## Outline
-
-In terms of the CMIP6 analysis, we could consider:
-* model fidelity compared to observed mean state 
-* modeled trends (in historical and perhaps HighResMIP experiments) versus observed trends
-* influence of different forcings (DAMIP, SSPs) 
-* water mass variability
-
 ## Models
 
-First batch (models with historical and ssp585 data for wfo and thetao/so):
-- ACCESS-CM2
-- ACCESS-ESM1-5
-- CanESM5
-- CNRM-CM6-1
-- CNRM-ESM2-1
-- EC-Earth3-Veg
-- IPSL-CM6A-LR
-> - GISS-E2-1-G (bad wfo - pr dominates)
-> - GISS-E2-1-G-CC (bad wfo - pr dominates)
-- MIROC-ES2L
-- MPI-ESM1-2-HR
-> - SAM0-UNICON (bad wfo data)
-- UKESM1-0-LL
+All models that archive `wfo` for the historical and piControl
+experiments are listed.
 
-Second batch (historical data for wfo and thetao/so):
-- NorESM2-LM
-- NorESM2-MM
-- GISS-E2-2-G (request)
-> - MRI-ESM2-0 (calculated volume slightly too large - try gr)
-- MPI-ESM1-2-LR
-- MPI-ESM1-2-HAM
-- EC-Earth
-- E3SM-1-0
-- E3SM-1-1
-- FGOALS-g3 (ESGF)
-- FGOALS-f3-L
-- CNRM-CM6-1-HR (request)
-- NESM3
+Included:
+- [x] ACCESS-CM2
+- [x] ACCESS-ESM1-5
+- [x] CanESM5
+- [x] CNRM-CM6-1
+- [ ] CNRM-CM6-1-HR
+- [x] CNRM-ESM2-1
+- [ ] EC-Earth (need to download historical data)
+- [x] EC-Earth3-Veg
+- [ ] FGOALS-g3 (need to download data)
+- [ ] GISS-E2-2-G (download required?)
+- [x] IPSL-CM6A-LR
+- [x] MIROC-ES2L
+- [ ] MRI-ESM2-0 (calculated volume slightly too large - try gr)
+- [x] UKESM1-0-LL
+
+Issues:
+
+- [ ] FGOALS-f3-L (ocean volume problem)
+
+Possible exclusions:
+
+- [ ] MPI-ESM1-2-HAM (mass budget doesn't close after de-drifting; branch time issues)
+- [x] MPI-ESM1-2-HR (mass budget doesn't close after de-drifting)
+- [x] MPI-ESM1-2-LR (mass budget doesn't close after de-drifting)
+
+Excluded:
+
+- E3SM-1-0 (mass budget doesn't close after de-drifting)
+- E3SM-1-1 (mass budget doesn't close after de-drifting)
+- GISS-E2-1-G (bad `wfo` - `pr` dominates, no ocean mass budget closure after drift removal)
+- GISS-E2-1-G-CC (bad `wfo` - `pr` dominates, no ocean mass budget closure after drift removal)
+- NESM3 (no `areacello` or `volcello` data)
+- NorESM2-LM (virtual salt flux - not sure how it influences `wfo`)
+- NorESM2-MM (virtual salt flux - not sure how it influences `wfo`)
+- SAM0-UNICON (bad `wfo` - zero values everywhere)
 
 ## Data
 
@@ -140,11 +142,6 @@ https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_
 
 Variables:
 - `volcello(so, thetao, basin)`, "Ocean Grid-Cell Volume" 
-
-
-## Results
-
-From the `wfo` binned by `tos` analysis it looks like the P-E amplification pattern in the models is wrong (compared to obs), which might explain why the freshwater inventory doesn't change as dramatically in the models.
 
 ## TODO
 
