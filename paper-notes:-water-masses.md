@@ -2,6 +2,7 @@
 
 All models that archive `wfo` for the historical and piControl
 experiments are listed.
+(Ticks indicates that the binning has been done.)
 
 Included:
 - [x] ACCESS-CM2
@@ -10,35 +11,36 @@ Included:
 - [x] CNRM-CM6-1
 - [ ] CNRM-CM6-1-HR
 - [x] CNRM-ESM2-1
+- [ ] E3SM-1-0*
+- [ ] E3SM-1-1* 
 - [ ] EC-Earth (need to download historical data)
 - [x] EC-Earth3-Veg
 - [ ] FGOALS-g3 (need to download data)
 - [ ] GISS-E2-2-G (download required?)
 - [x] IPSL-CM6A-LR
 - [x] MIROC-ES2L
-- [ ] MRI-ESM2-0 (calculated volume slightly too large - try gr)
+- [x] MPI-ESM1-2-HR*
+- [x] MPI-ESM1-2-LR*
+- [ ] NorESM2-LM#
+- [ ] NorESM2-MM#
 - [x] UKESM1-0-LL
 
 Issues:
 
 - [ ] FGOALS-f3-L (ocean volume problem)
-
-Possible exclusions:
-
-- [ ] MPI-ESM1-2-HAM (mass budget doesn't close after de-drifting; branch time issues)
-- [x] MPI-ESM1-2-HR (mass budget doesn't close after de-drifting)
-- [x] MPI-ESM1-2-LR (mass budget doesn't close after de-drifting)
+- [x] MPI-ESM1-2-HAM* (branch time issues)
+- [ ] MRI-ESM2-0 (calculated volume slightly too large - try gr)
 
 Excluded:
 
-- E3SM-1-0 (mass budget doesn't close after de-drifting)
-- E3SM-1-1 (mass budget doesn't close after de-drifting)
-- GISS-E2-1-G (bad `wfo` - `pr` dominates, no ocean mass budget closure after drift removal)
-- GISS-E2-1-G-CC (bad `wfo` - `pr` dominates, no ocean mass budget closure after drift removal)
-- NESM3 (no `areacello` or `volcello` data)
-- NorESM2-LM (virtual salt flux - not sure how it influences `wfo`)
-- NorESM2-MM (virtual salt flux - not sure how it influences `wfo`)
-- SAM0-UNICON (bad `wfo` - zero values everywhere)
+- [x] GISS-E2-1-G* (bad `wfo` - `pr` dominates)
+- [x] GISS-E2-1-G-CC* (bad `wfo` - `pr` dominates)
+- [ ] NESM3 (no `areacello` or `volcello` data)
+- [x] SAM0-UNICON (bad `wfo` - zero values everywhere)
+
+
+*Ocean mass budget doesn't close after de-drifting.  
+#Virtual salt flux
 
 ## Data
 
