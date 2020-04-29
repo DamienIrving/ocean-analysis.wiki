@@ -19,8 +19,8 @@ Included:
 - [x] MIROC-ES2L
 - [x] MPI-ESM1-2-HR*
 - [x] MPI-ESM1-2-LR*
-- [ ] NorESM2-LM#
-- [ ] NorESM2-MM#
+- [x] NorESM2-LM#
+- [x] NorESM2-MM#
 - [x] UKESM1-0-LL
 
 Issues:
