@@ -12,7 +12,7 @@ Included:
 - [ ] CAS-ESM2-0 (run it)
 - [x] CNRM-CM6-1
 - [x] CNRM-ESM2-1 
-- [ ] EC-Earth (run it)
+- [ ] EC-Earth (waiting on `wfo`, `historical` request)
 - [x] EC-Earth3-Veg
 - [x] FGOALS-f3-L
 - [x] GISS-E2-1-G*
