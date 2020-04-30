@@ -11,11 +11,10 @@ Included:
 - [ ] CanESM5-CanOE (download everything)
 - [ ] CAS-ESM2-0 (run it)
 - [x] CNRM-CM6-1
-- [ ] CNRM-CM6-1-HR (running)
 - [x] CNRM-ESM2-1 
 - [ ] EC-Earth (run it)
 - [x] EC-Earth3-Veg
-- [ ] FGOALS-f3-L (running)
+- [x] FGOALS-f3-L
 - [x] GISS-E2-1-G*
 - [x] GISS-E2-1-G-CC*
 - [ ] HadGEM3-GC31-LL (download `historical`)
@@ -30,6 +29,7 @@ Included:
 
 Issues:
 
+- [ ] CNRM-CM6-1-HR (high resolution)
 - [ ] E3SM-1-0* (ocean volume problem)
 - [ ] E3SM-1-1* (ocean volume problem)
 - [ ] FGOALS-g3 (`thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs)
@@ -40,6 +40,8 @@ Excluded:
 
 - [ ] AWI-CM-1-1-MR (no `areacello` or `volcello` data)
 - [ ] AWI-ESM-1-1-LR (no `areacello` or `volcello` data)
+- [x] GISS-E2-1-G* (`pr` dominates `wfo`)
+- [x] GISS-E2-1-G-CC* (`pr` dominates `wfo`)
 - [ ] NESM3 (no `areacello` or `volcello` data)
 - [x] SAM0-UNICON (bad `wfo` - zero values everywhere)
 
