@@ -8,6 +8,7 @@ Included:
 - [x] ACCESS-CM2
 - [x] ACCESS-ESM1-5
 - [x] CanESM5
+- [ ] CanESM5-CanOE (download everything)
 - [ ] CAS-ESM2-0
 - [x] CNRM-CM6-1
 - [ ] CNRM-CM6-1-HR
@@ -15,9 +16,11 @@ Included:
 - [ ] EC-Earth (need to download historical data)
 - [x] EC-Earth3-Veg
 - [ ] FGOALS-f3-L
-- [x] GISS-E2-1-G* (bad `wfo` - `pr` dominates)
-- [x] GISS-E2-1-G-CC* (bad `wfo` - `pr` dominates)
+- [x] GISS-E2-1-G*
+- [x] GISS-E2-1-G-CC*
 - [ ] GISS-E2-2-G (download required?)
+- [ ] HadGEM3-GC31-LL (download `historical`)
+- [ ] HadGEM3-GC31-MM (download `historical`)
 - [x] IPSL-CM6A-LR
 - [x] MIROC-ES2L
 - [x] MPI-ESM1-2-HR*
