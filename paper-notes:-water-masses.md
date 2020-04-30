@@ -14,6 +14,7 @@ Included:
 - [ ] EC-Earth (need to download historical data)
 - [x] EC-Earth3-Veg
 - [ ] FGOALS-g3 (need to download data)
+- [ ] FGOALS-f3-L
 - [x] GISS-E2-1-G* (bad `wfo` - `pr` dominates)
 - [x] GISS-E2-1-G-CC* (bad `wfo` - `pr` dominates)
 - [ ] GISS-E2-2-G (download required?)
@@ -29,7 +30,6 @@ Issues:
 
 - [ ] E3SM-1-0* (ocean volume problem)
 - [ ] E3SM-1-1* (ocean volume problem)
-- [ ] FGOALS-f3-L (ocean volume problem)
 - [x] MPI-ESM1-2-HAM* (branch time issues)
 - [ ] MRI-ESM2-0 (ocean volume problem - try gr?)
 
