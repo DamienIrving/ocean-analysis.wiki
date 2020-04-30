@@ -9,16 +9,15 @@ Included:
 - [x] ACCESS-ESM1-5
 - [x] CanESM5
 - [ ] CanESM5-CanOE (download everything)
-- [ ] CAS-ESM2-0
+- [ ] CAS-ESM2-0 (run it)
 - [x] CNRM-CM6-1
-- [ ] CNRM-CM6-1-HR
+- [ ] CNRM-CM6-1-HR (running)
 - [x] CNRM-ESM2-1 
-- [ ] EC-Earth (need to download historical data)
+- [ ] EC-Earth (run it)
 - [x] EC-Earth3-Veg
-- [ ] FGOALS-f3-L
+- [ ] FGOALS-f3-L (running)
 - [x] GISS-E2-1-G*
 - [x] GISS-E2-1-G-CC*
-- [ ] GISS-E2-2-G (download required?)
 - [ ] HadGEM3-GC31-LL (download `historical`)
 - [ ] HadGEM3-GC31-MM (download `historical`)
 - [x] IPSL-CM6A-LR
@@ -35,7 +34,7 @@ Issues:
 - [ ] E3SM-1-1* (ocean volume problem)
 - [ ] FGOALS-g3 (`thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs)
 - [x] MPI-ESM1-2-HAM* (branch time issues)
-- [ ] MRI-ESM2-0 (ocean volume problem - try gr?)
+- [ ] MRI-ESM2-0 (ocean volume problem with gn and gr)
 
 Excluded:
 
