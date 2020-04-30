@@ -14,7 +14,6 @@ Included:
 - [x] CNRM-ESM2-1 
 - [ ] EC-Earth (need to download historical data)
 - [x] EC-Earth3-Veg
-- [ ] FGOALS-g3 (need to download data)
 - [ ] FGOALS-f3-L
 - [x] GISS-E2-1-G* (bad `wfo` - `pr` dominates)
 - [x] GISS-E2-1-G-CC* (bad `wfo` - `pr` dominates)
@@ -31,6 +30,7 @@ Issues:
 
 - [ ] E3SM-1-0* (ocean volume problem)
 - [ ] E3SM-1-1* (ocean volume problem)
+- [ ] FGOALS-g3 (`thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs)
 - [x] MPI-ESM1-2-HAM* (branch time issues)
 - [ ] MRI-ESM2-0 (ocean volume problem - try gr?)
 
