@@ -8,6 +8,7 @@ Included:
 - [x] ACCESS-CM2
 - [x] ACCESS-ESM1-5
 - [x] CanESM5
+- [ ] CAS-ESM2-0
 - [x] CNRM-CM6-1
 - [ ] CNRM-CM6-1-HR
 - [x] CNRM-ESM2-1 
@@ -35,6 +36,8 @@ Issues:
 
 Excluded:
 
+- [ ] AWI-CM-1-1-MR (no `areacello` or `volcello` data)
+- [ ] AWI-ESM-1-1-LR (no `areacello` or `volcello` data)
 - [ ] NESM3 (no `areacello` or `volcello` data)
 - [x] SAM0-UNICON (bad `wfo` - zero values everywhere)
 
