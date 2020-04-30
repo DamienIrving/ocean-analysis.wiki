@@ -14,6 +14,8 @@ Included:
 - [ ] EC-Earth (need to download historical data)
 - [x] EC-Earth3-Veg
 - [ ] FGOALS-g3 (need to download data)
+- [x] GISS-E2-1-G* (bad `wfo` - `pr` dominates)
+- [x] GISS-E2-1-G-CC* (bad `wfo` - `pr` dominates)
 - [ ] GISS-E2-2-G (download required?)
 - [x] IPSL-CM6A-LR
 - [x] MIROC-ES2L
@@ -33,8 +35,6 @@ Issues:
 
 Excluded:
 
-- [x] GISS-E2-1-G* (bad `wfo` - `pr` dominates)
-- [x] GISS-E2-1-G-CC* (bad `wfo` - `pr` dominates)
 - [ ] NESM3 (no `areacello` or `volcello` data)
 - [x] SAM0-UNICON (bad `wfo` - zero values everywhere)
 
