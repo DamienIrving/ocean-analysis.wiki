@@ -25,7 +25,7 @@ All models have data for both the `historical` and `piControl` experiments.
 - [x] NorESM2-MM#
 - [x] UKESM1-0-LL
 
-Additional `thetao` and `so` models (17):
+Additional `thetao` models (17):
 
 - [ ] BCC-CSM2-MR
 - [ ] BCC-ESM1
