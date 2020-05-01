@@ -3,7 +3,7 @@
 All models have data for both the `historical` and `piControl` experiments.
 (Ticks indicates that the binning/processing has been done.)
 
-`thetao`, `so` and `wfo` models included:
+`thetao`, `so` and `wfo` models included (19):
 
 - [x] ACCESS-CM2
 - [x] ACCESS-ESM1-5
@@ -25,7 +25,7 @@ All models have data for both the `historical` and `piControl` experiments.
 - [x] NorESM2-MM#
 - [x] UKESM1-0-LL
 
-Additional `thetao` and `so` models:
+Additional `thetao` and `so` models (17):
 
 - [ ] BCC-CSM2-MR
 - [ ] BCC-ESM1
@@ -45,7 +45,7 @@ Additional `thetao` and `so` models:
 - [ ] CIESM
 - [ ] MCM-UA-1-0
 
-Issues:
+Issues (6):
 
 - [ ] CNRM-CM6-1-HR (high resolution)
 - [ ] E3SM-1-0* (ocean volume problem)
@@ -54,7 +54,7 @@ Issues:
 - [x] MPI-ESM1-2-HAM* (branch time issues)
 - [ ] MRI-ESM2-0 (ocean volume problem with gn and gr)
 
-Excluded:
+Excluded (6):
 
 - [ ] AWI-CM-1-1-MR (no `areacello` or `volcello` data)
 - [ ] AWI-ESM-1-1-LR (no `areacello` or `volcello` data)
