@@ -1,10 +1,10 @@
 ## Models
 
-All models that archive `wfo` for the historical and piControl
-experiments are listed.
-(Ticks indicates that the binning has been done.)
+All models have data for both the `historical` and `piControl` experiments.
+(Ticks indicates that the binning/processing has been done.)
 
-Included:
+`thetao`, `so` and `wfo` models included:
+
 - [x] ACCESS-CM2
 - [x] ACCESS-ESM1-5
 - [x] CanESM5
@@ -26,6 +26,26 @@ Included:
 - [x] NorESM2-LM#
 - [x] NorESM2-MM#
 - [x] UKESM1-0-LL
+
+Additional `thetao` and `so` models:
+
+- [ ] BCC-CSM2-MR
+- [ ] BCC-ESM1
+- [ ] CAMS-CSM1-0
+- [ ] FIO-ESM-2-0 (download `historical`)
+- [ ] INM-CM4-8
+- [ ] INM-CM5-0
+- [ ] MIROC6
+- [ ] GISS-E2-1-H
+- [ ] CESM2-FV2
+- [ ] CESM2
+- [ ] CESM2-WACCM-FV2
+- [ ] CESM2-WACCM
+- [ ] NorCPM1
+- [ ] GFDL-CM4
+- [ ] GFDL-ESM4
+- [ ] CIESM
+- [ ] MCM-UA-1-0
 
 Issues:
 
