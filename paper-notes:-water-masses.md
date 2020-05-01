@@ -15,8 +15,6 @@ All models have data for both the `historical` and `piControl` experiments.
 - [ ] EC-Earth (waiting on `wfo`, `historical` request)
 - [x] EC-Earth3-Veg
 - [x] FGOALS-f3-L
-- [x] GISS-E2-1-G*
-- [x] GISS-E2-1-G-CC*
 - [ ] HadGEM3-GC31-LL (download `historical`)
 - [ ] HadGEM3-GC31-MM (download `historical`)
 - [x] IPSL-CM6A-LR
