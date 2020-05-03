@@ -9,7 +9,7 @@ All models have data for both the `historical` and `piControl` experiments.
 - [x] ACCESS-ESM1-5
 - [x] CanESM5
 - [ ] CanESM5-CanOE (download everything)
-- [ ] CAS-ESM2-0 (run it)
+- [x] CAS-ESM2-0
 - [x] CNRM-CM6-1
 - [x] CNRM-ESM2-1 
 - [ ] EC-Earth (waiting on `wfo`, `historical` request)
