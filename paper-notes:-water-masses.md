@@ -3,13 +3,12 @@
 All models have data for both the `historical` and `piControl` experiments.
 (Ticks indicates that the binning/processing has been done.)
 
-`thetao`, `so` and `wfo` models included (19):
+`thetao`, `so` and `wfo` models included (18):
 
 - [x] ACCESS-CM2
 - [x] ACCESS-ESM1-5
 - [x] CanESM5
 - [ ] CanESM5-CanOE (download everything)
-- [x] CAS-ESM2-0
 - [x] CNRM-CM6-1
 - [x] CNRM-ESM2-1 
 - [ ] EC-Earth (waiting on `wfo`, `historical` request)
@@ -58,6 +57,7 @@ Excluded (6):
 
 - [ ] AWI-CM-1-1-MR (no `areacello` or `volcello` data)
 - [ ] AWI-ESM-1-1-LR (no `areacello` or `volcello` data)
+- [x] CAS-ESM2-0 (`wfo` fluxes way too small)
 - [x] GISS-E2-1-G* (`pr` dominates `wfo`)
 - [x] GISS-E2-1-G-CC* (`pr` dominates `wfo`)
 - [ ] NESM3 (no `areacello` or `volcello` data)
