@@ -53,7 +53,7 @@ Issues (6):
 - [x] MPI-ESM1-2-HAM* (branch time issues)
 - [ ] MRI-ESM2-0 (ocean volume problem with gn and gr)
 
-Excluded (6):
+Excluded (7):
 
 - [ ] AWI-CM-1-1-MR (no `areacello` or `volcello` data)
 - [ ] AWI-ESM-1-1-LR (no `areacello` or `volcello` data)
