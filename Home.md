@@ -16,11 +16,11 @@ To tackle this question, we need:
 
 ### [Paper 2](wiki/paper-notes:-drift): Drift
 
-Irving D, Hobbs W, Church J, Zika J (in prep). A mass and energy conservation analysis of ocean drift in the CMIP6 global coupled models. Journal of Climate.
+Irving D, Hobbs W, Church J, Zika J (submitted). A mass and energy conservation analysis of drift in the CMIP6 ensemble. Journal of Climate.
 
 ### [Paper/s 3](wiki/paper-notes:-water-masses): Water mass changes in observations and CMIP6 models
 
-Jan is leading a paper looking at observed water mass changes. As part of this paper (or as a Part 2 paper) we'll look at how the models compare.
+Taimoor is leading a paper looking at observed water mass changes. As part of this paper (or as a Part 2 paper) we'll look at how the models compare.
 
 ### [Paper 4](wiki/paper-notes:-water-cycle): Global water cycle response to GHG and AA forcing
 
