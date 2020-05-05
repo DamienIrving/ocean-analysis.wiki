@@ -1,5 +1,13 @@
 Using the model diagnostics archived as part of CMIP6, we can broadly describe how different forcing mechanisms (i.e. GHGs and AAs) influence ocean water mass change. If we want to go further and describe the heat and freshwater pathways responsible for these changes (similar to the way Ryan and Chris have described climatological heat and salt pathways in their research), we need a number of tendency diagnostics that aren't routinely archived in CMIP6.
 
+
+## April 2020 update
+
+The ACCESS team have been [successful](https://accessdev.nci.org.au/trac/wiki/access/AocApr2020) in getting time/space on NCI to run DAMIP. We've asked them to archive the FAFMIP diagnostics, so we possibly won't need any of the ocean model runs proposed in December 2019, or if we do we could use the ACCESS-CM2 output as the forcing (which would be more consistent than using an ensemble mean), provided that ACCESS-CM2 isn't an outlier compared to the rest of the models.
+
+
+## Notes from December 2019 workshop
+
 We can obtain these tendency diagnostics by running ACCESS-OM2 with the FAFMIP diagnostic package enabled. There are essentially three options for running ACCESS-OM2:
 1. Forced by bulk formula
 2. Forced by flux formula
