@@ -1,3 +1,5 @@
+[Draft manuscript](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54)
+
 ## Models
 
 All models have data for both the `historical` and `piControl` experiments.
