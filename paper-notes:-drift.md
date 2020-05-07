@@ -137,6 +137,10 @@ The potential causes are many and varied, but to my mind they fall into two cate
 
 1. Deficiencies in model coupling, numerical schemes and physical processes
 
+The heat flux associated with water transport across the ocean boundary generally represents a global net heat loss for the ocean, because evaporation transfers water away at a temperature typically higher than precipitation adds water. The documented size of this global heat loss ranges from 0.15  Wm−20.15\;Wm^{-2}0.15Wm−2​ (Delworth et al., 2006) to 0.30  Wm−20.30\;Wm^{-2}0.30Wm−2​ (Griffies et al., 2014). In a steady state, this heat loss due to advective mass transfer is compensated by ocean mass and heat transport, which is in turn balanced by atmospheric transport. However, most atmospheric models do not account for the heat content of their moisture field, meaning they represent the moisture mass transport but not the heat content transport (Griffies et al., 2016). Leakage in the coupled global heat budget therefore arises due to a basic limitation of the modeled atmospheric thermodynamics.
+
+
+
 When precipitation forms in the cool upper troposphere in the ACCESS-CM2 model (and presumably other models) and falls onto the relatively warm ocean surface, it is immediately warmed to that surface temperature without the necessary energy actually coming from anywhere. 
 
 Luciarni2011: The inconsistency in the net energy balance of the atmosphere is mainly related to the fact that kinetic energy dissipated by various processes, including viscosity and diffusion, cloud parameterization, and interaction with the boundary layer, is not exactly reinjected in the system as thermal energy. (Becker 2003)
