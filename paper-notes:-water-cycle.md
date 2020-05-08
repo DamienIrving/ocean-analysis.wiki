@@ -90,24 +90,23 @@ from the ocean salinity data (so). This allows us to infer the anomalous freshwa
 The changes in ocean freshwater content at any given latitude look relatively small
 compared to the cumulative change in surface freshwater flux.
 It might therefore seem reasonable to simply assume that there is no freshwater reorganisation in the ocean.
-However, if you do this by setting the zonally integrated change in salinity to zero everywhere (for instance)
-- which means calculating the cumulative sum of the cumulative change in surface freshwater flux from south to north -
-then the curve you get deviates from the true value (i.e. the ocean reorganisation matters).
+However, if you do this by setting the zonally integrated change in salinity to zero everywhere (for instance) - which means calculating the cumulative sum of the cumulative change in surface freshwater flux from south to north - then the curve you get deviates from the true value (i.e. the ocean reorganisation matters).
 
 In order to capture the freshwater reorganisation outside of the ocean (i.e. atmosphere, soil, land ice, land snow, sea ice)
 you'd need a whole bunch of variables: 
-    prw: atmosphere_water_vapour_content (water vapour path; Amon)
-    clwvi: atmosphere_cloud_condensed_water_content (mass of condensed (liquid + ice) water in the column; Amon)
-    mrso: soil_moisture_content (total soil moisture content; Lmon)
-    lwsnl: liquid_water_content_of_snow_layer (LImon)
-    pflw: liquid_water_content_of_permafrost_layer (LImon)
-    sim: sea_ice_and_surface_snow_amount (OImon)
-    more ???
+
+- prw: atmosphere_water_vapour_content (water vapour path; Amon)
+- clwvi: atmosphere_cloud_condensed_water_content (mass of condensed (liquid + ice) water in the column; Amon)
+- mrso: soil_moisture_content (total soil moisture content; Lmon)
+- lwsnl: liquid_water_content_of_snow_layer (LImon)
+- pflw: liquid_water_content_of_permafrost_layer (LImon)
+- sim: sea_ice_and_surface_snow_amount (OImon)
+- more ???
 
 Not all of these are archived.
 
 I'm not sure how realistic it would be to assume the freshwater reorganisation outside of the ocean
-is zero everywhere.
+is zero everywhere. I could check the change in atmospheric water vapor and if it's negligible I could assume the atmospheric transport is just the inverse of the ocean transport? But that doesn't account for water transported a long way by rivers...
 
 Do I need to look at budget closure as well as drift? (Like Liepert 2012, 2013)
 
