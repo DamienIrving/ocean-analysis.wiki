@@ -1,6 +1,8 @@
-Manuscript: [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54) (i.e the water mass paper)
+## Manuscripts
 
-Manuscript: [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7) (i.e. simpler analysis of temperature change)
+[50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54) (i.e the water mass paper)
+
+[Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7)
 
 ## Models
 
