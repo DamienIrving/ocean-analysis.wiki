@@ -68,11 +68,14 @@ CMIP6 DAMIP models with `wfo` and `so` data:
 (The GISS-E2-1-G budget doesn't close.)
 
 CMIP5 models:
-- [ ] CCSM4
 - [x] CSIRO-Mk3-6-0
-- [ ] FGOALS-g2
-- [ ] GISS-E2-R
-- [ ] NorESM1-M
+- [ ] GFDL-CM3
+- [ ] GFDL-ESM2M (download historicalMisc `so`; check budget)
+- [ ] GISS-E2-R (check budget)
+- [ ] NorESM1-M (download historicalMisc)
+
+(IPSL-CM5A-LR budget doesn't close.)
+
 
 #### Water flux into sea water (wfo)
 
