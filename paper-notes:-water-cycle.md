@@ -68,7 +68,6 @@ CMIP6 DAMIP models with `wfo` and `so` data:
 (The GISS-E2-1-G budget doesn't close.)
 
 CMIP5 models:
-- [ ] CanESM2
 - [ ] CCSM4
 - [x] CSIRO-Mk3-6-0
 - [ ] FGOALS-g2
