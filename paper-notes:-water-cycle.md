@@ -57,6 +57,24 @@ Allen2019 talks about the fact that the total aerosol burden actually go up in G
 
 ### Data
 
+CMIP6 DAMIP models with `wfo` and `so` data:
+- [ ] CanESM5 (check budget - not in our drift paper)
+- [ ] CNRM-CM6-1 (budget closes)
+- [ ] IPSL-CM6A-LR (budget closes)
+- [ ] HadGEM3-GC31-LL (budget closes)
+- [ ] MRI-ESM2-0 (check budget)
+- [ ] NorESM2-LM (check budget)
+
+(The GISS-E2-1-G budget doesn't close.)
+
+CMIP5 models:
+- [ ] CanESM2
+- [ ] CCSM4
+- [x] CSIRO-Mk3-6-0
+- [ ] FGOALS-g2
+- [ ] GISS-E2-R
+- [ ] NorESM1-M
+
 #### Water flux into sea water (wfo)
 
 This variable represents the net freshwater flux at the ocean surface.
