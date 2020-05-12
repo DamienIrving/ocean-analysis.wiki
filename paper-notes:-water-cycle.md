@@ -69,7 +69,7 @@ CMIP6 DAMIP models with `wfo` and `so` data:
 
 CMIP5 models:
 - [x] CSIRO-Mk3-6-0
-- [ ] GFDL-CM3
+- [x] GFDL-CM3
 - [ ] GFDL-ESM2M (download historicalMisc `so`; check budget)
 - [ ] GISS-E2-R (check budget)
 - [ ] NorESM1-M (download historicalMisc)
