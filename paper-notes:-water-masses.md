@@ -34,7 +34,6 @@ Additional `thetao` models (17):
 - [ ] BCC-CSM2-MR
 - [ ] BCC-ESM1
 - [ ] CAMS-CSM1-0
-- [ ] FIO-ESM-2-0 (download `historical`)
 - [ ] INM-CM4-8
 - [ ] INM-CM5-0
 - [ ] MIROC6
