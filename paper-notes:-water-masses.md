@@ -9,7 +9,7 @@
 All models have data for both the `historical` and `piControl` experiments.
 (Ticks indicates that the binning/processing has been done.)
 
-`thetao`, `so` and `wfo` models included (18):
+`thetao`, `so` and `wfo` models included (17):
 
 - [x] ACCESS-CM2
 - [x] ACCESS-ESM1-5
@@ -21,7 +21,6 @@ All models have data for both the `historical` and `piControl` experiments.
 - [x] EC-Earth3-Veg
 - [x] FGOALS-f3-L
 - [ ] HadGEM3-GC31-LL (download `historical`)
-- [ ] HadGEM3-GC31-MM (download `historical`)
 - [x] IPSL-CM6A-LR
 - [x] MIROC-ES2L
 - [x] MPI-ESM1-2-HR*
