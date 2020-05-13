@@ -71,10 +71,9 @@ CMIP5 models:
 - [x] CSIRO-Mk3-6-0
 - [x] GFDL-CM3
 - [ ] GFDL-ESM2M (download historicalMisc `so`; check budget)
-- [ ] GISS-E2-R (check budget)
 - [ ] NorESM1-M (download historicalMisc)
 
-(IPSL-CM5A-LR budget doesn't close.)
+(IPSL-CM5A-LR and GISS-E2-R budgets don't close.)
 
 
 #### Water flux into sea water (wfo)
