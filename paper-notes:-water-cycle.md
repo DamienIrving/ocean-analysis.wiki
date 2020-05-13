@@ -75,6 +75,9 @@ CMIP5 models:
 
 (IPSL-CM5A-LR and GISS-E2-R budgets don't close.)
 
+Issues to resolve:
+- Crazy salinity values dotted throughout timeseries
+
 
 #### Water flux into sea water (wfo)
 
