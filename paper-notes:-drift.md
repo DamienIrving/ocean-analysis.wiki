@@ -1,5 +1,5 @@
 When reviews come back...
-* Add these models: MRI-ESM2-0 (already processed)
+* Add these models: MRI-ESM2-0 (already processed; it does apply a heat flux correction)
 
 
 ### Abstract
