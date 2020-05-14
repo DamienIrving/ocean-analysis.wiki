@@ -58,7 +58,7 @@ Allen2019 talks about the fact that the total aerosol burden actually go up in G
 ### Data
 
 CMIP6 DAMIP models with `wfo` and `so` data:
-- [ ] CanESM5 (check budget - not in our drift paper)
+- [ ] CanESM5 (budget doesn't close on short timescales but does on longer?)
 - [ ] CNRM-CM6-1 (budget closes)
 - [ ] IPSL-CM6A-LR (budget closes)
 - [ ] HadGEM3-GC31-LL (budget closes)
