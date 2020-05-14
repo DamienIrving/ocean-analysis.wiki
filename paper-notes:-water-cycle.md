@@ -62,7 +62,7 @@ CMIP6 DAMIP models with `wfo` and `so` data:
 - [ ] CNRM-CM6-1 (budget closes)
 - [ ] IPSL-CM6A-LR (budget closes)
 - [ ] HadGEM3-GC31-LL (budget closes)
-- [ ] MRI-ESM2-0 (check budget)
+- [ ] MRI-ESM2-0 (budget closes; but volume issues)
 - [ ] NorESM2-LM (check budget)
 
 (The GISS-E2-1-G budget doesn't close.)
