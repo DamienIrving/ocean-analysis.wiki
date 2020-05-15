@@ -150,9 +150,9 @@ Variables:
 - `thetao_volcello_tbin(year, thetao, basin)`,
   "Sea Water Potential Temperature times Ocean Grid-Cell Volume binned by temperature"
 
-#### `wfo-tos-binned` directory
+#### `sf-tos-binned` directory
 
-These files contain the net water flux into the surface ocean (wfo).
+These files contain the net surface heat (hfds) and freshwater flux (wfo) at the ocean surface.
 The data are binned by sea surface temperature (tos) or the top layer of the
 full depth sea water potential temperature data (thetao), depending on which grid
 the wfo data were archived on:
@@ -160,7 +160,7 @@ https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_
 
 Variables:
 - `wfo(year, tos, basin)`, "Water Flux Into Sea Water"
-
+- `hfds(year, tos, basin)`, "Downward Heat Flux at Sea Water Surface"
 
 #### `volo-tsdist` directory
 
