@@ -150,7 +150,7 @@ Variables:
 - `thetao_volcello_tbin(year, thetao, basin)`,
   "Sea Water Potential Temperature times Ocean Grid-Cell Volume binned by temperature"
 
-#### `sf-tos-binned` directory
+#### `surface-flux-tos-binned` directory
 
 These files contain the net surface heat (hfds) and freshwater flux (wfo) at the ocean surface.
 The data are binned by sea surface temperature (tos) or the top layer of the
