@@ -4,6 +4,8 @@ Ocean freshwater budget changes under different external forcing...
 
 ### Intro
 
+[Huge list of water cycle papers](http://www.met.reading.ac.uk/~sgs02rpa/research/CWC.html)
+
 ##### Levang2015
 The water cycle is made up of all transports and fluxes of freshwater, and therefore “intensification” of the water cycle is generally used to describe, in addition to globally increased atmospheric moisture (W), an increase in total precipitation and evaporation, amplification of the existing E − P pattern, and enhanced atmospheric vapor transport Q.
 
