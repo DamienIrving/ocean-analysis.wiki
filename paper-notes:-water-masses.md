@@ -1,10 +1,16 @@
 ## Manuscripts
 
-[50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54)
+Sohail T, Zika J, Irving D, Church J (in prep) [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
+- `so_volcello_tbin(year, thetao, basin)` (dedrifted)
+- `volcello_tbin(year, thetao, basin)` (dedrifted)
+- `wfo_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
 
-[Ocean warming trends in volume percentile space](https://www.overleaf.com/project/5eb37080a4506d00014e3c00)
+Sohail et al. [Ocean warming trends in volume percentile space](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Journal of Physical Oceanography*.
+- `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
 
 [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7)
+
+
 
 ## Data
 
