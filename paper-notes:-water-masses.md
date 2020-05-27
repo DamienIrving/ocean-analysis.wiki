@@ -110,11 +110,10 @@ All models have data for both the `historical` and `piControl` experiments
 and archive the `thetao` and `so` variables.
 The limiting factor on the size of the ensembles for the various papers being written
 is the availability of the `wfo` or `hfds` variable. 
-- :heavy_check_mark: means the model has been processed
-- :white_check_mark: means the model might be included in the ensemble (the data exists) but is not yet processed
-- :no_entry_sign: means there's something (prohibitively) wrong with the data
-- :x: means the data doesn't exist
-
+- :heavy_check_mark: - has been processed
+- :white_check_mark: - might be included in the ensemble (the data exists) but not yet processed
+- :no_entry_sign: - there's something (prohibitively) wrong with the data
+- :x: - data doesn't exist
 
 | Model | `wfo` | `hfds` | problems |
 | ---   | ---   | ---    | ---      |
