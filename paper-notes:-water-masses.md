@@ -120,56 +120,51 @@ is the availability of the `wfo` or `hfds` variable.
 | ---   | ---   | ---    | ---      |
 | ACCESS-CM2 | :heavy_check_mark: | :heavy_check_mark: |  |
 | ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CanESM5-CanOE | :white_check_mark: |  | Download request |
-| CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  | 
-| EC-Earth | :white_check_mark: |  | Waiting on `wfo`, `historical` request |
-| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
-| FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
-| HadGEM3-GC31-LL | :white_check_mark: |  | Download `historical` |
-| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  | 
-| MIROC-ES2L | :heavy_check_mark: | :x: |  | 
-| MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: |  | 
-| MPI-ESM1-2-LR* :heavy_check_mark: | :heavy_check_mark: |  | 
-| NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
-| NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
-| UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
+| AWI-CM-1-1-MR | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
+| AWI-ESM-1-1-LR | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
 | BCC-CSM2-MR | :x: |  |  |
 | BCC-ESM1 | :x: |  |  |
 | CAMS-CSM1-0 | :x: |  |  |
+| CAS-ESM2-0 | :no_entry_sign: |  | `wfo` fluxes way too small |
+| CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CanESM5-CanOE | :white_check_mark: |  | Download request |
+| CESM2 | :x: |  |  |
+| CESM2-FV2 | :x: |  |  |
+| CESM2-WACCM-FV2 | :x: |  |  |
+| CESM2-WACCM | :x: |  |  |
+| CIESM | :x: |  |  |
+| CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: | high resolution |
+| CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
+| E3SM-1-0* | :white_check_mark: |  | ocean volume problem |
+| E3SM-1-1* | :white_check_mark: |  | ocean volume problem |
+| EC-Earth | :white_check_mark: |  | Waiting on `wfo`, `historical` request |
+| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
+| FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
+| FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
+| GFDL-CM4 | :x: |  |  |
+| GFDL-ESM4 | :x: |  |  |
+| GISS-E2-1-G* | :no_entry_sign: |  | `pr` dominates `wfo` |
+| GISS-E2-1-G-CC* | :no_entry_sign: |  | `pr` dominates `wfo` |
+| GISS-E2-1-H | :x: |  |  |
+| HadGEM3-GC31-LL | :white_check_mark: |  | Download `historical` |
 | INM-CM4-8 | :x: |  |  |
-- [ ] INM-CM5-0 | :x: |  |  |
-- [ ] MIROC6 | :x: |  |  |
-- [ ] GISS-E2-1-H | :x: |  |  |
-- [ ] CESM2-FV2 | :x: |  |  |
-- [ ] CESM2 | :x: |  |  |
-- [ ] CESM2-WACCM-FV2 | :x: |  |  |
-- [ ] CESM2-WACCM | :x: |  |  |
-- [ ] NorCPM1 | :x: |  |  |
-- [ ] GFDL-CM4 | :x: |  |  |
-- [ ] GFDL-ESM4 | :x: |  |  |
-- [ ] CIESM | :x: |  |  |
-- [ ] MCM-UA-1-0 | :x: |  |  |
-
-Issues (6):
-
-- [ ] CNRM-CM6-1-HR (high resolution)
-- [ ] E3SM-1-0* (ocean volume problem)
-- [ ] E3SM-1-1* (ocean volume problem)
-- [ ] FGOALS-g3 (`thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs)
-- [x] MPI-ESM1-2-HAM* (branch time issues)
-- [ ] MRI-ESM2-0 (ocean volume problem with gn and gr)
-
-Excluded (7):
-
-- [ ] AWI-CM-1-1-MR (no `areacello` or `volcello` data)
-- [ ] AWI-ESM-1-1-LR (no `areacello` or `volcello` data)
-- [x] CAS-ESM2-0 (`wfo` fluxes way too small)
-- [x] GISS-E2-1-G* (`pr` dominates `wfo`)
-- [x] GISS-E2-1-G-CC* (`pr` dominates `wfo`)
-- [ ] NESM3 (no `areacello` or `volcello` data)
-- [x] SAM0-UNICON (bad `wfo` - zero values everywhere)
+| INM-CM5-0 | :x: |  |  |
+| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  |
+| MCM-UA-1-0 | :x: |  |  |
+| MIROC-ES2L | :heavy_check_mark: | :x: |  |
+| MIROC6 | :x: |  |  |
+| MPI-ESM1-2-HAM* | :white_check_mark: |  | branch time issues |
+| MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: |  | 
+| MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: |  |
+| MRI-ESM2-0 | :white_check_mark: |  | ocean volume problem with gn and gr |
+| NESM3 | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
+| NorCPM1 | :x: |  |  |
+| NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
+| NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
+| SAM0-UNICON | :no_entry_sign: |  | bad `wfo` - zero values everywhere |
+| UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
+| Total :heavy_check_mark: | 14 | 12 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
