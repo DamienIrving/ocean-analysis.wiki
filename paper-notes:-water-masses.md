@@ -1,22 +1,4 @@
-## Manuscripts
-
-Sohail T, Zika J, Irving D, Church J (in prep) [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
-- `so_volcello_tbin(year, thetao, basin)` (dedrifted)
-- `volcello_tbin(year, thetao, basin)` (dedrifted)
-- `wfo_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
-
-Sohail et al. [Ocean warming trends in volume percentile space](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Journal of Physical Oceanography*.
-- `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
-
-[Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7)
-
-
-
 ## Data
-
-### README
-
-From the README at `/scratch/public/dbi599`...
 
 Each of the data files has extensive documentation in the file metadata.
 
@@ -38,48 +20,16 @@ Note that the coordinates used in the data files include:
 
 (Where the globe includes everything except marginal seas and land.)
 
-The code used for defining the basins can be found at:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin.py
+The [`calc_basin.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin.py) script was used for defining the basins.
 
-#### `areao-tsdist` directory
+#### `water-mass` and `surface-water-mass` directories
 
-These files contain the ocean surface area in TS coordinates.
-They were calculated using the following script:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_vol_ts_dist.py
+These files contain a variety of variables used in full-depth or surface ocean water mass analysis.
 
-The temperature and salinity values used represent the 2005-2014 monthly climatology:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_monthly_climatology.py
+Workflow: [`water_mass_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/water_mass_analysis.mk)   
+Script: [`calc_water_mass_components.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_water_mass_components.py)
 
-Variables:
-- `areacello(so, thetao, basin)`, "Grid-Cell Area for Ocean Variables"
-
-#### `surface-water-mass` directory
-
-These files contain a variety of variables used in surface ocean water mass analysis.
-They were calculated using the following script:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_water_mass_components.py
-
-Variables:
-- `areacello_sbin(year, so, basin)`,
-  "Grid-Cell Area binned by salinity"
-- `areacello_tbin(year, thetao, basin)`,
-  "Grid-Cell Area binned by temperature"
-- `so_areacello_sbin(year, so, basin)`,
-  "Sea Water Salinity times Grid-Cell Area binned by salinity"
-- `so_areacello_tbin(year, thetao, basin)`,
-  "Sea Water Salinity times Grid-Cell Area binned by temperature"
-- `thetao_areacello_sbin(year, so, basin)`,
-  "Sea Water Potential Temperature times Grid-Cell Area binned by salinity"
-- `thetao_areacello_tbin(year, thetao, basin)`,
-  "Sea Water Potential Temperature times Grid-Cell Area binned by temperature"
-
-#### `water-mass` directory
-
-These files contain a variety of variables used in (full depth) ocean water mass analysis.
-They were calculated using the following script:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_water_mass_components.py
-
-Variables:
+Full-depth variables:
 - `volcello_sbin(year, so, basin)`,
   "Ocean Grid-Cell Volume binned by salinity"
 - `volcello_tbin(year, thetao, basin)`,
@@ -93,33 +43,66 @@ Variables:
 - `thetao_volcello_tbin(year, thetao, basin)`,
   "Sea Water Potential Temperature times Ocean Grid-Cell Volume binned by temperature"
 
+Surface variables:
+- `areacello_sbin(year, so, basin)`,
+  "Grid-Cell Area binned by salinity"
+- `areacello_tbin(year, thetao, basin)`,
+  "Grid-Cell Area binned by temperature"
+- `so_areacello_sbin(year, so, basin)`,
+  "Sea Water Salinity times Grid-Cell Area binned by salinity"
+- `so_areacello_tbin(year, thetao, basin)`,
+  "Sea Water Salinity times Grid-Cell Area binned by temperature"
+- `thetao_areacello_sbin(year, so, basin)`,
+  "Sea Water Potential Temperature times Grid-Cell Area binned by salinity"
+- `thetao_areacello_tbin(year, thetao, basin)`,
+  "Sea Water Potential Temperature times Grid-Cell Area binned by temperature"
+
 #### `surface-flux-tos-binned` directory
 
 These files contain the net surface heat (hfds) and freshwater flux (wfo) at the ocean surface.
-The data are binned by sea surface temperature (tos) or the top layer of the
-full depth sea water potential temperature data (thetao), depending on which grid
-the wfo data were archived on:
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_surface_flux_histogram.py
+The data are binned by sea surface temperature (tos)
+or the top layer of the full depth sea water potential temperature data (thetao),
+depending on which grid the `wfo` data were archived on.
+
+Workflow: [`water_mass_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/water_mass_analysis.mk)  
+Script: [`calc_surface_flux_histogram.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_surface_flux_histogram.py)
 
 Variables:
 - `wfo(year, tos, basin)`, "Water Flux Into Sea Water"
 - `hfds(year, tos, basin)`, "Downward Heat Flux at Sea Water Surface"
 
-#### `volo-tsdist` directory
+#### `depth-analysis` directory
 
-These files contain the (full depth) ocean volume in TS coordinates.
-They were calculated using the following script:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_vol_ts_dist.py
+These files contain various model variables aggregated by depth and basin
+(i.e. a mean or sum over the horizontal lat/lon or i/j coordinates).
 
-The temperature and salinity values used represent the 2005-2014 monthly climatology:  
-https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_monthly_climatology.py
+Workflow: [`ocean_depth_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/ocean_depth_analysis.mk)
+Script: [`calc_basin_aggregate.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin_aggregate.py)
+
+Variables:
+- `thetao-basin-mean(year, depth, basin)`
+- `volcello-basin-sum(depth, basin)`
+
+#### `surface-lat-lon` directory
+
+The files contain various model variables re-mapped to a common lat/lon grid.
+
+Variables:
+- `wfo(year, lat, lon)`
+- `sos(year, lat, lon)`
+- `tos(year, lat, lon)`
+- `hfds(year, lat, lon)`
+
+#### `volo-tsdist` and `areao-tsdist` directories
+ 
+These files contain the (full depth) ocean volume or ocean surface area in TS coordinates.
+The temperature and salinity values used represent the 2005-2014 monthly climatology.
+
+Scripts: [`calc_vol_ts_dist.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_vol_ts_dist.py), [`calc_monthly_climatology.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_monthly_climatology.py)
 
 Variables:
 - `volcello(so, thetao, basin)`, "Ocean Grid-Cell Volume" 
-
-### Requests
-
-TODO
+- `areacello(so, thetao, basin)`, "Grid-Cell Area for Ocean Variables"
 
 ## Models
 
@@ -187,3 +170,30 @@ Excluded (7):
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
 
+## Manuscripts
+
+#### Sohail T, Zika J, Irving D, Church J (in prep). [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
+
+Variables:
+- `so_volcello_tbin(year, thetao, basin)` (dedrifted)
+- `volcello_tbin(year, thetao, basin)` (dedrifted)
+- `wfo_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
+- `wfo(year, lat, lon)`
+- `sos(year, lat, lon)`
+
+Ensemble: Models that archive `so`, `thetao` and `wfo`.
+
+#### Sohail et al (in prep). [Ocean warming trends in volume percentile space](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Journal of Physical Oceanography*.
+
+Variables:
+- `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
+- `volcello_tbin(year, thetao, basin)` (dedrifted)
+- `hfds_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
+- `thetao-basin-mean(year, depth, basin)` (dedrifted)
+- `volcello-basin-sum(depth, basin)`
+- `tos(year, lat, lon)`
+- `hfds(year, lat, lon)`
+
+Ensemble: Models that archive `thetao` and `hfds`.
+
+#### Holmes et al (in prep). [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7). *Geophysical Research Letters*.
