@@ -106,47 +106,51 @@ Variables:
 
 ## Models
 
-All models have data for both the `historical` and `piControl` experiments.
-(Ticks indicates that the binning/processing has been done.)
+All models have data for both the `historical` and `piControl` experiments
+and archive the `thetao` and `so` variables.
+The limiting factor on the size of the ensembles for the various papers being written
+is the availability of the `wfo` or `hfds` variable. 
+- :heavy_check_mark: means the model has been processed
+- :white_check_mark: means the model might be included in the ensemble (the data exists) but is not yet processed
+- :no_entry_sign: means there's something (prohibitively) wrong with the data
+- :x: means the data doesn't exist
 
-`thetao`, `so` and `wfo` models included (17):
 
-- [x] ACCESS-CM2
-- [x] ACCESS-ESM1-5
-- [x] CanESM5
-- [ ] CanESM5-CanOE (download everything)
-- [x] CNRM-CM6-1
-- [x] CNRM-ESM2-1 
-- [ ] EC-Earth (waiting on `wfo`, `historical` request)
-- [x] EC-Earth3-Veg
-- [x] FGOALS-f3-L
-- [ ] HadGEM3-GC31-LL (download `historical`)
-- [x] IPSL-CM6A-LR
-- [x] MIROC-ES2L
-- [x] MPI-ESM1-2-HR*
-- [x] MPI-ESM1-2-LR*
-- [x] NorESM2-LM#
-- [x] NorESM2-MM#
-- [x] UKESM1-0-LL
-
-Additional `thetao` models (17):
-
-- [ ] BCC-CSM2-MR
-- [ ] BCC-ESM1
-- [ ] CAMS-CSM1-0
-- [ ] INM-CM4-8
-- [ ] INM-CM5-0
-- [ ] MIROC6
-- [ ] GISS-E2-1-H
-- [ ] CESM2-FV2
-- [ ] CESM2
-- [ ] CESM2-WACCM-FV2
-- [ ] CESM2-WACCM
-- [ ] NorCPM1
-- [ ] GFDL-CM4
-- [ ] GFDL-ESM4
-- [ ] CIESM
-- [ ] MCM-UA-1-0
+| Model | `wfo` | `hfds` | problems |
+| ---   | ---   | ---    | ---      |
+| ACCESS-CM2 | :heavy_check_mark: | :heavy_check_mark: |  |
+| ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CanESM5-CanOE | :white_check_mark: |  | Download request |
+| CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  | 
+| EC-Earth | :white_check_mark: |  | Waiting on `wfo`, `historical` request |
+| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
+| FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
+| HadGEM3-GC31-LL | :white_check_mark: |  | Download `historical` |
+| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  | 
+| MIROC-ES2L | :heavy_check_mark: | :x: |  | 
+| MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: |  | 
+| MPI-ESM1-2-LR* :heavy_check_mark: | :heavy_check_mark: |  | 
+| NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
+| NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
+| UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
+| BCC-CSM2-MR | :x: |  |  |
+| BCC-ESM1 | :x: |  |  |
+| CAMS-CSM1-0 | :x: |  |  |
+| INM-CM4-8 | :x: |  |  |
+- [ ] INM-CM5-0 | :x: |  |  |
+- [ ] MIROC6 | :x: |  |  |
+- [ ] GISS-E2-1-H | :x: |  |  |
+- [ ] CESM2-FV2 | :x: |  |  |
+- [ ] CESM2 | :x: |  |  |
+- [ ] CESM2-WACCM-FV2 | :x: |  |  |
+- [ ] CESM2-WACCM | :x: |  |  |
+- [ ] NorCPM1 | :x: |  |  |
+- [ ] GFDL-CM4 | :x: |  |  |
+- [ ] GFDL-ESM4 | :x: |  |  |
+- [ ] CIESM | :x: |  |  |
+- [ ] MCM-UA-1-0 | :x: |  |  |
 
 Issues (6):
 
