@@ -121,9 +121,9 @@ is the availability of the `wfo` or `hfds` variable.
 | ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: |  |
 | AWI-CM-1-1-MR | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
 | AWI-ESM-1-1-LR | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
-| BCC-CSM2-MR | :x: |  |  |
-| BCC-ESM1 | :x: |  |  |
-| CAMS-CSM1-0 | :x: |  |  |
+| BCC-CSM2-MR | :x: | :x: |  |
+| BCC-ESM1 | :x: | :x: |  |
+| CAMS-CSM1-0 | :x: | :white_check_mark: |  |
 | CAS-ESM2-0 | :no_entry_sign: |  | `wfo` fluxes way too small |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
 | CanESM5-CanOE | :white_check_mark: |  | Download request |
