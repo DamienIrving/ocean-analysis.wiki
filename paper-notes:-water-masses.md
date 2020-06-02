@@ -147,23 +147,24 @@ is the availability of the `wfo` or `hfds` variable.
 | GISS-E2-1-G-CC* | :no_entry_sign: | :white_check_mark: | `pr` dominates `wfo` |
 | GISS-E2-1-H | :x: | :white_check_mark: |  |
 | HadGEM3-GC31-LL | :white_check_mark: | :white_check_mark: | Need to download `historical` `hfds` |
-| INM-CM4-8 | :x: |  |  |
-| INM-CM5-0 | :x: |  |  |
+| INM-CM4-8 | :x: | :x: |  |
+| INM-CM5-0 | :x: | :x: |  |
 | IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  |
-| MCM-UA-1-0 | :x: |  |  |
+| MCM-UA-1-0 | :x: | :white_check_mark: |  |
 | MIROC-ES2L | :heavy_check_mark: | :x: |  |
-| MIROC6 | :x: |  |  |
-| MPI-ESM1-2-HAM* | :white_check_mark: |  | branch time issues |
+| MIROC6 | :x: | :x: |  |
+| MPI-ESM1-2-HAM* | :white_check_mark: | :white_check_mark: | branch time issues |
 | MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: |  | 
 | MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: |  |
-| MRI-ESM2-0 | :white_check_mark: |  | ocean volume problem with gn and gr |
+| MRI-ESM2-0 | :white_check_mark: | :white_check_mark: | ocean volume problem with gn and gr |
 | NESM3 | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
-| NorCPM1 | :x: |  |  |
+| NorCPM1 | :x: | :white_check_mark: |  |
 | NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
-| SAM0-UNICON | :no_entry_sign: |  | bad `wfo` - zero values everywhere |
+| SAM0-UNICON | :no_entry_sign: | :white_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
 | Total :heavy_check_mark: | 14 | 12 |  |
+| Total :white_check_mark: |  |  |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
