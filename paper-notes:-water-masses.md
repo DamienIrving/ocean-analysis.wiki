@@ -106,8 +106,8 @@ Variables:
 
 ## Models
 
-All models have data for both the `historical` and `piControl` experiments
-and archive the `thetao` and `so` variables.
+All models listed below have archived the `thetao` and `so` variables
+for both the `historical` and `piControl` experiments.
 The limiting factor on the size of the ensembles for the various papers being written
 is the availability of the `wfo` or `hfds` variable. 
 - :heavy_check_mark: - has been processed
