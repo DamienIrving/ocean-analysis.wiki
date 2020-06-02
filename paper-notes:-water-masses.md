@@ -126,17 +126,17 @@ is the availability of the `wfo` or `hfds` variable.
 | CAMS-CSM1-0 | :x: | :white_check_mark: |  |
 | CAS-ESM2-0 | :no_entry_sign: | :white_check_mark: | `wfo` fluxes way too small |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CanESM5-CanOE | :white_check_mark: |  | Download request |
-| CESM2 | :x: |  |  |
-| CESM2-FV2 | :x: |  |  |
-| CESM2-WACCM-FV2 | :x: |  |  |
-| CESM2-WACCM | :x: |  |  |
-| CIESM | :x: |  |  |
+| CanESM5-CanOE | :white_check_mark: | :white_check_mark: | `wfo` has been downloaded <br> `hfds` needs to be downloaded |
+| CESM2 | :x: | :white_check_mark: |  |
+| CESM2-FV2 | :x: | :white_check_mark: |  |
+| CESM2-WACCM-FV2 | :x: | :white_check_mark: |  |
+| CESM2-WACCM | :x: | :white_check_mark: |  |
+| CIESM | :x: | :white_check_mark: |  |
 | CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: | high resolution |
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
-| E3SM-1-0* | :white_check_mark: |  | ocean volume problem |
-| E3SM-1-1* | :white_check_mark: |  | ocean volume problem |
+| E3SM-1-0* | :white_check_mark: | :white_check_mark: | ocean volume problem |
+| E3SM-1-1* | :white_check_mark: | :white_check_mark: | ocean volume problem |
 | EC-Earth | :white_check_mark: |  | Waiting on `wfo`, `historical` request |
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
