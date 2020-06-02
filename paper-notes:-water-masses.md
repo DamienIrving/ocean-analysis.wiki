@@ -137,16 +137,16 @@ is the availability of the `wfo` or `hfds` variable.
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | E3SM-1-0* | :white_check_mark: | :white_check_mark: | ocean volume problem |
 | E3SM-1-1* | :white_check_mark: | :white_check_mark: | ocean volume problem |
-| EC-Earth | :white_check_mark: |  | Waiting on `wfo`, `historical` request |
+| EC-Earth3 | :white_check_mark: | :white_check_mark: |  |
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
-| GFDL-CM4 | :x: |  |  |
-| GFDL-ESM4 | :x: |  |  |
-| GISS-E2-1-G* | :no_entry_sign: |  | `pr` dominates `wfo` |
-| GISS-E2-1-G-CC* | :no_entry_sign: |  | `pr` dominates `wfo` |
-| GISS-E2-1-H | :x: |  |  |
-| HadGEM3-GC31-LL | :white_check_mark: |  | Download `historical` |
+| GFDL-CM4 | :x: | :white_check_mark: |  |
+| GFDL-ESM4 | :x: | :white_check_mark: |  |
+| GISS-E2-1-G* | :no_entry_sign: | :white_check_mark: | `pr` dominates `wfo` |
+| GISS-E2-1-G-CC* | :no_entry_sign: | :white_check_mark: | `pr` dominates `wfo` |
+| GISS-E2-1-H | :x: | :white_check_mark: |  |
+| HadGEM3-GC31-LL | :white_check_mark: | :white_check_mark: | Need to download `historical` `hfds` |
 | INM-CM4-8 | :x: |  |  |
 | INM-CM5-0 | :x: |  |  |
 | IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  |
