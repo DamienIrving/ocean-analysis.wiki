@@ -164,7 +164,7 @@ is the availability of the `wfo` or `hfds` variable.
 | SAM0-UNICON | :no_entry_sign: | :white_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
 | Total :heavy_check_mark: | 14 | 12 |  |
-| Total :white_check_mark: |  |  |  |
+| Total :white_check_mark: | 8 | 23 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
