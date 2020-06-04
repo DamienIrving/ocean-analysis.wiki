@@ -127,7 +127,7 @@ is the availability of the `wfo` or `hfds` variable.
 | CAS-ESM2-0 | :no_entry_sign: | :heavy_check_mark: | `wfo` fluxes way too small |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
 | CanESM5-CanOE | :white_check_mark: | :white_check_mark: | `wfo` has been downloaded <br> `hfds` needs to be downloaded |
-| CESM2 | :x: | :white_check_mark: |  |
+| CESM2 | :x: | :heavy_check_mark: |  |
 | CESM2-FV2 | :x: | :white_check_mark: |  |
 | CESM2-WACCM-FV2 | :x: | :white_check_mark: |  |
 | CESM2-WACCM | :x: | :white_check_mark: |  |
@@ -163,8 +163,8 @@ is the availability of the `wfo` or `hfds` variable.
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | SAM0-UNICON | :no_entry_sign: | :white_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 14 | 14 |  |
-| Total :white_check_mark: | 8 | 21 |  |
+| Total :heavy_check_mark: | 14 | 15 |  |
+| Total :white_check_mark: | 8 | 20 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
