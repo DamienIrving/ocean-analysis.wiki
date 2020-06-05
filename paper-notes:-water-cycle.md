@@ -8,6 +8,8 @@ Ocean freshwater budget changes under different external forcing...
 
 ##### AR6 (Chapter 8)
 
+**Hydrological sensitivity**
+
 The Clausius-Clapeyron equation is a strong constraint on atmospheric water vapour
 which is virtually certain to increase on average globally with continued warming.
 It is very likely that observed near surface specific humidity has increased since the 1970s
@@ -78,10 +80,61 @@ There is high confidence that global mean precipitation and evaporation will inc
 at a slower rate than atmospheric water vapour per oC of global mean warming,
 driving an increase in water vapour lifetime and changes in precipitation intensity, duration and frequency.
 
+**Moisture transport**
+
 *The discussion on atmospheric moisture transport in AR6 tends to focus on ocean to land transport
 as opposed to meridional transport.*
 
+**How aerosols influence precipitation**
+
+BOX 8.1: Role of anthopogenic aerosols in water cycle changes
+
+Aerosols affect precipitation in two major pathways,
+by affecting the shortwave and longwave radiation and cloud microphysical properties.
+
+*Aerosol radiative effects on precipitation*
+
+Aerosols scatter and absorb solar radiation
+which reduces the energy available for surface evaporation and subsequent precipitation.
+In addition, cooling is incurred by the radiation that is reflected back to space
+directly by the aerosols and indirectly by the aerosol effect on cloud brightening.
+Northern Hemisphere (NH) station data indicate decreasing precipitation trends during 1950s-1980s
+which have since partially recovered.
+These changes are attributable with high confidence to anthropogenic aerosol emissions
+from North America and Europe causing dimming through reduced surface solar radiation,
+which peaked during the late-1970s and partially recovered thereafter
+following improved air quality regulations (Bonfils et al., submitted; Wild, 2012).
+The dimming over the NH causes a relative cooling there compared to the SH,
+which induces a southward shift of the northern edge of the tropical rain belt
+(Allen et al., 2014; Brönnimann et al., 2015a)...
+
+*Aerosol cloud microphysical effects*
+
+Cloud droplets nucleate on pre-existing aerosols particles which act as cloud condensation nuclei (CCN).
+Anthropogenic aerosols add CCN that produce clouds with more numerous and smaller droplets,
+slower to coalesce into raindrops and to freeze into ice hydrometeors at temperatures below 0°C. 
+Adding CCN suppresses light rainfall from shallow and short-lived clouds,
+but it is compensated by heavier rainfall from deep clouds.
+Adding aerosols to clouds in extremely clean air invigorates them
+by more efficient vapour condensation on the added drop surfaces (Koren et al., 2014; Fan et al., 2018a).
+Clouds forming in more polluted air masses (hence with more numerous and smaller drops)
+need to grow deeper to initiate rain (Freud and Rosenfeld, 2012; Konwar et al., 2012; Braga et al., 2017).
+Delaying rain initiation to greater heights transports more cloud water above the 0°C altitude
+and leads to invigoration of mixed phase precipitation and the resultant hail and cloud electrification
+(Rosenfeld et al., 2008a; Thornton et al., 2017).
+This includes the outer convective rainbands of tropical cyclones.
+There is a medium confidence that air polution enhances the flooding from them
+at the expense of the inner rain bands (Zhao et 1 al., 2018a).
+More generally, the microphysical aerosol-related processes often compensate or buffer each other
+(Stevens and Feingold, 2009).
+For example, suppressed warm rain enhances mixed phase precipitation.
+Therefore, despite the potentially large aerosol impacts on the precipitation forming processes,
+the net outcome of aerosol microphysical effects on precipitation amount has generally low confidence,
+especially when evaluated with respect to the background of high natural variability in precipitation
+(Tao et al., 2012).
+
 ##### Levang2015
+
 The water cycle is made up of all transports and fluxes of freshwater, and therefore “intensification” of the water cycle is generally used to describe, in addition to globally increased atmospheric moisture (W), an increase in total precipitation and evaporation, amplification of the existing E − P pattern, and enhanced atmospheric vapor transport Q.
 
 Several caveats should be noted regarding the representation of the water cycle in GCMs. First, although model resolution has improved in recent generations, current grid sizes still require significant topographical smoothing. Therefore, steep mountain ranges such as the Andes are represented with reduced peak heights, and narrow oceanic throughflows like the Bering Strait and Strait of Gibraltar have greatly simplified geometry. A modeling study by Schmittner et al. (2011) demonstrated that alterations to global topography can substantially change water vapor fluxes, ocean circulation, and the climate system as a whole. The highest South American peak in models presented here ranges from 3916 to 4591 m, while the Andes reach an actual height of 6962 m. This discrepancy may result in excess moisture transport across ranges such as the Andes, as discussed by Richter and Xie (2010). To combat these problems, modelers sometimes enhance orography at the expense of increasing the mean height of continents, resulting in a dry bias of atmospheric vapor content over land (Gaffen et al. 1997). In general, however, GCMs display a slightly overactive water cycle, with greater total precipitation and greater rainfall frequency than observations (Stephens et al. 2010; Tian et al. 2013; Demory et al. 2014). Nearly all current GCMs have well-documented issues with simulating tropical precipitation dynamics, particularly in the Pacific Ocean (Lin 2007; Pincus et al. 2008; Collins et al. 2011; Brown et al. 2013; Flato et al. 2013; Li and Xie 2014). A set of connected biases combine to produce an excessive cold tongue in the eastern Pacific, overly strong low-level trade winds, and an unrealistic double ITCZ flanking the equatorial Pacific (Lin 2007; Hwang and Frierson 2013).
