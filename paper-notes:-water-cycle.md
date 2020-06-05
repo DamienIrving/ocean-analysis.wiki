@@ -39,9 +39,47 @@ has been applied across a range of global climate models,
 and the global precipitation responses to different forcing agents are physically well understood
 (Fläschner et al., 2016; MacIntosh et al., 2016; Samset et al., 2016; Myhre et al., 2018a).
 
+Removing fast adjustment effects, there is high confidence based on robust physics
+and idealised CO2 forcing experiments (Fläschner et al., 2016; Pendergrass, submitted; Samset et al., 2017)
+that global mean precipitation increases at 2.1-3.1 % per degC of global mean warming,
+termed hydrological sensitivity (η) (Figure 8.3)...
+Since physical constraints cause global mean precipitation to increase more slowly
+than water vapour content per degree of warming,
+this implies an increased residence time of atmospheric water vapour (Hodnebrog et al., 2019).
+
+The actual global mean rate of precipitation change per degC of surface warming,
+apparent hydrological sensitivity (ηa), is reduced compared to hydrological sensitivity
+by the direct influence of radiative forcing agents on the atmospheric energy balance.
+Rapid atmospheric adjustments to precipitation are primarily caused by GHGs and absorbing aerosols.
+The precise magnitude of the response depends on forcing type and characteristics,
+and is understood with medium confidence based on idealised simulations
+(Fläschner et al., 2016; Samset et al., 2016).
+A range of fast precipitation adjustments to CO2 between models are attributed
+to the response of vegetation leading to a repartitioning of surface latent and sensible heat fluxes
+(DeAngelis et al., 2016).
+The range obtained from 6 CMIP5 models simulating the last glacial maximum and pre-industrial period
+(ηa=1.6-3.0 % per oC) is larger than for corresponding 4xCO2 experiment (ηa=1.3–2.6 % per oC)
+in which larger CO2 forcing suppresses precipitation response due to fast adjustments (Li et al., 2013b).
+Also contributing to the difference are vegetation and land surface changes and because evaporation
+is more sensitive to temperature in the colder state due to thermodynamic constraints.
+
 Cooling effects of anthropogenic aerosol and rapid adjustments to increases in GHGs and absorbing aerosols reduce global precipitation, offsetting increases relating to a warming climate. This explains why multi-decadal trends in global precipitation responses in the satellite era are expected to be small and difficult to confirm due to observational uncertainty. The warming influence of continued rises in CO2 concentration, combined with declining aerosol cooling, are expected to increase the importance of the slow temperature-related effects on the energy budget relative to the more rapid direct radiative forcing effects as transient climate change progresses (Shine et al., 2015; Salzmann, 2016; Myhre et al., 2018b).
 
+In summary,
+it is virtually certain that global mean precipitation and evaporation
+will increase in response to future warming.
+Global changes observed in recent decades have been suppressed by rapid adjustments
+to radiative forcings which are understood with medium confidence
+based upon a range of responses in climate models.
+It is likely that increases in multi-annual mean precipitation
+over land will be smaller than over the ocean due to declining near-surface relative humidity
+driven by increasing land-ocean thermal contrast and surface feedbacks.
+There is high confidence that global mean precipitation and evaporation will increase
+at a slower rate than atmospheric water vapour per oC of global mean warming,
+driving an increase in water vapour lifetime and changes in precipitation intensity, duration and frequency.
 
+*The discussion on atmospheric moisture transport in AR6 tends to focus on ocean to land transport
+as opposed to meridional transport.*
 
 ##### Levang2015
 The water cycle is made up of all transports and fluxes of freshwater, and therefore “intensification” of the water cycle is generally used to describe, in addition to globally increased atmospheric moisture (W), an increase in total precipitation and evaporation, amplification of the existing E − P pattern, and enhanced atmospheric vapor transport Q.
