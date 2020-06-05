@@ -6,6 +6,43 @@ Ocean freshwater budget changes under different external forcing...
 
 [Huge list of water cycle papers](http://www.met.reading.ac.uk/~sgs02rpa/research/CWC.html)
 
+##### AR6 (Chapter 8)
+
+The Clausius-Clapeyron equation is a strong constraint on atmospheric water vapour
+which is virtually certain to increase on average globally with continued warming.
+It is very likely that observed near surface specific humidity has increased since the 1970s
+(Section 2.3.1) and increases of about 7% per degC are expected for constant relative humidity...
+
+In contrast to the thermodynamic constraints controlling water vapour changes,
+global mean precipitation and evaporation are tightly linked to the atmospheric energy budget
+(Allen and Ingram, 2002; O’Gorman et al., 2012; Pendergrass and Hartmann, 2014b).
+Latent heat released through precipitation is balanced by the net atmospheric longwave radiative cooling
+minus the heating from absorbed sunlight and sensible heat flux from the surface (Figure 8.3).
+Complementary energetic arguments also apply to surface evaporation (Roderick et al., 2014; Siler et al., 2018b).
+
+Global mean precipitation response to warming was estimated as 1-3% per degC in the AR5 (Collins et al., 2013b), 
+which includes fast adjustments that scale with atmospheric forcing,
+and slow temperature-driven responses to radiative forcings
+(Andrews et al., 2010; Bala et al., 2010; Cao et al., 2012).
+The fast response is caused by near-instantaneous changes in the atmospheric energy budget
+and atmospheric properties (e.g. temperature, clouds and water vapour)
+in direct response to the radiative effects of a forcing agent (Sherwood et al., 2015).
+A further relatively fast response involves the land-surface temperature
+which responds more rapidly to radiative forcing than the ocean (Cao et al., 2012; Dong et al., 2014),
+operates mostly at the regional scale (Chadwick et al., 2019)
+and depends on the partitioning of the increased net surface radiation between latent and sensible heat and, 
+thereby, on the land hydrology (Berg et al., 2016).
+The slower temperature-dependent precipitation response (hydrological sensitivity)
+is driven by the increased atmospheric radiative cooling rate of a warming atmosphere.
+Since the AR5, the dual fast adjustment and slow response framework
+has been applied across a range of global climate models,
+and the global precipitation responses to different forcing agents are physically well understood
+(Fläschner et al., 2016; MacIntosh et al., 2016; Samset et al., 2016; Myhre et al., 2018a).
+
+Cooling effects of anthropogenic aerosol and rapid adjustments to increases in GHGs and absorbing aerosols reduce global precipitation, offsetting increases relating to a warming climate. This explains why multi-decadal trends in global precipitation responses in the satellite era are expected to be small and difficult to confirm due to observational uncertainty. The warming influence of continued rises in CO2 concentration, combined with declining aerosol cooling, are expected to increase the importance of the slow temperature-related effects on the energy budget relative to the more rapid direct radiative forcing effects as transient climate change progresses (Shine et al., 2015; Salzmann, 2016; Myhre et al., 2018b).
+
+
+
 ##### Levang2015
 The water cycle is made up of all transports and fluxes of freshwater, and therefore “intensification” of the water cycle is generally used to describe, in addition to globally increased atmospheric moisture (W), an increase in total precipitation and evaporation, amplification of the existing E − P pattern, and enhanced atmospheric vapor transport Q.
 
