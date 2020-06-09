@@ -137,7 +137,7 @@ is the availability of the `wfo` or `hfds` variable.
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | E3SM-1-0* | :white_check_mark: | :white_check_mark: | ocean volume problem |
 | E3SM-1-1* | :white_check_mark: | :white_check_mark: | ocean volume problem |
-| EC-Earth3 | :white_check_mark: | :white_check_mark: |  |
+| EC-Earth3 | :white_check_mark: | :white_check_mark: | unknown file format for one control file: `/g/data/oi10/replicas/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/piControl/r1i1p1f1/Omon/thetao/gn/v20200312/thetao_Omon_EC-Earth3_piControl_r1i1p1f1_gn_250101-250112.nc` |
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
