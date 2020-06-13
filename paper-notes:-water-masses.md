@@ -145,7 +145,7 @@ is the availability of the `wfo` or `hfds` variable.
 | GFDL-ESM4 | :x: | :heavy_check_mark: |  |
 | GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
 | GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
-| GISS-E2-1-H | :x: | :white_check_mark: |  |
+| GISS-E2-1-H | :x: | :heavy_check_mark: |  |
 | HadGEM3-GC31-LL | :white_check_mark: | :white_check_mark: | Need to download `historical` `hfds` |
 | INM-CM4-8 | :x: | :x: |  |
 | INM-CM5-0 | :x: | :x: |  |
@@ -163,8 +163,8 @@ is the availability of the `wfo` or `hfds` variable.
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | SAM0-UNICON | :no_entry_sign: | :white_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 14 | 22 |  |
-| Total :white_check_mark: | 8 | 13 |  |
+| Total :heavy_check_mark: | 14 | 23 |  |
+| Total :white_check_mark: | 8 | 12 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
