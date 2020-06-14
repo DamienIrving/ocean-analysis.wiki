@@ -150,7 +150,7 @@ is the availability of the `wfo` or `hfds` variable.
 | INM-CM4-8 | :x: | :x: |  |
 | INM-CM5-0 | :x: | :x: |  |
 | IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  |
-| MCM-UA-1-0 | :x: | :white_check_mark: |  |
+| MCM-UA-1-0 | :x: | :heavy_check_mark: |  |
 | MIROC-ES2L | :heavy_check_mark: | :x: |  |
 | MIROC6 | :x: | :x: |  |
 | MPI-ESM1-2-HAM* | :white_check_mark: | :white_check_mark: | branch time issues |
@@ -163,8 +163,8 @@ is the availability of the `wfo` or `hfds` variable.
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | SAM0-UNICON | :no_entry_sign: | :white_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 14 | 23 |  |
-| Total :white_check_mark: | 8 | 12 |  |
+| Total :heavy_check_mark: | 14 | 24 |  |
+| Total :white_check_mark: | 8 | 11 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
