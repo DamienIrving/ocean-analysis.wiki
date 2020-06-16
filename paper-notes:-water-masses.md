@@ -137,7 +137,7 @@ is the availability of the `wfo` or `hfds` variable.
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | E3SM-1-0* | :white_check_mark: | :white_check_mark: | ocean volume problem |
 | E3SM-1-1* | :white_check_mark: | :white_check_mark: | ocean volume problem |
-| EC-Earth3 | :white_check_mark: | :white_check_mark: | unknown file format for one control file: `/g/data/oi10/replicas/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/piControl/r1i1p1f1/Omon/thetao/gn/v20200312/thetao_Omon_EC-Earth3_piControl_r1i1p1f1_gn_250101-250112.nc` |
+| EC-Earth3 | :white_check_mark: | :white_check_mark: | run with downloaded replacement for `/g/data/oi10/replicas/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/piControl/r1i1p1f1/Omon/thetao/gn/v20200312/thetao_Omon_EC-Earth3_piControl_r1i1p1f1_gn_250101-250112.nc` |
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
@@ -158,13 +158,13 @@ is the availability of the `wfo` or `hfds` variable.
 | MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: |  |
 | MRI-ESM2-0 | :white_check_mark: | :white_check_mark: | ocean volume problem with gn and gr |
 | NESM3 | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
-| NorCPM1 | :x: | :white_check_mark: |  |
+| NorCPM1 | :x: | :heavy_check_mark: |  |
 | NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
-| SAM0-UNICON | :no_entry_sign: | :white_check_mark: | bad `wfo` - zero values everywhere |
+| SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 14 | 24 |  |
-| Total :white_check_mark: | 8 | 11 |  |
+| Total :heavy_check_mark: | 14 | 26 |  |
+| Total :white_check_mark: | 8 | 9 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
