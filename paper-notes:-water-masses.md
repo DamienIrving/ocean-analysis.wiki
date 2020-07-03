@@ -1,4 +1,33 @@
-## Data
+## Manuscripts
+
+#### Sohail et al (in prep). [Changes in ocean heat content driven by trends in surface heat fluxes](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Geophysical Research Letters*.
+
+Variables:
+- `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
+- `volcello_tbin(year, thetao, basin)` (dedrifted)
+- `hfds_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
+- `thetao-basin-mean(year, depth, basin)` (dedrifted)
+- `volcello-basin-sum(depth, basin)`
+- `tos(year, lat, lon)`
+- `hfds(year, lat, lon)`
+
+Ensemble: Models that archive `thetao` and `hfds`.
+
+#### Sohail T, Zika J, Irving D, Church J (in prep). [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
+
+Variables:
+- `so_volcello_tbin(year, thetao, basin)` (dedrifted)
+- `volcello_tbin(year, thetao, basin)` (dedrifted)
+- `wfo_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
+- `wfo(year, lat, lon)`
+- `sos(year, lat, lon)`
+
+Ensemble: Models that archive `so`, `thetao` and `wfo`.
+
+#### Holmes et al (in prep). [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7). *Geophysical Research Letters*.
+
+
+## CMIP6 Data
 
 Each of the data files has extensive documentation in the file metadata.
 
@@ -104,7 +133,7 @@ Variables:
 - `volcello(so, thetao, basin)`, "Ocean Grid-Cell Volume" 
 - `areacello(so, thetao, basin)`, "Grid-Cell Area for Ocean Variables"
 
-## Models
+#### Models
 
 All models listed below have archived the `thetao` and `so` variables
 for both the `historical` and `piControl` experiments.
@@ -169,30 +198,74 @@ is the availability of the `wfo` or `hfds` variable.
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
 
-## Manuscripts
 
-#### Sohail T, Zika J, Irving D, Church J (in prep). [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
+## Ocean diagnostics from MOM5 / ACCESS-CM2
 
-Variables:
-- `so_volcello_tbin(year, thetao, basin)` (dedrifted)
-- `volcello_tbin(year, thetao, basin)` (dedrifted)
-- `wfo_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
-- `wfo(year, lat, lon)`
-- `sos(year, lat, lon)`
+The ACCESS-CM2 output is at:  
+`/g/data/p66/cm2704/archive/bi889` (piControl)  
+`/g/data/p66/cm2704/archive/bj594` (historical)
 
-Ensemble: Models that archive `so`, `thetao` and `wfo`.
+e.g. `/g/data/p66/cm2704/archive/bj594/history/ocn/ocean_month.nc-20121231`
 
-#### Sohail et al (in prep). [Changes in ocean heat content driven by trends in surface heat fluxes](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Geophysical Research Letters*.
+#### Surface heat fluxes (not including surface volume flux terms)
+```
+SFCH = temp_vdiffuse_sbc + sw_heat + frazil_3d + # 3D vars  
+       temp_eta_smooth; # 2D vars
+```
 
-Variables:
-- `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
-- `volcello_tbin(year, thetao, basin)` (dedrifted)
-- `hfds_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
-- `thetao-basin-mean(year, depth, basin)` (dedrifted)
-- `volcello-basin-sum(depth, basin)`
-- `tos(year, lat, lon)`
-- `hfds(year, lat, lon)`
+#### Surface heat fluxes from surface volume fluxes
+```
+SFCV = temp_rivermix + # 3D vars
+       sfc_hflux_pme # 2D vars
+```
 
-Ensemble: Models that archive `thetao` and `hfds`.
+#### Shortwave redistribution
+```
+SWR = sw_heat # 3D vars
+```
 
-#### Holmes et al (in prep). [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7). *Geophysical Research Letters*.
+#### Vertical mixing
+```
+VMIX = temp_vdiffuse_diff_cbt + temp_nonlocal_KPP # 3D vars
+```
+
+#### Miscellaneous mixing
+```
+SMIX = mixdownslope_temp + temp_sigma_diff # 3D vars
+```
+
+#### Neutral diffusion
+```
+RMIX = temp_vdiffuse_k33 + neutral_diffusion_temp # 3D vars
+```
+
+#### Total tendency
+```
+TEN = temp_tendency # 3D vars
+```
+
+#### Total surface forcing
+```
+SFC = SFCH + SFCV
+```
+
+#### Total internal surface forcing
+```
+SFCI = SFC - rho0*Cp*THETA*SVF
+```
+where `SVF` is the accumulated total surface volume flux above the
+temperature `THETA` in m3s-1, `rho0` = 1035.0 kgm-3 and 
+`Cp` = 3992.10322329649 J kg-1 degC-1
+
+#### Total explicit mixing
+```
+MIX = VMIX+SMIX+RMIX
+```
+
+#### Numerical mixing (by residual)
+```
+NMIX = dHI/dt - SFCI - MIX
+```
+where `dHI/dt` is the internal heat content tendency (which will
+have to be calculated from the monthly average heat content as
+you've already done, although you could also try using TEN above).
