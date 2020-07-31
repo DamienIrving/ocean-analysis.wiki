@@ -8,8 +8,6 @@ Variables:
 - `hfds_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
 - `thetao-basin-mean(year, depth, basin)` (dedrifted)
 - `volcello-basin-sum(depth, basin)`
-- `tos(year, lat, lon)`
-- `hfds(year, lat, lon)`
 
 Ensemble: Models that archive `thetao` and `hfds`.
 
