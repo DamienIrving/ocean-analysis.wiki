@@ -183,7 +183,7 @@ is the availability of the `wfo` or `hfds` variable.
 | MPI-ESM1-2-HAM* | :white_check_mark: | :white_check_mark: | branch time issues |
 | MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: |  | 
 | MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: |  |
-| MRI-ESM2-0 | :white_check_mark: | :white_check_mark: | ocean volume problem with gn and gr |
+| MRI-ESM2-0 | :no_entry_sign: | :no_entry_sign: | ocean volume problem with gn and gr |
 | NESM3 | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
 | NorCPM1 | :x: | :heavy_check_mark: |  |
 | NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
@@ -191,7 +191,7 @@ is the availability of the `wfo` or `hfds` variable.
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
 | Total :heavy_check_mark: | 15 | 25 |  |
-| Total :white_check_mark: | 5 | 7 |  |
+| Total :white_check_mark: | 4 | 6 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
