@@ -153,7 +153,7 @@ is the availability of the `wfo` or `hfds` variable.
 | CAMS-CSM1-0 | :x: | :heavy_check_mark: |  |
 | CAS-ESM2-0 | :no_entry_sign: | :no_entry_sign: | `wfo` and `hfds` fluxes way too small and weird spatial pattern |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CanESM5-CanOE | :white_check_mark: | :white_check_mark: | `wfo` has been downloaded <br> `hfds` needs to be downloaded |
+| CanESM5-CanOE | :white_check_mark: | :heavy_check_mark: | `wfo` has been downloaded |
 | CESM2 | :x: | :heavy_check_mark: |  |
 | CESM2-FV2 | :x: | :heavy_check_mark: |  |
 | CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |
@@ -173,7 +173,7 @@ is the availability of the `wfo` or `hfds` variable.
 | GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
 | GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
 | GISS-E2-1-H | :x: | :white_check_mark: | Crazy hfds and temperature values? |
-| HadGEM3-GC31-LL | :white_check_mark: | :white_check_mark: | Need to download `historical` `hfds` |
+| HadGEM3-GC31-LL | :white_check_mark: | :heavy_check_mark: |  |
 | INM-CM4-8 | :x: | :x: |  |
 | INM-CM5-0 | :x: | :x: |  |
 | IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  |
@@ -190,8 +190,8 @@ is the availability of the `wfo` or `hfds` variable.
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 15 | 25 |  |
-| Total :white_check_mark: | 4 | 6 |  |
+| Total :heavy_check_mark: | 15 | 27 |  |
+| Total :white_check_mark: | 4 | 4 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
