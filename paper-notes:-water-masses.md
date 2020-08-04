@@ -172,7 +172,7 @@ is the availability of the `wfo` or `hfds` variable.
 | GFDL-ESM4 | :x: | :heavy_check_mark: |  |
 | GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
 | GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
-| GISS-E2-1-H | :x: | :white_check_mark: | Crazy hfds and temperature values? |
+| GISS-E2-1-H | :x: | :no_entry_sign: | Something wrong with the `thetao` and/or `volcello` data. Can't figure out quite what. |
 | HadGEM3-GC31-LL | :white_check_mark: | :heavy_check_mark: |  |
 | INM-CM4-8 | :x: | :x: |  |
 | INM-CM5-0 | :x: | :x: |  |
@@ -191,7 +191,7 @@ is the availability of the `wfo` or `hfds` variable.
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
 | Total :heavy_check_mark: | 15 | 27 |  |
-| Total :white_check_mark: | 4 | 4 |  |
+| Total :white_check_mark: | 4 | 3 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
