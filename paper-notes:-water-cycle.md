@@ -174,6 +174,10 @@ The horizontal atmospheric water vapor flux will intensify under projected clima
 
 [Levang and Schmidt (2020). Intergyre Salt Transport in the Climate Warming Response. Journal of Climate.](https://journals.ametsoc.org/doi/abs/10.1175/JPO-D-19-0166.1)
 
+##### Other well worded summaries
+
+Bonfils2020: Global precipitation increases as a slow response to surface warming (Allen2002), with regional spatial features that are governed by the intensification and poleward shift of current wet–dry patterns (Marvel2013, Held2006). This GHG-induced warming and precipitation increase is partly offset by AA-induced cooling (Polson2014), which produces a short-lived but larger change in global mean precipitation per degree of temperature change than GHG forcing (Wu2013,Allen2002). The uneven spatial distribution of AA emissions also yields more cooling in the Northern Hemisphere (NH) than in the Southern Hemisphere (SH). This hemispheric asymmetry induces an observed change in cross-equatorial wind19 and ocean temperature12 and a southward intertropical convergence zone (ITCZ) shift7,8,20–23, which in turn impacts rainfall in the Sahel11 and other monsoon regions15,16,24,25. The AA-driven surface cooling is due to the direct scattering of incoming solar radiation by sulfate aerosols and to aerosol indirect effects (AIEs). The latter arise from changes in the number, size and optical properties of liquid water droplets, which affect cloud albedo and lifetime20.
+
 ##### General notes on AA versus GHG forcing from AMS 2020
 
 Venkatachalam Ramaswamy is an authority on this topic
