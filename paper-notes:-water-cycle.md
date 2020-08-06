@@ -133,6 +133,16 @@ the net outcome of aerosol microphysical effects on precipitation amount has gen
 especially when evaluated with respect to the background of high natural variability in precipitation
 (Tao et al., 2012).
 
+##### Wu2013
+
+The strength of the hydrological cycle is set by the net available energy reaching Earth's surface (refs).
+
+Changes in the global hydrological cycle are driven by perturbations to the surface energy budget. At timescales longer than those associated with radiative convective equilibrium (about a month) global mean precipitation must be balanced by evaporation:
+```
+L \DeltaP =  \DeltaR_{Lnet} + \DeltaR_{Snet} - \DeltaQ_s + \DeltaR_{TOA} (1)
+```
+where `L` denotes the latent heat constant, `\DeltaP` the change in global mean precipitation, `R_{Lnet}` the net surface long wave radiation, `\DeltaR_{Snet}` the net surface short wave radiation, `\DeltaQ_s` the sensible heat flux and `\DeltaR_{TOA}` the top of the atmosphere (TOA) radiative imbalance. The net surface radiative budget is partitioned between the sensible (`\DeltaQ_s`) and latent (`\DeltaQ_l`) heat fluxes and ocean heat uptake, which can be approximated by the TOA radiative imbalance (`\DeltaR_{TOA}`) as the atmospheric heat capacity is negligible. Figure 3a shows the evolution of the above terms in the ALL simulations. A reduced air-sea temperature difference leads to a small decrease in the surface sensible heat flux. Changes in the ocean heat uptake are small. The energy budget is dominated by the two radiative terms. The increase in the net downward long wave radiation at the surface due to GHG emissions is cancelled out by the decrease in the net downward short wave radiation due to aerosol emissions (total cloud has also been decreasing), which results in a surface energy deficit since the mid-twentieth century and a weakening of the hydrological cycle. The long-term decrease in the short wave radiation at the surface is driven by anthropogenic influences, whereas the negative spikes are linked to volcanic eruptions (Fig. 3b). The decrease in the net short wave radiation at the surface is similar to the TOA increase in the outgoing short wave radiation (Fig. 3c).
+
 ##### Levang2015
 
 The water cycle is made up of all transports and fluxes of freshwater, and therefore “intensification” of the water cycle is generally used to describe, in addition to globally increased atmospheric moisture (W), an increase in total precipitation and evaporation, amplification of the existing E − P pattern, and enhanced atmospheric vapor transport Q.
