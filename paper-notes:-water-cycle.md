@@ -156,6 +156,10 @@ The surface energy budget, on the other hand, requires that the sum of surface l
 
 Me: Not sure if there are any papers looking at interhemispheric differences in water cycle response??? Given the high hydrological sensitivity to aerosols, you'd think there would be pronounced hemispheric differences...
 
+##### Lavers2015
+
+The horizontal atmospheric water vapor flux will intensify under projected climate change; the high-latitude (Arctic) exhibits the largest percentage increases, especially during DJF (and in general integrated vapor transport increases more as you move towards the poles in either hemisphere).
+
 ##### How do salinity anomalies get moved around?
 
 [Levang and Schmidt (2020). Intergyre Salt Transport in the Climate Warming Response. Journal of Climate.](https://journals.ametsoc.org/doi/abs/10.1175/JPO-D-19-0166.1)
