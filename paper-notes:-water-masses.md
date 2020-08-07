@@ -168,7 +168,7 @@ is the availability of the `wfo` or `hfds` variable.
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
-| GFDL-CM4 | :x: | :white_check_mark: | need to run `calc_water_mass_components.py` for each control file individually - doing them all at once it too slow |
+| GFDL-CM4 | :x: | :white_check_mark: | high resolution |
 | GFDL-ESM4 | :x: | :heavy_check_mark: |  |
 | GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
 | GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
