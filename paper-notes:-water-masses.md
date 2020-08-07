@@ -6,8 +6,9 @@ Variables:
 - `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
 - `volcello_tbin(year, thetao, basin)` (dedrifted)
 - `hfds_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
-- `thetao-basin-mean(year, depth, basin)` (dedrifted)
+- `thetao-basin-mean(year, depth, basin)` (dedrifted; with a Southern Ocean basin)
 - `volcello-basin-sum(depth, basin)`
+- `areacello_tbin(year, thetao, basin)`
 
 Ensemble: Models that archive `thetao` and `hfds`.
 
@@ -159,13 +160,15 @@ is the availability of the `wfo` or `hfds` variable.
 | CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |
 | CESM2-WACCM | :x: | :heavy_check_mark: |  |
 | CIESM | :x: | :heavy_check_mark: |  |
+| CMCC-CM2-SR5 | :white_check_mark: | :white_check_mark: | new model |
 | CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: | high resolution |
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | E3SM-1-0* | :no_entry_sign: | :no_entry_sign: | ocean volume problem |
 | E3SM-1-1* | :no_entry_sign: | :no_entry_sign: | ocean volume problem |
 | EC-Earth3 | :heavy_check_mark: | :heavy_check_mark: |  |
-| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  | 
+| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  |
+| EC-Earth3-Veg-LR | :white_check_mark: | :white_check_mark: | new model |
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
 | GFDL-CM4 | :x: | :white_check_mark: | high resolution |
@@ -191,7 +194,7 @@ is the availability of the `wfo` or `hfds` variable.
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
 | Total :heavy_check_mark: | 15 | 28 |  |
-| Total :white_check_mark: | 4 | 2 |  |
+| Total :white_check_mark: | 6 | 4 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
