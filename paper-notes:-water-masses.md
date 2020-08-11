@@ -1,6 +1,6 @@
 ## Manuscripts
 
-#### Sohail et al (in prep). [Changes in ocean heat content driven by trends in surface heat fluxes](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Geophysical Research Letters*.
+#### Sohail et al (in prep). [Changes in ocean heat content traced to sub-polar surface heat fluxes](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Geophysical Research Letters*.
 
 Variables:
 - `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
