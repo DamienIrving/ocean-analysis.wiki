@@ -168,7 +168,7 @@ is the availability of the `wfo` or `hfds` variable.
 | E3SM-1-1* | :no_entry_sign: | :no_entry_sign: | ocean volume problem |
 | EC-Earth3 | :heavy_check_mark: | :heavy_check_mark: |  |
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  |
-| EC-Earth3-Veg-LR | :white_check_mark: | :white_check_mark: | new model |
+| EC-Earth3-Veg-LR | :white_check_mark: | :heavy_check_mark: |  |
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
 | GFDL-CM4 | :x: | :white_check_mark: | high resolution |
@@ -193,8 +193,8 @@ is the availability of the `wfo` or `hfds` variable.
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 15 | 28 |  |
-| Total :white_check_mark: | 6 | 4 |  |
+| Total :heavy_check_mark: | 15 | 29 |  |
+| Total :white_check_mark: | 6 | 3 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
