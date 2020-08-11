@@ -160,7 +160,7 @@ is the availability of the `wfo` or `hfds` variable.
 | CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |
 | CESM2-WACCM | :x: | :heavy_check_mark: |  |
 | CIESM | :x: | :heavy_check_mark: |  |
-| CMCC-CM2-SR5 | :white_check_mark: | :white_check_mark: | new model |
+| CMCC-CM2-SR5 | :white_check_mark: | :heavy_check_mark: |  |
 | CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
 | CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: | high resolution |
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
@@ -193,8 +193,8 @@ is the availability of the `wfo` or `hfds` variable.
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
 | UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 15 | 29 |  |
-| Total :white_check_mark: | 6 | 3 |  |
+| Total :heavy_check_mark: | 15 | 30 |  |
+| Total :white_check_mark: | 6 | 2 |  |
 
 *Ocean mass budget doesn't close after de-drifting.  
 #Virtual salt flux
