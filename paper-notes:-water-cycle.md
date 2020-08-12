@@ -205,23 +205,36 @@ Allen2019 talks about the fact that the total aerosol burden actually go up in G
 
 ### Data
 
-CMIP6 DAMIP models with `wfo` and `so` data:
-- [ ] CanESM5 (budget doesn't close on short timescales but does on longer?)
-- [ ] CNRM-CM6-1 (budget closes)
-- [ ] IPSL-CM6A-LR (budget closes)
-- [ ] HadGEM3-GC31-LL (budget closes)
-- [ ] MRI-ESM2-0 (budget closes; but volume issues)
-- [ ] NorESM2-LM (budget closes)
+#### Models
 
-(The GISS-E2-1-G budget doesn't close.)
+The models listed below have relevant data available for the piControl, historical, GHG-only and AA-only experiments.
+- :heavy_check_mark: - has been processed
+- :white_check_mark: - might be included in the ensemble (the data exists) but not yet processed
+- :no_entry_sign: - there's something (prohibitively) wrong with the data
+- :x: - data doesn't exist
 
-CMIP5 models:
-- [x] CSIRO-Mk3-6-0
-- [x] GFDL-CM3
-- [ ] GFDL-ESM2M (download historicalMisc `so`; check budget)
-- [ ] NorESM1-M (download historicalMisc)
-
-(IPSL-CM5A-LR and GISS-E2-R budgets don't close.)
+| Model | MIP   | P-E | `wfo` & `so` | problems |
+| ---   | ---   | --- | ---          | ---      |
+| BCC-CSM2-MR | CMIP6 | :heavy_check_mark: | :x: |  |
+| CCSM4 | CMIP5 | :heavy_check_mark: | :x: |  |
+| CSIRO-Mk3-6-0 | CMIP5 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CNRM-CM6-1 | CMIP6 | :x: | :white_check_mark: | budget closes |
+| CanESM2 | CMIP5 | :heavy_check_mark: | :x: |  |
+| CanESM5 | CMIP6 | :heavy_check_mark: | :white_check_mark: | budget doesn't close on short timescales but does on longer? |
+| FGOALS-g2 | CMIP5 | :heavy_check_mark: | :x: |  | 
+| GFDL-CM3 | CMIP5 | :heavy_check_mark: | :heavy_check_mark: |  |
+| GFDL-ESM2M | CMIP5 | :heavy_check_mark: | :white_check_mark: | download historicalMisc `so`; check budget | 
+| GISS-E2-1-G | CMIP6 | :x: | :no_entry_sign: | budget doesn't close |
+| GISS-E2-H | CMIP5 | :heavy_check_mark: | :x: |  |
+| GISS-E2-R | CMIP5 | :heavy_check_mark: | :no_entry_sign: | budget doesn't close |
+| HadGEM3-GC31-LL | CMIP6 | :x: | :white_check_mark: | budget closes |
+| IPSL-CM5A-LR | CMIP5 | :heavy_check_mark: | :no_entry_sign: | budget doesn't close |
+| IPSL-CM6A-LR | CMIP6 | :heavy_check_mark: | :white_check_mark: | budget closes |
+| MRI-ESM2-0 | CMIP6 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
+| NorESM1-M | CMIP5 | :heavy_check_mark: | :white_check_mark: | download historicalMisc `wfo` and `so` |
+| NorESM2-LM | CMIP6 | :x: | :white_check_mark: | budget closes |
+| Total :heavy_check_mark: |  | 13 | 2 |  |
+| Total :white_check_mark: |  | 0 | 7 |  |
 
 Issues to resolve:
 - Crazy salinity values dotted throughout timeseries
