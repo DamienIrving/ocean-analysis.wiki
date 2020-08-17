@@ -309,6 +309,28 @@ He2019 (in the context of ocean heat transport) look at the transport inferred f
 from inhomogenous heat storage alone (OHT_HC) and the true advective flux (OHT_VT) which takes into account both.
 I could use a similar language. (They make a big deal out of the fact that there's a big difference between OHT_FX and OHT_VT.)
 
+### Results
+
+GHG-only experiment:
+- The precipitative and evaporative regions all increase in intensity
+- The percentage increase in precipitative intensity is greater in the high latitudes than the tropics
+- The percentage increase in evaporative intensity is greater in the Southern Hemisphere
+    - Due mainly to a stronger increase in SH evaporation, even after accounting for larger climatological values
+
+AA-only experiment:
+- The precipitative and evaporative regions all decrease in intensity (except in a few cases where Northern Hemisphere evaporation increases)
+- The percentage decrease in precipitative intensity is slightly greater in northern (versus southern) high latitudes
+- The percentage decrease in evaporative intensity is greater in the Southern Hemisphere
+
+historical experiment:
+- The precipitative and evaporative regions mostly increase in intensity (all do for NH evaporation)
+- The percentage increase in precipitative intensity is greater in the high latitudes than the tropics (the GHG influence) and marginally more so in the southern high latitudes (the AA influence)
+- The percentage increase in evaporative intensity is greater in the NH (GHGs cancelled strongly by AAs in SH; GHGs not opposed much at all by AAs in NH)???
+
+Possible explanations:
+- The fast precipitation response to GHGs (which acts to decrease precipitation) is more influential in the tropics?
+- Evaporation resposes are more sensitive in the Southern Hemisphere because there's more ocean relative to land?
+
 
 ### Random notes
 
