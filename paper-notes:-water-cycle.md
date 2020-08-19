@@ -213,28 +213,35 @@ The models listed below have relevant data available for the piControl, historic
 - :no_entry_sign: - there's something (prohibitively) wrong with the data
 - :x: - data doesn't exist
 
-| Model | MIP   | P-E | `wfo` & `so` | problems |
-| ---   | ---   | --- | ---          | ---      |
-| BCC-CSM2-MR | CMIP6 | :heavy_check_mark: | :x: |  |
-| CCSM4 | CMIP5 | :heavy_check_mark: | :x: |  |
-| CSIRO-Mk3-6-0 | CMIP5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CNRM-CM6-1 | CMIP6 | :x: | :white_check_mark: | budget closes |
-| CanESM2 | CMIP5 | :heavy_check_mark: | :x: |  |
-| CanESM5 | CMIP6 | :heavy_check_mark: | :white_check_mark: | budget doesn't close on short timescales but does on longer? |
-| FGOALS-g2 | CMIP5 | :heavy_check_mark: | :x: |  | 
-| GFDL-CM3 | CMIP5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| GFDL-ESM2M | CMIP5 | :heavy_check_mark: | :white_check_mark: | download historicalMisc `so`; check budget | 
-| GISS-E2-1-G | CMIP6 | :x: | :no_entry_sign: | budget doesn't close |
-| GISS-E2-H | CMIP5 | :heavy_check_mark: | :x: |  |
-| GISS-E2-R | CMIP5 | :heavy_check_mark: | :no_entry_sign: | budget doesn't close |
-| HadGEM3-GC31-LL | CMIP6 | :x: | :white_check_mark: | budget closes |
-| IPSL-CM5A-LR | CMIP5 | :heavy_check_mark: | :no_entry_sign: | budget doesn't close |
-| IPSL-CM6A-LR | CMIP6 | :heavy_check_mark: | :white_check_mark: | budget closes |
-| MRI-ESM2-0 | CMIP6 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
-| NorESM1-M | CMIP5 | :heavy_check_mark: | :white_check_mark: | download historicalMisc `wfo` and `so` |
-| NorESM2-LM | CMIP6 | :x: | :white_check_mark: | budget closes |
-| Total :heavy_check_mark: |  | 13 | 2 |  |
-| Total :white_check_mark: |  | 0 | 7 |  |
+##### CMIP5
+
+| Model | P-E | `wfo` & `so` | problems |
+| ---   | --- | ---          | ---      |
+| CCSM4 | :heavy_check_mark: | :x: |  |
+| CSIRO-Mk3-6-0 | :heavy_check_mark: | :heavy_check_mark: |  |
+| CanESM2 | :heavy_check_mark: | :x: |  |
+| FGOALS-g2 | :heavy_check_mark: | :x: |  | 
+| GFDL-CM3 | :heavy_check_mark: | :heavy_check_mark: |  |
+| GFDL-ESM2M | :heavy_check_mark: | :white_check_mark: | download historicalMisc `so`; check budget | 
+| GISS-E2-H | :heavy_check_mark: | :x: |  |
+| GISS-E2-R | :heavy_check_mark: | :no_entry_sign: | budget doesn't close |
+| IPSL-CM5A-LR | :heavy_check_mark: | :no_entry_sign: | budget doesn't close |
+| NorESM1-M | :heavy_check_mark: | :white_check_mark: | download historicalMisc `wfo` and `so` |
+| Total :heavy_check_mark: | 10 | 2 |  |
+| Total :white_check_mark: | 0 | 2 |  |
+
+| Model | P-E | `wfo` & `so` | problems |
+| ---   | --- | ---          | ---      |
+| BCC-CSM2-MR | :heavy_check_mark: | :x: |  |
+| CNRM-CM6-1 | :x: | :white_check_mark: | budget closes |
+| CanESM5 | :heavy_check_mark: | :white_check_mark: | budget doesn't close on short timescales but does on longer? |
+| GISS-E2-1-G | :x: | :no_entry_sign: | budget doesn't close |
+| HadGEM3-GC31-LL | :x: | :white_check_mark: | budget closes |
+| IPSL-CM6A-LR | :heavy_check_mark: | :white_check_mark: | budget closes |
+| MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
+| NorESM2-LM | :x: | :white_check_mark: | budget closes |
+| Total :heavy_check_mark: | 3 | 0 |  |
+| Total :white_check_mark: | 0 | 5 |  |
 
 Issues to resolve:
 - Crazy salinity values dotted throughout timeseries
