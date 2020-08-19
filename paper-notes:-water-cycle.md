@@ -230,6 +230,8 @@ The models listed below have relevant data available for the piControl, historic
 | Total :heavy_check_mark: | 10 | 2 |  |
 | Total :white_check_mark: | 0 | 2 |  |
 
+##### CMIP6
+
 | Model | P-E | `wfo` & `so` | problems |
 | ---   | --- | ---          | ---      |
 | BCC-CSM2-MR | :heavy_check_mark: | :x: |  |
