@@ -234,7 +234,7 @@ The models listed below have relevant data available for the piControl, historic
 
 | Model | P-E | `wfo` & `so` | problems |
 | ---   | --- | ---          | ---      |
-| ACCESS-ESM1-5 | :white_check_mark: |  |  |
+| ACCESS-ESM1-5 | :heavy_check_mark: |  |  |
 | BCC-CSM2-MR | :heavy_check_mark: | :x: |  |
 | CanESM5 | :heavy_check_mark: | :white_check_mark: | budget doesn't close on short timescales but does on longer? |
 | CESM2 | :white_check_mark: |  |  |
@@ -247,7 +247,7 @@ The models listed below have relevant data available for the piControl, historic
 | MIROC6 | :white_check_mark: |  |  |
 | MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
 | NorESM2-LM | :x: | :white_check_mark: | budget closes |
-| Total :heavy_check_mark: | 3 | 0 |  |
+| Total :heavy_check_mark: | 4 | 0 |  |
 | Total :white_check_mark: | 0 | 5 |  |
 
 Issues to resolve:
