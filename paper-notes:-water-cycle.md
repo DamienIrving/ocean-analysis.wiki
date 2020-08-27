@@ -234,9 +234,9 @@ The models listed below have relevant data available for the piControl, historic
 
 | Model | P-E | `wfo` & `so` | problems |
 | ---   | --- | ---          | ---      |
-| ACCESS-ESM1-5 | :heavy_check_mark: |  |  |
-| BCC-CSM2-MR | :heavy_check_mark: | :x: | Need to download `evspsbl` `r2i1p1f1` and `r3i1p1f1` |
-| CanESM5 | :heavy_check_mark: | :white_check_mark: | budget doesn't close on short timescales but does on longer? |
+| ACCESS-ESM1-5 | :heavy_check_mark: |  | P-E: Done all three runs |
+| BCC-CSM2-MR | :heavy_check_mark: | :x: | P-E: `r1i1p1f1` done; need to download `evspsbl` for `r2i1p1f1` and `r3i1p1f1` |
+| CanESM5 | :heavy_check_mark: | :white_check_mark: | P-E: `r1i1p1f1` done, `r[1-10]i[1-2]p1f1` available; wfo/so: budget doesn't close on short timescales but does on longer? |
 | CESM2 | :white_check_mark: |  |  |
 | CNRM-CM6-1 | :x: | :white_check_mark: | budget closes |
 | FGOALS-g3 | :white_check_mark: |  |  |
