@@ -6,6 +6,8 @@ Ocean freshwater budget changes under different external forcing...
 
 [Huge list of water cycle papers](http://www.met.reading.ac.uk/~sgs02rpa/research/CWC.html)
 
+The latest paper on observed global salinity trends and how the CMIP models do at reproducing the trends and climatology is [Cheng et al (2020)](https://journals.ametsoc.org/jcli/article/doi/10.1175/JCLI-D-20-0366.1/354497/Improved-estimates-of-changes-in-upper-ocean).
+
 ##### AR6 (Chapter 8)
 
 **Hydrological sensitivity**
