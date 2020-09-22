@@ -137,15 +137,23 @@ the net outcome of aerosol microphysical effects on precipitation amount has gen
 especially when evaluated with respect to the background of high natural variability in precipitation
 (Tao et al., 2012).
 
-##### Wu2013
+##### Wu2010, Wu2013
 
-The strength of the hydrological cycle is set by the net available energy reaching Earth's surface (refs).
+The strength of the hydrological cycle is set by the net available energy reaching Earth's surface (refs). These papers therefore examine the global mean surface energy budget,
+```
+R_Lnet + R_Snet = Q_L + Q_S + G
+```
+where (as defined in Wu2010) where `R_{Lnet}` is the net surface long wave radiation, `R_{Snet}` the net surface short wave radiation, `Q_S` the sensible heat flux, `Q_L` the latent heat flux and `G` the ocean heat uptake.
 
 Changes in the global hydrological cycle are driven by perturbations to the surface energy budget. At timescales longer than those associated with radiative convective equilibrium (about a month) global mean precipitation must be balanced by evaporation:
 ```
-L \DeltaP =  \DeltaR_{Lnet} + \DeltaR_{Snet} - \DeltaQ_s + \DeltaR_{TOA} (1)
+L \DeltaP (or \DeltaE) =  \DeltaR_{Lnet} + \DeltaR_{Snet} - \DeltaQ_s + \DeltaR_{TOA} (1)
 ```
-where `L` denotes the latent heat constant, `\DeltaP` the change in global mean precipitation, `R_{Lnet}` the net surface long wave radiation, `\DeltaR_{Snet}` the net surface short wave radiation, `\DeltaQ_s` the sensible heat flux and `\DeltaR_{TOA}` the top of the atmosphere (TOA) radiative imbalance. The net surface radiative budget is partitioned between the sensible (`\DeltaQ_s`) and latent (`\DeltaQ_l`) heat fluxes and ocean heat uptake, which can be approximated by the TOA radiative imbalance (`\DeltaR_{TOA}`) as the atmospheric heat capacity is negligible. Figure 3a shows the evolution of the above terms in the ALL simulations. A reduced air-sea temperature difference leads to a small decrease in the surface sensible heat flux. Changes in the ocean heat uptake are small. The energy budget is dominated by the two radiative terms. The increase in the net downward long wave radiation at the surface due to GHG emissions is cancelled out by the decrease in the net downward short wave radiation due to aerosol emissions (total cloud has also been decreasing), which results in a surface energy deficit since the mid-twentieth century and a weakening of the hydrological cycle. The long-term decrease in the short wave radiation at the surface is driven by anthropogenic influences, whereas the negative spikes are linked to volcanic eruptions (Fig. 3b). The decrease in the net short wave radiation at the surface is similar to the TOA increase in the outgoing short wave radiation (Fig. 3c).
+where `L` denotes the latent heat constant and `\DeltaP` (or `\DeltaE`) the change in global mean precipitation (evaporation). They approximate `G` (the ocean heat uptake) by the TOA radiative imbalance (`\DeltaR_{TOA}`) as the atmospheric heat capacity (and land heat uptake) is negligible. 
+
+Personal note: On a sub-global scale P and E don't have to both have the same change, so the above relationship works for E (which is driven my the local surface energy budget) but not P.
+
+Figure 3a shows the evolution of the above terms in the ALL simulations. A reduced air-sea temperature difference leads to a small decrease in the surface sensible heat flux. Changes in the ocean heat uptake are small. The energy budget is dominated by the two radiative terms. The increase in the net downward long wave radiation at the surface due to GHG emissions is cancelled out by the decrease in the net downward short wave radiation due to aerosol emissions (total cloud has also been decreasing), which results in a surface energy deficit since the mid-twentieth century and a weakening of the hydrological cycle. The long-term decrease in the short wave radiation at the surface is driven by anthropogenic influences, whereas the negative spikes are linked to volcanic eruptions (Fig. 3b). The decrease in the net short wave radiation at the surface is similar to the TOA increase in the outgoing short wave radiation (Fig. 3c).
 
 ##### Levang2015
 
@@ -332,22 +340,30 @@ I could use a similar language. (They make a big deal out of the fact that there
 GHG-only experiment:
 - The precipitative and evaporative regions all increase in intensity
 - The percentage increase in precipitative intensity is greater in the high latitudes than the tropics
+  - In the tropics and northern high latitudes P-E increases because both precipitation and evaporation increase but precipitation moreso (as you would expect). The percentage increase in P is particularly large in the northern high latitudes.
+  - In the southern high latitudes the increase in P is only modest, but E decreases, hence the large increase in P-E.
 - The percentage increase in evaporative intensity is greater in the Southern Hemisphere
     - Due mainly to a stronger increase in SH evaporation, even after accounting for larger climatological values
 
 AA-only experiment:
-- The precipitative and evaporative regions all decrease in intensity (except in a few cases where Northern Hemisphere evaporation increases)
+- The precipitative and evaporative regions mostly decrease in intensity (except in a few cases where Northern Hemisphere evaporation increases)
 - The percentage decrease in precipitative intensity is slightly greater in northern (versus southern) high latitudes
 - The percentage decrease in evaporative intensity is greater in the Southern Hemisphere
+  - The SH behaves as you'd expect (small decrease in P and larger decrease in E), but in NH the decrease in P is more pronounced and is closer to the decrease in E (which is similar to the SH)
 
 historical experiment:
 - The precipitative and evaporative regions mostly increase in intensity (all do for NH evaporation)
 - The percentage increase in precipitative intensity is greater in the high latitudes than the tropics (the GHG influence) and marginally more so in the southern high latitudes (the AA influence)
 - The percentage increase in evaporative intensity is greater in the NH (GHGs cancelled strongly by AAs in SH; GHGs not opposed much at all by AAs in NH)???
 
+Key observations:
+- GHGs cause a strong increase in SH evaporation
+- AAs cause a strong reduction in NH precipitation (the influence increases as you go north in P-E regions). Their influence on evaporation is less hemispherically skewed.
+- The high latitude regions have a similar change in P-E for opposite reasons 
+
 Possible explanations:
 - The fast precipitation response to GHGs (which acts to decrease precipitation) is more influential in the tropics?
-- Evaporation resposes are more sensitive in the Southern Hemisphere because there's more ocean relative to land?
+- Evaporation responses are more sensitive in the Southern Hemisphere because there's more ocean relative to land?
 
 
 ### Random notes
