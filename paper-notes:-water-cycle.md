@@ -251,15 +251,15 @@ The models listed below have relevant data available for the piControl, historic
 | CanESM5 | :heavy_check_mark: | :white_check_mark: | P-E: `r1i1p1f1` done, `r[1-10]i[1-2]p1f1` available <br>wfo/so: budget doesn't close on short timescales but does on longer? |
 | CESM2 | :heavy_check_mark: |  | P-E: `r1i1p1f1` done; need to download `pr` and `evspsbl` for `r2i1p1f1` and `r3i1p1f1` |
 | CNRM-CM6-1 | :x: | :white_check_mark: | budget closes |
-| FGOALS-g3 | :white_check_mark: |  |  |
-| GFDL-ESM4 | :white_check_mark: |  |  |
+| FGOALS-g3 | :heavy_check_mark: |  |  |
+| GFDL-ESM4 | :heavy_check_mark: |  |  |
 | GISS-E2-1-G | :x: | :no_entry_sign: | budget doesn't close |
 | HadGEM3-GC31-LL | :x: | :white_check_mark: | budget closes |
 | IPSL-CM6A-LR | :heavy_check_mark: | :white_check_mark: | budget closes |
 | MIROC6 | :white_check_mark: |  |  |
 | MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
 | NorESM2-LM | :x: | :white_check_mark: | budget closes |
-| Total :heavy_check_mark: | 4 | 0 |  |
+| Total :heavy_check_mark: | 6 | 0 |  |
 | Total :white_check_mark: | 0 | 5 |  |
 
 Issues to resolve:
