@@ -256,11 +256,11 @@ The models listed below have relevant data available for the piControl, historic
 | GISS-E2-1-G | :x: | :no_entry_sign: | budget doesn't close |
 | HadGEM3-GC31-LL | :x: | :white_check_mark: | budget closes |
 | IPSL-CM6A-LR | :heavy_check_mark: | :white_check_mark: | budget closes |
-| MIROC6 | :white_check_mark: |  |  |
+| MIROC6 | :heavy_check_mark: |  |  |
 | MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
 | NorESM2-LM | :x: | :white_check_mark: | budget closes |
-| Total :heavy_check_mark: | 6 | 0 |  |
-| Total :white_check_mark: | 0 | 5 |  |
+| Total :heavy_check_mark: | 8 | 0 |  |
+| Total :white_check_mark: | 1 | 5 |  |
 
 Issues to resolve:
 - Crazy salinity values dotted throughout timeseries
