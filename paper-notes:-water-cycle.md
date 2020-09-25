@@ -260,7 +260,7 @@ The models listed below have relevant data available for the piControl, historic
 | MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
 | NorESM2-LM | :x: | :white_check_mark: | budget closes |
 | Total :heavy_check_mark: | 8 | 0 |  |
-| Total :white_check_mark: | 1 | 5 |  |
+| Total :white_check_mark: | 0 | 5 |  |
 
 Issues to resolve:
 - Crazy salinity values dotted throughout timeseries
