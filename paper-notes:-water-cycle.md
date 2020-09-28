@@ -337,7 +337,7 @@ I could use a similar language. (They make a big deal out of the fact that there
 
 ### Results
 
-TODO: Add a globe region. I suspect the world is warming but the water cycle hasn't amplified because AAs have an outsized influence.
+Note that in the historical runs even though the planet is warming in all the models, the water cycle (specifically, global P or E) has intensified in some models and weakened in others (presumably due to the outsized influence of AAs). 
 
 Overall comments on single forcing runs:
 - The tropical precip region behaves more or less as you'd expect in a warming/cooling world
