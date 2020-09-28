@@ -337,33 +337,67 @@ I could use a similar language. (They make a big deal out of the fact that there
 
 ### Results
 
-GHG-only experiment:
+TODO: Add a globe region. I suspect the world is warming but the water cycle hasn't amplified because AAs have an outsized influence.
+
+Overall comments on single forcing runs:
+- The tropical precip region behaves more or less as you'd expect in a warming/cooling world
+- Deviations from expected behaviour in the evap dominated regions appear to be explained by area effects
+- Deviations drom expected behaviour in the high latitude precip regions don't have a clear explanation yet
+
+#### GHG-only experiment
+
+Expected warming world response:
+- Increases in P and E. 
+- In P dominated regions you'd expect the increase in P to be stronger (leading to an increase in P-E).
+- In E dominated regions you'd expect the increase in E to be stronger (leading to a decrease in P-E).
+
+Broad observations:
 - The precipitative and evaporative regions all increase in intensity
-- The percentage increase in precipitative intensity is greater in the high latitudes than the tropics
-  - In the tropics and northern high latitudes P-E increases because both precipitation and evaporation increase but precipitation moreso (as you would expect). The percentage increase in P is particularly large in the northern high latitudes.
-  - In the southern high latitudes the increase in P is only modest, but E decreases, hence the large increase in P-E.
-- The percentage increase in evaporative intensity is greater in the Southern Hemisphere
-    - Due mainly to a stronger increase in SH evaporation, even after accounting for larger climatological values
+- The size of the evaporative regions increase at the expense of the high latitude precipitation regions. This is more pronounced in the SH.
 
-AA-only experiment:
-- The precipitative and evaporative regions mostly decrease in intensity (except in a few cases where Northern Hemisphere evaporation increases)
-- The percentage decrease in precipitative intensity is slightly greater in northern (versus southern) high latitudes
-- The percentage decrease in evaporative intensity is greater in the Southern Hemisphere
-  - The SH behaves as you'd expect (small decrease in P and larger decrease in E), but in NH the decrease in P is more pronounced and is closer to the decrease in E (which is similar to the SH)
+Regional observations:
+- *Tropical precip*: The tropics show the expected warming world response. Both P and E increase, but P moreso and P-E increases.
+- *SH evap*: The increase in E is relatively strong (evap area expansion is stronger in SH) and the increase in P is simply on par with other regions, so the P-E decrease is quite strong.
+- *NH evap*: The increase in E is relatively weak (evap area expansion is weaker in NH) and the increase in P is on par with the other regions, so the P-E decrease is quite weak.
+- *SH precip*: The increase in P is relatively weak (not sure why?) but E actually decreases (perhaps due to decrease in area, but I don't think that completely explains it) so P-E increases as you'd expect in a warming world.
+- *NH precip*: The increase in P is relatively strong (not sure why?) while the increase in E is less remarkable, so P-E increases possibly a little more than you'd expect in a warming world.
 
-historical experiment:
-- The precipitative and evaporative regions mostly increase in intensity (all do for NH evaporation)
-- The percentage increase in precipitative intensity is greater in the high latitudes than the tropics (the GHG influence) and marginally more so in the southern high latitudes (the AA influence)
-- The percentage increase in evaporative intensity is greater in the NH (GHGs cancelled strongly by AAs in SH; GHGs not opposed much at all by AAs in NH)???
+#### AA-only experiment
 
-Key observations:
-- GHGs cause a strong increase in SH evaporation
-- AAs cause a strong reduction in NH precipitation (the influence increases as you go north in P-E regions). Their influence on evaporation is less hemispherically skewed.
-- The high latitude regions have a similar change in P-E for opposite reasons 
+Expected cooling world response:
+- Declines in P and E.
+- In P dominated regions you'd expect the decline in P to be stronger (leading to a decrease in P-E).
+- In E dominated regions you'd expect the decline in E to the stronger (leading to an increase in P-E).
 
-Possible explanations:
-- The fast precipitation response to GHGs (which acts to decrease precipitation) is more influential in the tropics?
-- Evaporation responses are more sensitive in the Southern Hemisphere because there's more ocean relative to land?
+Broad observations:
+- Precipitation decreases in all five regions. Expressed as a percentage change, the declines get stronger as you move further north.
+- Evaporation decreases in all regions except the SH precip region. The decline is especially strong in the NH precip region and marginally more pronounced in the SH evap region versus the NH evap. 
+- The evap region discrepancy appears to be explained by the fact that the area of the SH evap region decreases markedly, whereas the NH evap region increases in area (presumably due to a southward shift in the ITCZ?).
+
+Regional observations:
+- *Tropical precip*: The tropics show the expected cooling world response. Both P and E decline, but P moreso and thus P-E decreases, as you'd expect in a cooling world.
+- *SH evap*: The decline in P is relatively weak (AAs have more influence on rainfall decline as you go north) and decline in E is relatively strong (due to shrinking area), so P-E increase is quite strong.
+- *NH evap*: The decline in P is relatively strong (AAs have more influence on rainfall decline as you go north) and the decline in E is relatively weak (due to increasing area), so the P-E increase is quite weak (in some models P-E actually decreases). 
+- *SH precip*: The decline in P is relatively weak (AAs have more influence on rainfall decline in NH) but the decline in E is non-existent (the ensemble median is close to zero change) so P-E decreases as you'd expect in a cooling world. The unchanging E is a bit of a mystery (it doesn't appear to be related to area effects).
+- *NH precip*: The decline in P is relatively strong (AAs have more influence on rainfall decline in NH) but so is the decline in E (not sure why because not related to area) so P-E decreases as you'd expect in a cooling world (maybe marginally more so than the SH precip region)
+
+#### historical experiment
+
+Broad observations:
+- Precipitation increases for some models/regions and decreases for others. Expressed as a percentage change, more models show an increase in precipitation in the SH and a decrease in the NH (i.e. due to the AA influence)
+- The precipitative and evaporative regions essentially increase in intensity in the SH precip, NH evap and NH precip regions but show mixed change in SH evap and tropics
+- There is very little ensemble median change in the area of the SH evap region
+  - The relatively large increase in area associated with GHG forcing is cancelled by the relatively large decrease by AA forcing
+- The area of the SH precip region decreases
+  - So the SH evap region expands to the south (GHG forcing) and contracts to the north (AA forcing)  
+- The area of the NH evap region increases a little (both AA and GHG forcing)
+
+Regional observations:
+- *Tropical precip*: The models are fairly evenly spread between increases and decreases in P, E and P-E. 
+- *SH evap*: The models are fairly evenly spread between increases and decreases in P, E and P-E. There's probably no change in E because the area remains unchanged (due to competing influence of AAs and GHGs). P doesn't decrease like it does in the NH evap region because AA induced P decline is less pronounced in SH.
+- *NH evap*: All models show a decrease in P-E (i.e. amplification of the evaporation dominance). Individually, the ensemble P and E changes are a mix of positive and negative values, but in general there's a skew towards decreased P (consistent with AAs reducing P more in the NH) and increased E (consistent with the increase in area that both AAs and GHGs cause).
+- *SH precip*: The models skew towards an increase in P and a decrease in E (due to GHG forced decrease in area), resulting in an increase in P-E (i.e. amplication of the P dominance).
+- *NH precip*: The models very slightly skew towards a decrease in P but show a decrease in E (due to strong AA forced decline - not sure why it's strong), so overall P-E increases. 
 
 
 ### Random notes
