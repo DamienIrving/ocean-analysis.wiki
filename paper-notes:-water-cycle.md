@@ -190,6 +190,10 @@ The horizontal atmospheric water vapor flux will intensify under projected clima
 
 Bonfils2020: Global precipitation increases as a slow response to surface warming (Allen2002), with regional spatial features that are governed by the intensification and poleward shift of current wet–dry patterns (Marvel2013, Held2006). This GHG-induced warming and precipitation increase is partly offset by AA-induced cooling (Polson2014), which produces a short-lived but larger change in global mean precipitation per degree of temperature change than GHG forcing (Wu2013,Allen2002). The uneven spatial distribution of AA emissions also yields more cooling in the Northern Hemisphere (NH) than in the Southern Hemisphere (SH). This hemispheric asymmetry induces an observed change in cross-equatorial wind19 and ocean temperature12 and a southward intertropical convergence zone (ITCZ) shift7,8,20–23, which in turn impacts rainfall in the Sahel11 and other monsoon regions15,16,24,25. The AA-driven surface cooling is due to the direct scattering of incoming solar radiation by sulfate aerosols and to aerosol indirect effects (AIEs). The latter arise from changes in the number, size and optical properties of liquid water droplets, which affect cloud albedo and lifetime20.
 
+##### Other relevant papers on AA versus GHG forcing
+
+[Wang et al (2020)](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020GL089919) look at the GHG-only and AA-only experiments in CMIP5 band CMIP6. They find that the SH jet moves poleward in the GHG-only experiment. It weakens in the AA-only experiment but stays in the same location. 
+
 ##### General notes on AA versus GHG forcing from AMS 2020
 
 Venkatachalam Ramaswamy is an authority on this topic
