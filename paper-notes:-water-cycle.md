@@ -6,6 +6,66 @@ Ocean freshwater budget changes under different external forcing...
 
 ### Intro
 
+1. General characteristics of the water cycle
+2. The basic "wet get wetter, dry get drier" P-E response in a warming world
+3. Deviations from WGWDGD
+
+##### General characteristics of the global water cycle
+
+Moisture from the evaporation-dominated sub-tropical oceans is transported north and south. There's also a net transport from the oceans (mainly Atlantic) to the land. 
+
+##### The basic "wet get wetter, dry get drier" P-E response in a warming world
+
+Atmospheric moisture content increases at 7\% per degC: The Clausius-Clapeyron equation is a strong constraint on atmospheric water vapour which is virtually certain to increase on average globally with continued warming. It is very likely that observed near surface specific humidity has increased since the 1970s (Section 2.3.1) and increases of about 7\% per degC are expected for constant relative humidity... [AR6, Chapter 8]
+
+Everything else being equal, this means a "wet get wetter, dry get drier" response:
+* The rich-get-richer hypothesis (Held and Soden 2006; Chou et al. 2009), associated with thermodynamic increases in moisture transport, would lead to wet regions becoming wetter and dry regions becoming drier in the absence of compensating circulation changes.
+* As Held and Soden (2006) point out, a warming atmosphere will cause an increase in atmospheric water vapor. Hence, even if the circulation were to remain fixed, it would be expected that the transports of water vapor would intensify. Consequently, under these assumptions, the pattern of P − E will remain the same but the values will become more extreme, making wet regions wetter and dry regions drier.
+
+This amplification of the P–E pattern is corroborated by an observed “fresh get fresher, salty get saltier” salinity response to warming.
+
+##### Deviations from WGWDGD
+
+[Seager et al, 2010](https://journals.ametsoc.org/jcli/article/23/17/4651/32691):
+* Contributions to changes in P−E can be separated into those caused thermodynamically by changes in specific humidity, dynamically by changes in circulation, and by changes in moisture transports by transient eddies. The thermodynamic and dynamic contributions can be further separated into advective and divergent components.
+* Looked at 
+* The subtropical dry zones expand poleward.
+* Weakening of the tropical divergent circulation partially opposes the thermodynamic contribution by creating a tendency to decreased P − E in the ITCZ and to increased P − E in the descending branches of the Walker and Hadley cells.
+The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward. Subtropical drying and poleward moistening are also contributed to by an increase in poleward moisture transport by transient eddies.
+
+##### Models are our good tool for understanding anthropogenic changes
+
+Many of the studies discussed above look at models because the observations aren't great.
+
+
+Observations (especially of evaporation) are spatially incomplete and don't go back far in time, which is why much of what we know about forced changes to the global freshwater budget are derived from state-of-the-art climate models. Single forcing model experiments, such as those conducted as part of CMIP5 \citep{Taylor2012}, are also required to understand the separate influence of GHGs and AAs. Studies in this area...
+
+
+##### Aside: Hydrological sensitivity
+
+[Flaschner et al (2016)](https://journals.ametsoc.org/jcli/article/29/2/801/35866/Understanding-the-Intermodel-Spread-in-Global-Mean)  
+[Pendergrass (2020)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL089964)
+
+Global mean precipitation (and evaporation) increase at a lower rate (which implies an increased residence time for atmospheric water vapour).
+
+In contrast to the thermodynamic constraints controlling water vapour changes, global mean precipitation and evaporation are tightly linked to the atmospheric energy budget (Allen and Ingram, 2002; O’Gorman et al., 2012; Pendergrass and Hartmann, 2014b). Latent heat released through precipitation is balanced by the net atmospheric longwave radiative cooling minus the heating from absorbed sunlight and sensible heat flux from the surface (Figure 8.3). Complementary energetic arguments also apply to surface evaporation (Roderick et al., 2014; Siler et al., 2018b).
+
+In a warming climate, the primary mechanism responsible for a global mean increase in precipitation is the so-called "slow" temperature-driven response driven by the increased radiative cooling rate of a warming atmosphere. Physical arguments and idealised GHG forcing experiments (Fläschner et al., 2016; Pendergrass, submitted; Samset et al., 2017) suggest that under this mechanism global mean precipitation increases at 2.1-3.1 \% per degC of global mean warming, which is referred to as the planetary hydrological sensitivity.
+
+The actual global mean rate of precipitation/evaporation change per degC of surface warming, referred to as the apparent hydrological sensitivity, is reduced compared to hydrological sensitivity due to a "fast" response caused by near-instantaneous changes in the atmospheric energy budget and atmospheric properties (e.g. temperature, clouds and water vapour) in direct response to the radiative effects of a forcing agent (Sherwood et al., 2015). These rapid atmospheric adjustments to precipitation are primarily caused by GHGs and absorbing aerosols.
+
+The fast and slow responses to GHG forcing oppose one another, while for AAs they reinforce, meaning that the overall influence of AAs on global mean precipitation (per unit forcing) is higher than for GHGs. 
+
+The global mean precipitation response to warming was estimated as 1-3\% per degC in the AR5 (Collins et al., 2013b).
+
+We haven't seen a detectable increase in global mean precipitation over the historical period: Cooling effects of anthropogenic aerosol and rapid adjustments to increases in GHGs and absorbing aerosols reduce global precipitation, offsetting increases relating to a warming climate. This explains why multi-decadal trends in global precipitation responses in the satellite era are expected to be small and difficult to confirm due to observational uncertainty. [AR6, Chapter 8] 
+
+
+### Literature
+
+Two big reviews from [Allan et al (2020)](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14337)
+and [Yu et al (2020)](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14354#nyas14354-fig-0001).
+
 [Huge list of water cycle papers](http://www.met.reading.ac.uk/~sgs02rpa/research/CWC.html)
 
 The latest paper on observed global salinity trends and how the CMIP models do at reproducing the trends and climatology is [Cheng et al (2020)](https://journals.ametsoc.org/jcli/article/doi/10.1175/JCLI-D-20-0366.1/354497/Improved-estimates-of-changes-in-upper-ocean).
