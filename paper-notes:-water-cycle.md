@@ -94,6 +94,7 @@ The global mean precipitation response to warming was estimated as 1-3\% per deg
 
 We haven't seen a detectable increase in global mean precipitation over the historical period: Cooling effects of anthropogenic aerosol and rapid adjustments to increases in GHGs and absorbing aerosols reduce global precipitation, offsetting increases relating to a warming climate. This explains why multi-decadal trends in global precipitation responses in the satellite era are expected to be small and difficult to confirm due to observational uncertainty. [AR6, Chapter 8] 
 
+[Wu et al 2013](https://www-nature-com.wwwproxy1.library.unsw.edu.au/articles/nclimate1932): Analysing CMIP5 historical simulations, we find for the first time that there was a detectable weakening of the hydrological cycle (i.e. global mean precipitation) between the 1950s and the 1980s, attributable to increased anthropogenic aerosols, after which the hydrological cycle recovered as a result of increasing greenhouse gas concentrations. The net result of these two counter-acting effects is an insignificant trend in the global hydrological cycle, but the individual influence of each is substantial.
 
 ### Literature
 
