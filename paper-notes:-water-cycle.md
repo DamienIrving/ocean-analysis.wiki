@@ -8,7 +8,7 @@ Ocean freshwater budget changes under different external forcing...
 
 1. General characteristics of the water cycle
 2. The basic "wet get wetter, dry get drier" P-E response in a warming world
-3. Deviations from WGWDGD
+3. Deviations from WGWDGD (on a large scale - not interested in the myriad of small scale differences)
 
 ##### General characteristics of the global water cycle
 
@@ -24,7 +24,7 @@ Everything else being equal, this means a "wet get wetter, dry get drier" respon
 
 This amplification of the P–E pattern is corroborated by an observed “fresh get fresher, salty get saltier” salinity response to warming.
 
-##### Deviations from WGWDGD
+##### Deviations from WGWDGD (large scale)
 
 [Siler et al, 2019](https://link-springer-com.wwwproxy1.library.unsw.edu.au/article/10.1007/s00382-018-4359-0) explain things from an evaporation perspective...
 
@@ -373,6 +373,9 @@ Also, most models that do archive wfo don't archive all the components,
 but you could probably get a good picture just from pr, evs and friver.
 
 ### My approach
+
+Precipitation and evaporation timeseries are very noisy.
+Better to look at cumulative anomaly (which is something you can do with models - due to control experiment - but not observations).
 
 A key advance from my excess energy paper is that by using the netTOA, ocean surface heat flux and OHC data,
 you can infer anomalous heat transports rather than having to calculate them directly
