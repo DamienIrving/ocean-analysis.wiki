@@ -26,7 +26,13 @@ This amplification of the P–E pattern is corroborated by an observed “fresh 
 
 ##### Deviations from WGWDGD
 
+[Siler et al, 2019](https://link-springer-com.wwwproxy1.library.unsw.edu.au/article/10.1007/s00382-018-4359-0) explain things from an evaporation perspective...
+
 Contributions to changes in P−E can be separated into those caused thermodynamically by changes in specific humidity, dynamically by changes in circulation, and by changes in moisture transports by transient eddies. The thermodynamic and dynamic contributions can be further separated into advective and divergent components ([Seager et al, 2010](https://journals.ametsoc.org/jcli/article/23/17/4651/32691)).
+
+Thermodynamic changes:
+* Proportionally larger evaporation increases over the subtropical oceans relative to the equatorial convergence zones. The suppressed evaporation increases over low latitudes (∼1%/°C) are partly explained by rapid adjustments to CO2 increases and uptake of heat by the ocean compared with high latitudes. ([Siler et al, 2019](https://link-springer-com.wwwproxy1.library.unsw.edu.au/article/10.1007/s00382-018-4359-0))
+* At higher latitudes, evaporation is further increased by the expansion of open water area as sea and lake ice melts with warming. [Allan et al (2020)](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14337)
 
 Dynamic changes: 
 * The subtropical dry zones expand poleward.
@@ -36,9 +42,19 @@ Dynamic changes:
 Transient eddies:
 * Subtropical drying and poleward moistening are also contributed to by an increase in poleward moisture transport by transient eddies (Seager et al, 2010)
 
+Land surface:
+* Over land, evaporation is regulated by energy fluxes over wet regions, with atmospheric vapor pressure and aerodynamics playing an important role, but for drier regions evaporation is limited by surface water availability.31, 103 Changes in P–E over drier continental regions are consequently dominated by precipitation changes31 that are strongly determined by alteration in atmospheric circulation.
+* While increased moisture transport into wet parts of the atmospheric circulation will amplify P–E patterns globally, the interactions of geography, atmospheric circulation, human activities, and feedbacks involving vegetation and soil moisture lead to a complex regional response over land. However, multiple lines of evidence indicate that the contrast between wet and dry meteorological regimes, seasons, and events will amplify as moisture fluxes increase in a warming climate.
 
+##### Aerosols have been somewhat overlooked (as has the historical period)
 
-##### Models are our good tool for understanding anthropogenic changes
+Many of those studies focus on idealised CO2 experiments or future simulations with strong GHG forcing relative to AAs.
+
+We know aerosols have a big impact on precipitation in relation to the global total (e.g. [Samset et al 2018](https://agupubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1002/2017GL076079)), southward shift of the ITCZ and drying the East Asian monsoon ([Wang et al 2016](https://journals.ametsoc.org/jcli/article/29/14/5175/35308/Comparison-of-Climate-Response-to-Anthropogenic)), so it would be useful to put those impacts in context.  
+
+Studies of changes in the global energy budget have done this by looking at single forcing experiments. We'll do that here, using a simplified model of the global water cycle to compare and contrast the influence of GHGs and AAs on historical changes.
+
+##### Aside: Models are our good tool for understanding anthropogenic changes
 
 Many of the studies discussed above look at models because the observations aren't great ([Yu et al, 2020](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14354#nyas14354-fig-0001)):
 * P and E are notoriously difficult to observe.
@@ -47,7 +63,6 @@ Many of the studies discussed above look at models because the observations aren
 Measurement mission in 2014 has significantly improved global observations of P.
 
 Observations (especially of evaporation) are spatially incomplete and don't go back far in time, which is why much of what we know about forced changes to the global freshwater budget are derived from state-of-the-art climate models. Single forcing model experiments, such as those conducted as part of CMIP5 \citep{Taylor2012}, are also required to understand the separate influence of GHGs and AAs. Studies in this area...
-
 
 ##### Aside: Hydrological sensitivity
 
