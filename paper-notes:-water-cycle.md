@@ -38,7 +38,7 @@ Dynamic changes:
 * The subtropical dry zones expand poleward. (Seager2010)
 * Weakening of the tropical divergent circulation partially opposes the thermodynamic contribution by creating a tendency to decreased P − E in the ITCZ and to increased P − E in the descending branches of the Walker and Hadley cells.
 * The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward.
-* The tropical mean increase in precipitation is due to the residual between the positive thermodynamic change due to increased specific humidity and the decreased convective mass flux due to the weakening of the circulation.
+* The tropical mean increase in precipitation is due to the residual between the positive thermodynamic change due to increased specific humidity and the decreased convective mass flux due to the weakening of the circulation ([Chadwick et al, 2013](https://journals-ametsoc-org.wwwproxy1.library.unsw.edu.au/jcli/article/26/11/3803/34116/Spatial-Patterns-of-Precipitation-Change-in-CMIP5))
 
 Transient eddies:
 * Subtropical drying and poleward moistening are also contributed to by an increase in poleward moisture transport by transient eddies (Seager et al, 2010)
@@ -50,11 +50,11 @@ Land surface:
 
 ##### Aerosols have been somewhat overlooked (as has the historical period)
 
-Many of those studies focus on idealised CO2 experiments or future simulations with strong GHG forcing relative to AAs.
+Many of the WGWDGD studies focus on idealised CO2 experiments or future simulations with strong GHG forcing relative to AAs.
 
-We know aerosols have a big impact on precipitation in relation to the global total (e.g. [Samset et al 2018](https://agupubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1002/2017GL076079)), southward shift of the ITCZ and drying the East Asian monsoon ([Wang et al 2016](https://journals.ametsoc.org/jcli/article/29/14/5175/35308/Comparison-of-Climate-Response-to-Anthropogenic)), so it would be useful to put those impacts in context.  
+We know aerosols have a big impact on precipitation in relation to the global total (e.g. [Kvalevåg et al, 2013](https://agupubs.onlinelibrary.wiley.com/doi/10.1002/grl.50318), [Samset et al 2018](https://agupubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1002/2017GL076079)) and are responsible for a southward shift of the ITCZ and drying of the East Asian monsoon ([Wang et al 2016](https://journals.ametsoc.org/jcli/article/29/14/5175/35308/Comparison-of-Climate-Response-to-Anthropogenic)), so it would be useful to put those impacts in the WGWDGD context.  
 
-Studies of changes in the global energy budget have done this by looking at single forcing experiments. We'll do that here, using a simplified model of the global water cycle to compare and contrast the influence of GHGs and AAs on historical changes.
+Studies of changes in the global energy budget have done this by looking at single forcing experiments. We'll do that here, using a simplified model of the global water cycle to compare and contrast the separate influence of GHGs and AAs on historical changes in the global water cycle.
 
 ##### Aside: Models are our good tool for understanding anthropogenic changes
 
