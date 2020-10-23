@@ -38,6 +38,7 @@ Thermodynamic changes:
 
 Dynamic changes: 
 * The subtropical dry zones expand poleward. (Seager2010)
+* From Hegerl et al (2013): General circulation models (GCMs) generally simulate an expansion of the Hadley cells as the globe warms, with associated poleward migration of subtropical aridity and storm tracks, but the size varies and there is limited agreement on the mechanisms (Yin 2005; Lu et al. 2007; Seidel et al. 2008; Scheff and Frierson 2012a,b).
 * [Ma et al, 2018](https://www-annualreviews-org.wwwproxy1.library.unsw.edu.au/doi/10.1146/annurev-earth-082517-010102): Increases in greenhouse gas (GHG) concentrations warm the troposphere and cool the stratosphere, resulting in a rise of the tropopause. This allows the circulating air of the Hadley cell to travel further, as tropopause height was shown to be important for its poleward limit. The connection between tropopause height and Hadley cell can be explained in the context of the thermal wind relation. An upward extension of the troposphere reduces vertical wind shear since the momentum conservation is hardly influenced. As a consequence of the thermal wind balance, the meridional gradient of potential temperature is reduced, extending poleward the latitude at which the potential temperature matches the equilibrium temperature. This is consistent with the slowdown of the tropical circulation associated with a flattened temperature gradient suggested by MASC (Ma et al. 2012).
 * Weakening of the tropical divergent circulation partially opposes the thermodynamic contribution by creating a tendency to decreased P − E in the ITCZ and to increased P − E in the descending branches of the Walker and Hadley cells.
 * The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward.
@@ -57,15 +58,19 @@ Many of the WGWDGD studies focus on idealised CO2 experiments or future simulati
 
 We know aerosols have a big impact on precipitation in relation to the global total (e.g. [Kvalevåg et al, 2013](https://agupubs.onlinelibrary.wiley.com/doi/10.1002/grl.50318), [Samset et al 2018](https://agupubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1002/2017GL076079)) and are responsible for a southward shift of the ITCZ and drying of the East Asian monsoon ([Wang et al 2016](https://journals.ametsoc.org/jcli/article/29/14/5175/35308/Comparison-of-Climate-Response-to-Anthropogenic)), so it would be useful to put those impacts in the WGWDGD context.  
 
+From [Hegerl et al (2013)](https://journals.ametsoc.org/bams/article/96/7/1097/69396/Challenges-in-Quantifying-Changes-in-the-Global): Modeling studies also suggest that aerosols may have contributed to the drying of the Sahel from 1940 to 1980 (Rotstayn and Lohmann 2002; Ackerley et al. 2011; Hwang et al. 2013; Dong et al. 2014) and influence the East Asian monsoon (e.g., Lau et al. 2006; Meehl et al. 2008; Guo et al. 2012; Polson et al. 2014) and midlatitude precipitation (Leibensperger et al. 2012; Rotstayn et al. 2012).
+
 Studies of changes in the global energy budget have done this by looking at single forcing experiments. We'll do that here, using a simplified model of the global water cycle to compare and contrast the separate influence of GHGs and AAs on historical changes in the global water cycle.
 
-##### Aside: Models are our good tool for understanding anthropogenic changes
+##### Aside: Models are our good tool for understanding anthropogenic changes / obs are bad
 
 Many of the studies discussed above look at models because the observations aren't great ([Yu et al, 2020](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14354#nyas14354-fig-0001)):
 * P and E are notoriously difficult to observe.
 * E cannot be directly remotely sensed as it cannot be detected by electromagnetic radiation. Estimation of E has large uncertainty because it is computed from bulk parameterizations using near-surface meteorological variables and SST as input.
 * P has long been inferred from visible infrared and passive microwave (PMW) retrievals. The launch of the Global Precipitation
 Measurement mission in 2014 has significantly improved global observations of P.
+
+[Challenges in Quantifying Changes in the Global Water Cycle](https://journals.ametsoc.org/bams/article/96/7/1097/69396/Challenges-in-Quantifying-Changes-in-the-Global)
 
 Observations (especially of evaporation) are spatially incomplete and don't go back far in time, which is why much of what we know about forced changes to the global freshwater budget are derived from state-of-the-art climate models. Single forcing model experiments, such as those conducted as part of CMIP5 \citep{Taylor2012}, are also required to understand the separate influence of GHGs and AAs. Studies in this area...
 
