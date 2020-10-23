@@ -35,14 +35,16 @@ Thermodynamic changes:
 * At higher latitudes, evaporation is further increased by the expansion of open water area as sea and lake ice melts with warming. [Allan et al (2020)](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14337)
 
 Dynamic changes: 
-* The subtropical dry zones expand poleward.
+* The subtropical dry zones expand poleward. (Seager2010)
 * Weakening of the tropical divergent circulation partially opposes the thermodynamic contribution by creating a tendency to decreased P − E in the ITCZ and to increased P − E in the descending branches of the Walker and Hadley cells.
-* The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward. 
+* The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward.
+* The tropical mean increase in precipitation is due to the residual between the positive thermodynamic change due to increased specific humidity and the decreased convective mass flux due to the weakening of the circulation.
 
 Transient eddies:
 * Subtropical drying and poleward moistening are also contributed to by an increase in poleward moisture transport by transient eddies (Seager et al, 2010)
 
 Land surface:
+* Paper on why WGWDGD doesn't hold over land: [Byrne & O’Gorman, 2015](https://journals-ametsoc-org.wwwproxy1.library.unsw.edu.au/jcli/article/28/20/8078/35244/The-Response-of-Precipitation-Minus) (doesn't mention AAs)
 * Over land, evaporation is regulated by energy fluxes over wet regions, with atmospheric vapor pressure and aerodynamics playing an important role, but for drier regions evaporation is limited by surface water availability.31, 103 Changes in P–E over drier continental regions are consequently dominated by precipitation changes31 that are strongly determined by alteration in atmospheric circulation.
 * While increased moisture transport into wet parts of the atmospheric circulation will amplify P–E patterns globally, the interactions of geography, atmospheric circulation, human activities, and feedbacks involving vegetation and soil moisture lead to a complex regional response over land. However, multiple lines of evidence indicate that the contrast between wet and dry meteorological regimes, seasons, and events will amplify as moisture fluxes increase in a warming climate.
 
@@ -66,8 +68,9 @@ Observations (especially of evaporation) are spatially incomplete and don't go b
 
 ##### Aside: Hydrological sensitivity
 
-[Flaschner et al (2016)](https://journals.ametsoc.org/jcli/article/29/2/801/35866/Understanding-the-Intermodel-Spread-in-Global-Mean)  
-[Pendergrass (2020)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL089964)
+Explanation of how to calculate hydrological sensitivity: [Flaschner et al (2016)](https://journals.ametsoc.org/jcli/article/29/2/801/35866/Understanding-the-Intermodel-Spread-in-Global-Mean)  
+Hydrological sensitivity in CMIP6 models: [Pendergrass (2020)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL089964)  
+Observed, CMIP5 and CMIP3 trends in global precipitation: [Ren et al, 2013](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/jgrd.50212)
 
 Global mean precipitation (and evaporation) increase at a lower rate (which implies an increased residence time for atmospheric water vapour).
 
