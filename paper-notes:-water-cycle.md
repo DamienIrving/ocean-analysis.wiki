@@ -26,17 +26,25 @@ This amplification of the P–E pattern is corroborated by an observed “fresh 
 
 ##### Deviations from WGWDGD
 
-[Seager et al, 2010](https://journals.ametsoc.org/jcli/article/23/17/4651/32691):
-* Contributions to changes in P−E can be separated into those caused thermodynamically by changes in specific humidity, dynamically by changes in circulation, and by changes in moisture transports by transient eddies. The thermodynamic and dynamic contributions can be further separated into advective and divergent components.
-* Looked at 
+Contributions to changes in P−E can be separated into those caused thermodynamically by changes in specific humidity, dynamically by changes in circulation, and by changes in moisture transports by transient eddies. The thermodynamic and dynamic contributions can be further separated into advective and divergent components ([Seager et al, 2010](https://journals.ametsoc.org/jcli/article/23/17/4651/32691)).
+
+Dynamic changes: 
 * The subtropical dry zones expand poleward.
 * Weakening of the tropical divergent circulation partially opposes the thermodynamic contribution by creating a tendency to decreased P − E in the ITCZ and to increased P − E in the descending branches of the Walker and Hadley cells.
-The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward. Subtropical drying and poleward moistening are also contributed to by an increase in poleward moisture transport by transient eddies.
+* The changing mean circulation also causes decreased P − E on the poleward flanks of the subtropics because the descending branch of the Hadley Cell expands and the midlatitude meridional circulation cell shifts poleward. 
+
+Transient eddies:
+* Subtropical drying and poleward moistening are also contributed to by an increase in poleward moisture transport by transient eddies (Seager et al, 2010)
+
+
 
 ##### Models are our good tool for understanding anthropogenic changes
 
-Many of the studies discussed above look at models because the observations aren't great.
-
+Many of the studies discussed above look at models because the observations aren't great ([Yu et al, 2020](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14354#nyas14354-fig-0001)):
+* P and E are notoriously difficult to observe.
+* E cannot be directly remotely sensed as it cannot be detected by electromagnetic radiation. Estimation of E has large uncertainty because it is computed from bulk parameterizations using near-surface meteorological variables and SST as input.
+* P has long been inferred from visible infrared and passive microwave (PMW) retrievals. The launch of the Global Precipitation
+Measurement mission in 2014 has significantly improved global observations of P.
 
 Observations (especially of evaporation) are spatially incomplete and don't go back far in time, which is why much of what we know about forced changes to the global freshwater budget are derived from state-of-the-art climate models. Single forcing model experiments, such as those conducted as part of CMIP5 \citep{Taylor2012}, are also required to understand the separate influence of GHGs and AAs. Studies in this area...
 
