@@ -70,7 +70,7 @@ Many of the studies discussed above look at models because the observations aren
 * P has long been inferred from visible infrared and passive microwave (PMW) retrievals. The launch of the Global Precipitation
 Measurement mission in 2014 has significantly improved global observations of P.
 
-[Challenges in Quantifying Changes in the Global Water Cycle](https://journals.ametsoc.org/bams/article/96/7/1097/69396/Challenges-in-Quantifying-Changes-in-the-Global)
+[Hegerl et al 2013](https://journals.ametsoc.org/bams/article/96/7/1097/69396/Challenges-in-Quantifying-Changes-in-the-Global): "Challenges in Quantifying Changes in the Global Water Cycle"
 
 Observations (especially of evaporation) are spatially incomplete and don't go back far in time, which is why much of what we know about forced changes to the global freshwater budget are derived from state-of-the-art climate models. Single forcing model experiments, such as those conducted as part of CMIP5 \citep{Taylor2012}, are also required to understand the separate influence of GHGs and AAs. Studies in this area...
 
