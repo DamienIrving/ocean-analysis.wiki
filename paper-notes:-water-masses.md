@@ -104,12 +104,12 @@ is the availability of the `wfo` or `hfds` variable.
 | CAS-ESM2-0 | :no_entry_sign: | :no_entry_sign: |  | `wfo` and `hfds` fluxes way too small and weird spatial pattern |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: | Control year: 5201 (index: 0) |  |
 | CanESM5-CanOE** | :heavy_check_mark: | :heavy_check_mark: |  |  |
-| CESM2 | :x: | :heavy_check_mark: |  |  |
-| CESM2-FV2 | :x: | :heavy_check_mark: |  |  |
-| CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |  |
+| CESM2 | :x: | :heavy_check_mark: | Control year: 600 (index: 599) |  |
+| CESM2-FV2 | :x: | :heavy_check_mark: | Control year: 30 (index: 29) |  |
+| CESM2-WACCM-FV2 | :x: | :heavy_check_mark: | Control year: 30 (index: 29) |  |
 | CESM2-WACCM | :x: | :heavy_check_mark: | Control year: 55 (index: 54) |  |
 | CIESM | :x: | :heavy_check_mark: | Control year: 1 (index: 0) |  |
-| CMCC-CM2-SR5 | :white_check_mark: | :heavy_check_mark: |  |  |
+| CMCC-CM2-SR5** | :white_check_mark: | :heavy_check_mark: |  |  |
 | CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: |  | high resolution |
 | CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
@@ -122,10 +122,10 @@ is the availability of the `wfo` or `hfds` variable.
 | FGOALS-g3 | :x: | :x: |  | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
 | GFDL-CM4 | :x: | :white_check_mark: |  | high resolution |
 | GFDL-ESM4 | :x: | :heavy_check_mark: |  |  |
-| GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: |  | `pr` dominates `wfo` |
-| GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: |  | `pr` dominates `wfo` |
+| GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: | Control year: 4150 (index: 0) | `pr` dominates `wfo` |
+| GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: | Control year: 1850 (index: 0) | `pr` dominates `wfo` |
 | GISS-E2-1-H | :x: | :no_entry_sign: |  | Something wrong with the `thetao` and/or `volcello` data. Can't figure out quite what. |
-| HadGEM3-GC31-LL | :heavy_check_mark: | :heavy_check_mark: |  |  |
+| HadGEM3-GC31-LL | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | INM-CM4-8 | :x: | :x: |  |  |
 | INM-CM5-0 | :x: | :x: |  |  |
 | IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: | Control year: 1910 (index: 60) |  |
