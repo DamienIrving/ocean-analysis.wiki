@@ -93,7 +93,7 @@ is the availability of the `wfo` or `hfds` variable.
 - :no_entry_sign: - there's something (prohibitively) wrong with the data
 - :x: - data doesn't exist
 
-| Model | `wfo` | `hfds` | branch times | problems |
+| Model | `wfo` | `hfds` | branch time | problems |
 | ---   | ---   | ---    | ---      | ---  |
 | ACCESS-CM2 | :heavy_check_mark: | :heavy_check_mark: | Control year: 950 (index: 0) |  |
 | ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: | Control year: 161 (index: 60) |  |
