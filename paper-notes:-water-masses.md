@@ -81,7 +81,6 @@ Variables:
 - `thetao-basin-mean(year, depth, basin)`
 - `volcello-basin-sum(depth, basin)`
 
-
 ### Models
 
 All models listed below have archived the `thetao` and `so` variables
@@ -108,8 +107,8 @@ is the availability of the `wfo` or `hfds` variable.
 | CESM2 | :x: | :heavy_check_mark: |  |  |
 | CESM2-FV2 | :x: | :heavy_check_mark: |  |  |
 | CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |  |
-| CESM2-WACCM | :x: | :heavy_check_mark: |  |  |
-| CIESM | :x: | :heavy_check_mark: |  |  |
+| CESM2-WACCM | :x: | :heavy_check_mark: | Control year: 55 (index: 54) |  |
+| CIESM | :x: | :heavy_check_mark: | Control year: 1 (index: 0) |  |
 | CMCC-CM2-SR5 | :white_check_mark: | :heavy_check_mark: |  |  |
 | CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: |  | high resolution |
@@ -130,7 +129,7 @@ is the availability of the `wfo` or `hfds` variable.
 | INM-CM4-8 | :x: | :x: |  |  |
 | INM-CM5-0 | :x: | :x: |  |  |
 | IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: | Control year: 1910 (index: 60) |  |
-| MCM-UA-1-0 | :x: | :heavy_check_mark: |  |  |
+| MCM-UA-1-0 | :x: | :heavy_check_mark: | Control year: 1 (index: 0) |  |
 | MIROC-ES2L | :heavy_check_mark: | :x: | Control year: 1850 (index: 0) |  |
 | MIROC6 | :x: | :x: |  |  |
 | MPI-ESM1-2-HAM* | :no_entry_sign: | :heavy_check_mark: |  | first historical value doesn't match branch time control value, but the branch time seems correct |
