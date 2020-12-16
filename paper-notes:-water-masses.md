@@ -1,41 +1,26 @@
 ## Manuscripts
 
-#### Sohail et al (in prep). [Changes in ocean heat content traced to sub-polar surface heat fluxes](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Geophysical Research Letters*.
+Sohail T, Irving D, Zika J, Holmes R, Church J (submitted). [Long-term global ocean heat content change driven by sub-polar surface heat fluxes](https://www.overleaf.com/project/5eb37080a4506d00014e3c00). *Geophysical Research Letters*.
 
-Variables:
-- `thetao_volcello_tbin(year, thetao, basin)` (dedrifted)
-- `volcello_tbin(year, thetao, basin)` (dedrifted)
-- `hfds_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
-- `thetao-basin-mean(year, depth, basin)` (dedrifted; with a Southern Ocean basin)
-- `volcello-basin-sum(depth, basin)`
-- `areacello_tbin(year, thetao, basin)`
+Sohail T, Zika J, Irving D, Church J (in prep). [Historical changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
 
-Ensemble: Models that archive `thetao` and `hfds`.
-
-#### Sohail T, Zika J, Irving D, Church J (in prep). [50-year changes in fresh water transport from sub-tropical to sub-polar oceans](https://www.overleaf.com/project/5ea6463fe6d6130001db2e54). *Journal of Climate*.
-
-Variables:
-- `so_volcello_tbin(year, thetao, basin)` (dedrifted)
-- `volcello_tbin(year, thetao, basin)` (dedrifted)
-- `wfo_anomaly_tos_binned(year, tos, basin)` (cumulative sum)
-- `wfo(year, lat, lon)`
-- `sos(year, lat, lon)`
-
-Ensemble: Models that archive `so`, `thetao` and `wfo`.
-
-#### Holmes et al (in prep). [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7). *Geophysical Research Letters*.
-
+Holmes et al (in prep). [Observed and Modelled Ocean Heat Content Change in Temperature Coordinates](https://www.overleaf.com/project/5ea25ee901895d0001d773f7). *Geophysical Research Letters*.
 
 ## CMIP6 Data
 
-Each of the data files has extensive documentation in the file metadata.
+### T and S binned variables
 
-The following is a summary of the variables contained in each directory.
+#### Code
 
-Note that the coordinates used in the data files include:
-- `year`, "year"
-- `so`, "Sea Water Salinity"
-- `thetao`, "Sea Water Potential Temperature" or tos, "Sea Surface Temperature"
+Workflow: [`water_mass_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/water_mass_analysis.mk)   
+Main scripts: [`water_mass_binning.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/water_mass_binning.py), [`calc_basin.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin.py)
+
+#### Coordinates
+
+The coordinates used in the data files include:
+- `year`: "year"
+- `so`: "Sea Water Salinity" or `sos`: "Sea Surface Salinity"
+- `thetao`: "Sea Water Potential Temperature" or `tos`: "Sea Surface Temperature"
 - `basin`, "Region Selection Index"
   - 11: north_atlantic
   - 12: south_atlantic
@@ -43,63 +28,48 @@ Note that the coordinates used in the data files include:
   - 14: south_pacific
   - 15: indian
   - 16: arctic
-  - 17: marginal_seas_and_land
-  - 18: globe
+  - 17: marginal_seas
+  - 18: land
+  - 19: globe
 
 (Where the globe includes everything except marginal seas and land.)
 
-The [`calc_basin.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin.py) script was used for defining the basins.
+#### File types/contents
 
-#### `water-mass` and `surface-water-mass` directories
+`wfo-tos-sos-binned`
+- `wfo_tbin(year, tos, basin)`        "water_flux_into_sea_water_binned_by_temperature"
+- `wfo_sbin(year, sos, basin)`        "water_flux_into_sea_water_binned_by_salinity"
+- `wfo_tsbin(year, sos, tos, basin)`  "water_flux_into_sea_water_binned_by_temperature_and_salinity"
 
-These files contain a variety of variables used in full-depth or surface ocean water mass analysis.
+`hfds-tos-sos-binned`
+- `hfds_tbin(year, tos, basin)`        "surface_downward_heat_flux_in_sea_water_binned_by_temperature"
+- `hfds_sbin(year, sos, basin)`        "surface_downward_heat_flux_in_sea_water_binned_by_salinity"
+- `hfds_tsbin(year, sos, tos, basin)`  "surface_downward_heat_flux_in_sea_water_binned_by_temperature_and_salinity"
 
-Workflow: [`water_mass_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/water_mass_analysis.mk)   
-Script: [`calc_water_mass_components.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_water_mass_components.py)
+`surface-water-mass`
+- `areacello_tbin(year, tos, basin)`            "cell_area_binned_by_temperature"
+- `areacello_sbin(year, sos, basin)`            "cell_area_binned_by_salinity"
+- `areacello_tsbin(year, sos, tos, basin)`      "cell_area_binned_by_temperature_and_salinity"
+- `sos_areacello_tbin(year, tos, basin)`        "sea_surface_salinity_times_cell_area_binned_by_temperature"
+- `sos_areacello_sbin(year, sos, basin)`        "sea_surface_salinity_times_cell_area_binned_by_salinity"
+- `sos_areacello_tsbin(year, sos, tos, basin)`  "sea_surface_salinity_times_cell_area_binned_by_temperature_and_salinity"
+- `tos_areacello_tbin(year, tos, basin)`        "sea_surface_temperature_times_cell_area_binned_by_temperature"
+- `tos_areacello_sbin(year, sos, basin)`        "sea_surface_temperature_times_cell_area_binned_by_salinity"
+- `tos_areacello_tsbin(year, sos, tos, basin)`  "sea_surface_temperature_times_cell_area_binned_by_temperature_and_salinity"
 
-Full-depth variables:
-- `volcello_sbin(year, so, basin)`,
-  "Ocean Grid-Cell Volume binned by salinity"
-- `volcello_tbin(year, thetao, basin)`,
-  "Ocean Grid-Cell Volume binned by temperature"
-- `so_volcello_sbin(year, so, basin)`,
-  "Sea Water Salinity times Ocean Grid-Cell Volume binned by salinity"
-- `so_volcello_tbin(year, thetao, basin)`,
-  "Sea Water Salinity times Ocean Grid-Cell Volume binned by temperature"
-- `thetao_volcello_sbin(year, so, basin)`,
-  "Sea Water Potential Temperature times Ocean Grid-Cell Volume binned by salinity"
-- `thetao_volcello_tbin(year, thetao, basin)`,
-  "Sea Water Potential Temperature times Ocean Grid-Cell Volume binned by temperature"
+`water-mass`
+- `volcello_tbin(year, thetao, basin)`              "ocean_volume_binned_by_temperature"
+- `volcello_sbin(year, so, basin)`                  "ocean_volume_binned_by_salinity"
+- `volcello_tsbin(year, so, thetao, basin)`         "ocean_volume_binned_by_temperature_and_salinity"
+- `so_volcello_sbin(year, thetao, basin)`           "sea_water_salinity_times_ocean_volume_binned_by_temperature"
+- `so_volcello_sbin(year, so, basin)`               "sea_water_salinity_times_ocean_volume_binned_by_salinity"
+- `so_volcello_tsbin(year, so, thetao, basin)`      "sea_water_salinity_times_ocean_volume_binned_by_temperature_and_salinity"
+- `thetao_volcello_sbin(year, thetao, basin)`       "sea_water_potential_temperature_times_ocean_volume_binned_by_temperature"
+- `thetao_volcello_sbin(year, so, basin)`           "sea_water_potential_temperature_times_ocean_volume_binned_by_salinity"
+- `thetao_volcello_tsbin(year, so, thetao, basin)`  "sea_water_potential_temperature_times_ocean_volume_binned_by_temperature_and_salinity"
 
-Surface variables:
-- `areacello_sbin(year, so, basin)`,
-  "Grid-Cell Area binned by salinity"
-- `areacello_tbin(year, thetao, basin)`,
-  "Grid-Cell Area binned by temperature"
-- `so_areacello_sbin(year, so, basin)`,
-  "Sea Water Salinity times Grid-Cell Area binned by salinity"
-- `so_areacello_tbin(year, thetao, basin)`,
-  "Sea Water Salinity times Grid-Cell Area binned by temperature"
-- `thetao_areacello_sbin(year, so, basin)`,
-  "Sea Water Potential Temperature times Grid-Cell Area binned by salinity"
-- `thetao_areacello_tbin(year, thetao, basin)`,
-  "Sea Water Potential Temperature times Grid-Cell Area binned by temperature"
 
-#### `surface-flux-tos-binned` directory
-
-These files contain the net surface heat (hfds) and freshwater flux (wfo) at the ocean surface.
-The data are binned by sea surface temperature (tos)
-or the top layer of the full depth sea water potential temperature data (thetao),
-depending on which grid the `wfo` data were archived on.
-
-Workflow: [`water_mass_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/water_mass_analysis.mk)  
-Script: [`calc_surface_flux_histogram.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_surface_flux_histogram.py)
-
-Variables:
-- `wfo(year, tos, basin)`, "Water Flux Into Sea Water"
-- `hfds(year, tos, basin)`, "Downward Heat Flux at Sea Water Surface"
-
-#### `depth-analysis` directory
+### Depth/basin aggregates
 
 These files contain various model variables aggregated by depth and basin
 (i.e. a mean or sum over the horizontal lat/lon or i/j coordinates).
@@ -111,28 +81,8 @@ Variables:
 - `thetao-basin-mean(year, depth, basin)`
 - `volcello-basin-sum(depth, basin)`
 
-#### `surface-lat-lon` directory
 
-The files contain various model variables re-mapped to a common lat/lon grid.
-
-Variables:
-- `wfo(year, lat, lon)`
-- `sos(year, lat, lon)`
-- `tos(year, lat, lon)`
-- `hfds(year, lat, lon)`
-
-#### `volo-tsdist` and `areao-tsdist` directories
- 
-These files contain the (full depth) ocean volume or ocean surface area in TS coordinates.
-The temperature and salinity values used represent the 2005-2014 monthly climatology.
-
-Scripts: [`calc_vol_ts_dist.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_vol_ts_dist.py), [`calc_monthly_climatology.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_monthly_climatology.py)
-
-Variables:
-- `volcello(so, thetao, basin)`, "Ocean Grid-Cell Volume" 
-- `areacello(so, thetao, basin)`, "Grid-Cell Area for Ocean Variables"
-
-#### Models
+### Models
 
 All models listed below have archived the `thetao` and `so` variables
 for both the `historical` and `piControl` experiments.
@@ -143,60 +93,61 @@ is the availability of the `wfo` or `hfds` variable.
 - :no_entry_sign: - there's something (prohibitively) wrong with the data
 - :x: - data doesn't exist
 
-| Model | `wfo` | `hfds` | problems |
-| ---   | ---   | ---    | ---      |
-| ACCESS-CM2 | :heavy_check_mark: | :heavy_check_mark: |  |
-| ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| AWI-CM-1-1-MR | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
-| AWI-ESM-1-1-LR | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
-| BCC-CSM2-MR | :x: | :x: |  |
-| BCC-ESM1 | :x: | :x: |  |
-| CAMS-CSM1-0 | :x: | :heavy_check_mark: |  |
-| CAS-ESM2-0 | :no_entry_sign: | :no_entry_sign: | `wfo` and `hfds` fluxes way too small and weird spatial pattern |
-| CanESM5 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CanESM5-CanOE | :white_check_mark: | :heavy_check_mark: | `wfo` has been downloaded |
-| CESM2 | :x: | :heavy_check_mark: |  |
-| CESM2-FV2 | :x: | :heavy_check_mark: |  |
-| CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |
-| CESM2-WACCM | :x: | :heavy_check_mark: |  |
-| CIESM | :x: | :heavy_check_mark: |  |
-| CMCC-CM2-SR5 | :white_check_mark: | :heavy_check_mark: |  |
-| CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: |  |
-| CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: | high resolution |
-| CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: |  |
-| E3SM-1-0* | :no_entry_sign: | :no_entry_sign: | ocean volume problem |
-| E3SM-1-1* | :no_entry_sign: | :no_entry_sign: | ocean volume problem |
-| EC-Earth3 | :heavy_check_mark: | :heavy_check_mark: |  |
-| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: |  |
-| EC-Earth3-Veg-LR | :white_check_mark: | :heavy_check_mark: |  |
-| FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Something wrong with `hfds` data |
-| FGOALS-g3 | :x: | :x: | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
-| GFDL-CM4 | :x: | :white_check_mark: | high resolution |
-| GFDL-ESM4 | :x: | :heavy_check_mark: |  |
-| GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
-| GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: | `pr` dominates `wfo` |
-| GISS-E2-1-H | :x: | :no_entry_sign: | Something wrong with the `thetao` and/or `volcello` data. Can't figure out quite what. |
-| HadGEM3-GC31-LL | :white_check_mark: | :heavy_check_mark: |  |
-| INM-CM4-8 | :x: | :x: |  |
-| INM-CM5-0 | :x: | :x: |  |
-| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: |  |
-| MCM-UA-1-0 | :x: | :heavy_check_mark: |  |
-| MIROC-ES2L | :heavy_check_mark: | :x: |  |
-| MIROC6 | :x: | :x: |  |
-| MPI-ESM1-2-HAM* | :white_check_mark: | :heavy_check_mark: | first historical value doesn't match branch time control value, but the branch time seems correct |
-| MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: |  | 
-| MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: |  |
-| MRI-ESM2-0 | :no_entry_sign: | :no_entry_sign: | ocean volume problem with gn and gr |
-| NESM3 | :no_entry_sign: | :no_entry_sign: | no `areacello` or `volcello` data |
-| NorCPM1 | :x: | :heavy_check_mark: |  |
-| NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: |  | 
-| NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: |  | 
-| SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: | bad `wfo` - zero values everywhere |
-| UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: |  | 
-| Total :heavy_check_mark: | 15 | 30 |  |
-| Total :white_check_mark: | 6 | 2 |  |
+| Model | `wfo` | `hfds` | branch times | problems |
+| ---   | ---   | ---    | ---      | ---  |
+| ACCESS-CM2 | :heavy_check_mark: | :heavy_check_mark: | Control year: 950 (index: 0) |  |
+| ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: | Control year: 161 (index: 60) |  |
+| AWI-CM-1-1-MR | :no_entry_sign: | :no_entry_sign: |  | no `areacello` or `volcello` data |
+| AWI-ESM-1-1-LR | :no_entry_sign: | :no_entry_sign: |  | no `areacello` or `volcello` data |
+| BCC-CSM2-MR | :x: | :x: |  |  |
+| BCC-ESM1 | :x: | :x: |  |  |
+| CAMS-CSM1-0 | :x: | :heavy_check_mark: |  |  |
+| CAS-ESM2-0 | :no_entry_sign: | :no_entry_sign: |  | `wfo` and `hfds` fluxes way too small and weird spatial pattern |
+| CanESM5 | :heavy_check_mark: | :heavy_check_mark: | Control year: 5201 (index: 0) |  |
+| CanESM5-CanOE** | :heavy_check_mark: | :heavy_check_mark: |  |  |
+| CESM2 | :x: | :heavy_check_mark: |  |  |
+| CESM2-FV2 | :x: | :heavy_check_mark: |  |  |
+| CESM2-WACCM-FV2 | :x: | :heavy_check_mark: |  |  |
+| CESM2-WACCM | :x: | :heavy_check_mark: |  |  |
+| CIESM | :x: | :heavy_check_mark: |  |  |
+| CMCC-CM2-SR5 | :white_check_mark: | :heavy_check_mark: |  |  |
+| CNRM-CM6-1 | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
+| CNRM-CM6-1-HR | :white_check_mark: | :white_check_mark: |  | high resolution |
+| CNRM-ESM2-1 | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
+| E3SM-1-0* | :no_entry_sign: | :no_entry_sign: |  | ocean volume problem |
+| E3SM-1-1* | :no_entry_sign: | :no_entry_sign: |  | ocean volume problem |
+| EC-Earth3 | :heavy_check_mark: | :heavy_check_mark: | Control year: 2259 (index: 0) |  |
+| EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: | Control year: 1930 (index: 80) |  |
+| EC-Earth3-Veg-LR** | :heavy_check_mark: | :heavy_check_mark: |  |  |
+| FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Control year: 600 (index: 0) | Something wrong with `hfds` data |
+| FGOALS-g3 | :x: | :x: |  | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
+| GFDL-CM4 | :x: | :white_check_mark: |  | high resolution |
+| GFDL-ESM4 | :x: | :heavy_check_mark: |  |  |
+| GISS-E2-1-G* | :no_entry_sign: | :heavy_check_mark: |  | `pr` dominates `wfo` |
+| GISS-E2-1-G-CC* | :no_entry_sign: | :heavy_check_mark: |  | `pr` dominates `wfo` |
+| GISS-E2-1-H | :x: | :no_entry_sign: |  | Something wrong with the `thetao` and/or `volcello` data. Can't figure out quite what. |
+| HadGEM3-GC31-LL | :heavy_check_mark: | :heavy_check_mark: |  |  |
+| INM-CM4-8 | :x: | :x: |  |  |
+| INM-CM5-0 | :x: | :x: |  |  |
+| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: | Control year: 1910 (index: 60) |  |
+| MCM-UA-1-0 | :x: | :heavy_check_mark: |  |  |
+| MIROC-ES2L | :heavy_check_mark: | :x: | Control year: 1850 (index: 0) |  |
+| MIROC6 | :x: | :x: |  |  |
+| MPI-ESM1-2-HAM* | :no_entry_sign: | :heavy_check_mark: |  | first historical value doesn't match branch time control value, but the branch time seems correct |
+| MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
+| MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
+| MRI-ESM2-0 | :no_entry_sign: | :no_entry_sign: |  | ocean volume problem with `gn` and `gr` |
+| NESM3 | :no_entry_sign: | :no_entry_sign: |  | no `areacello` or `volcello` data | 
+| NorCPM1 | :x: | :heavy_check_mark: |  |  |
+| NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: | Control year: 1600 (index: 0) |   |
+| NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: | Control year: 1200 (index: 0) |   |
+| SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: |  | bad `wfo` - zero values everywhere |
+| UKESM1-0-LL | :heavy_check_mark: | :heavy_check_mark: | Control year: 2244 (index: 284) |   |
+| Total :heavy_check_mark: | 18 | 30 |  |  |
+| Total :white_check_mark: | 2 | 2 |  |  |
 
-*Ocean mass budget doesn't close after de-drifting.  
+*Ocean mass budget doesn't close after de-drifting   
+**Haven't checked mass budget closure   
 #Virtual salt flux
 
 
