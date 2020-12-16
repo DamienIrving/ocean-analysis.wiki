@@ -117,7 +117,7 @@ is the availability of the `wfo` or `hfds` variable.
 | E3SM-1-1* | :no_entry_sign: | :no_entry_sign: |  | ocean volume problem |
 | EC-Earth3 | :heavy_check_mark: | :heavy_check_mark: | Control year: 2259 (index: 0) |  |
 | EC-Earth3-Veg | :heavy_check_mark: | :heavy_check_mark: | Control year: 1930 (index: 80) |  |
-| EC-Earth3-Veg-LR** | :heavy_check_mark: | :heavy_check_mark: |  |  |
+| EC-Earth3-Veg-LR** | :heavy_check_mark: | :heavy_check_mark: | Control year: 2300 (index: 0) |  |
 | FGOALS-f3-L | :heavy_check_mark: | :no_entry_sign: | Control year: 600 (index: 0) | Something wrong with `hfds` data |
 | FGOALS-g3 | :x: | :x: |  | `thetao`, `historical` doesn't exist for `r1i1p1f1`, missing for other runs |
 | GFDL-CM4 | :x: | :white_check_mark: |  | high resolution |
@@ -132,7 +132,7 @@ is the availability of the `wfo` or `hfds` variable.
 | MCM-UA-1-0 | :x: | :heavy_check_mark: | Control year: 1 (index: 0) |  |
 | MIROC-ES2L | :heavy_check_mark: | :x: | Control year: 1850 (index: 0) |  |
 | MIROC6 | :x: | :x: |  |  |
-| MPI-ESM1-2-HAM* | :no_entry_sign: | :heavy_check_mark: |  | first historical value doesn't match branch time control value, but the branch time seems correct |
+| MPI-ESM1-2-HAM* | :no_entry_sign: | :heavy_check_mark: | Control year: 1850 (index: 0) | first historical value doesn't match branch time control value, but the branch time seems correct |
 | MPI-ESM1-2-HR* | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | MRI-ESM2-0 | :no_entry_sign: | :no_entry_sign: |  | ocean volume problem with `gn` and `gr` |
