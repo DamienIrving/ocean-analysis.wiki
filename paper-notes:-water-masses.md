@@ -103,7 +103,7 @@ is the availability of the `wfo` or `hfds` variable.
 | CAMS-CSM1-0 | :x: | :heavy_check_mark: | Control year: 3025 (index: 125) |  |
 | CAS-ESM2-0 | :no_entry_sign: | :no_entry_sign: |  | `wfo` and `hfds` fluxes way too small and weird spatial pattern |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: | Control year: 5201 (index: 0) |  |
-| CanESM5-CanOE** | :heavy_check_mark: | :heavy_check_mark: |  |  |
+| CanESM5-CanOE** | :heavy_check_mark: | :heavy_check_mark: | Control: 5547 (index: 0) |  |
 | CESM2 | :x: | :heavy_check_mark: | Control year: 600 (index: 599) |  |
 | CESM2-FV2 | :x: | :heavy_check_mark: | Control year: 30 (index: 29) |  |
 | CESM2-WACCM-FV2 | :x: | :heavy_check_mark: | Control year: 30 (index: 29) |  |
