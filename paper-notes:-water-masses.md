@@ -137,7 +137,7 @@ is the availability of the `wfo` or `hfds` variable.
 | MPI-ESM1-2-LR* | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | MRI-ESM2-0 | :no_entry_sign: | :no_entry_sign: |  | ocean volume problem with `gn` and `gr` |
 | NESM3 | :no_entry_sign: | :no_entry_sign: |  | no `areacello` or `volcello` data | 
-| NorCPM1 | :x: | :heavy_check_mark: |  |  |
+| NorCPM1 | :x: | :heavy_check_mark: | Control year: 1 (index: 0) |  |
 | NorESM2-LM# | :heavy_check_mark: | :heavy_check_mark: | Control year: 1600 (index: 0) |   |
 | NorESM2-MM# | :heavy_check_mark: | :heavy_check_mark: | Control year: 1200 (index: 0) |   |
 | SAM0-UNICON | :no_entry_sign: | :heavy_check_mark: |  | bad `wfo` - zero values everywhere |
