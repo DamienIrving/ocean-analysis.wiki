@@ -128,7 +128,7 @@ is the availability of the `wfo` or `hfds` variable.
 | HadGEM3-GC31-LL | :heavy_check_mark: | :heavy_check_mark: | Control year: 1850 (index: 0) |  |
 | INM-CM4-8 | :x: | :x: |  |  |
 | INM-CM5-0 | :x: | :x: |  |  |
-| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: | Control year: 1910 (index: 60) |  |
+| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: | Control year: 1910 (index: 60) | Missing control data for `hfds` (just process 1850-2849 instead of 1850-3849 for that variable) |
 | MCM-UA-1-0 | :x: | :heavy_check_mark: | Control year: 1 (index: 0) |  |
 | MIROC-ES2L | :heavy_check_mark: | :x: | Control year: 1850 (index: 0) |  |
 | MIROC6 | :x: | :x: |  |  |
