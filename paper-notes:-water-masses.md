@@ -154,9 +154,23 @@ is the availability of the `wfo` or `hfds` variable.
 
 The ACCESS-CM2 output is at:  
 `/g/data/p66/cm2704/archive/bi889` (piControl)  
-`/g/data/p66/cm2704/archive/bj594` (historical)
+`/g/data/p66/cm2704/archive/bj594` (historical)  
+`/g/data/p66/cm2704/archive/bu010` (hist-GHG, run 1)  
+`/g/data/p66/cm2704/archive/bu839` (hist-GHG, run 2)  
+`/g/data/p66/cm2704/archive/bu840` (hist-GHG, run 3)  
+`/g/data/p66/cm2704/archive/bw966` (hist-aer, run 1)  
+`/g/data/p66/cm2704/archive/bx128` (hist-aer, run 2)  
+`/g/data/p66/cm2704/archive/bx129` (hist-aer, run 3)  
+`/g/data/p66/cm2704/archive/by350` (hist-nat, run 1)  
+`/g/data/p66/cm2704/archive/by438` (hist-nat, run 2)  
+`/g/data/p66/cm2704/archive/by563` (hist-nat, run 3)  
 
 e.g. `/g/data/p66/cm2704/archive/bj594/history/ocn/ocean_month.nc-20121231`
+
+The data processing involves:
+1. [`mom_to_cmip_2d.sh`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/mom_to_cmip_2d.sh) and [`mom_to_cmip_3d.sh`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/mom_to_cmip_3d.sh) to convert files to CMIP6 format.
+
+2. [`ocean_diagnostics.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/ocean_diagnostics.mk) to do the temperature and salinity binning. 
 
 #### Surface heat fluxes (not including surface volume flux terms)
 ```
