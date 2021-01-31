@@ -501,6 +501,14 @@ Regional observations:
 - *SH precip*: The models skew towards an increase in P and a decrease in E (due to GHG forced decrease in area), resulting in an increase in P-E (i.e. amplication of the P dominance).
 - *NH precip*: The models very slightly skew towards a decrease in P but show a decrease in E (due to strong AA forced decline - not sure why it's strong), so overall P-E increases. 
 
+### Discussion
+
+The increase in Atlantic‐to‐Pacific moisture export may be attributed to either of two mechanisms: (1) the Atlantic‐to‐Pacific moisture export scales with increased evaporation over the Atlantic basin, which is exported from the Atlantic by the climatological moisture transport (the increased evaporation hypothesis), or (2) the length and/or direction that water parcels originating within the Atlantic travel changes with warming, independent of the increase in evaporation (the altered transport hypothesis). [Singh2016](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL069796) find that in a pure GHG forcing experiment, altered transport is by far the dominant mechanism. They propose that increased Atlantic‐to‐Pacific moisture export is due to an increase in the advective moisture transport length scale with warming, which is a result of a decrease in the large‐scale precipitation efficiency (the ratio of precipitation to atmospheric specific humidity - we know that specific humidity is increasing faster than precipitation). Decreasing precipitation efficiency corresponds to increased moisture residence times and, therefore, increased advective length scales.
+
+So we know that warming decreases precipitation efficiency, while cooling increases it. Independent of their cooling effect, aerosols also decrease precipitation efficiency ("the precipitation efficiency of clouds in polluted air is found to be several times lower than that of clouds forming in clean air." [Khain2008](https://journals.ametsoc.org/view/journals/atsc/65/6/2007jas2515.1.xml)). We can therefore explain the single forcing experiment results as follows:
+- hist-GHG: warming decreases precipitation efficiency, so we get a modest (time integrated anomaly) transport from Atlantic to Pacific
+- hist-aer: the cooling and aerosol impacts on precipitation efficiency cancel, so not much change in Atlantic to Pacific transport  
+
 
 ### Random notes
 
