@@ -98,8 +98,10 @@ We haven't seen a detectable increase in global mean precipitation over the hist
 
 ### Literature
 
-Two big reviews from [Allan et al (2020)](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14337)
-and [Yu et al (2020)](https://nyaspubs-onlinelibrary-wiley-com.wwwproxy1.library.unsw.edu.au/doi/10.1111/nyas.14354#nyas14354-fig-0001).
+Big reviews:
+- [Advances in understanding large‐scale responses of the water cycle to climate change (Allan et al, 2020)](https://nyaspubs.onlinelibrary.wiley.com/doi/full/10.1111/nyas.14337) focuses on the non-ocean components of the water cycle.
+- [Intensification of the global water cycle and evidence from ocean salinity: a synthesis review (Yu et al 2020)](https://nyaspubs.onlinelibrary.wiley.com/doi/abs/10.1111/nyas.14354) focuses on the ocean component of the water cycle.
+- [Responses of the Tropical Atmospheric Circulation to Climate Change and Connection to the Hydrological Cycle (Ma et al 2018)](https://www.annualreviews.org/doi/full/10.1146/annurev-earth-082517-010102)
 
 [Huge list of water cycle papers](http://www.met.reading.ac.uk/~sgs02rpa/research/CWC.html)
 
