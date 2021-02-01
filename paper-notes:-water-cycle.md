@@ -388,6 +388,8 @@ but you could probably get a good picture just from pr, evs and friver.
 Precipitation and evaporation timeseries are very noisy.
 Better to look at cumulative anomaly (which is something you can do with models - due to control experiment - but not observations).
 
+What is useful/unique about considering the sum of all the E > P cells and P > E cells as opposed to other approaches?
+
 A key advance from my excess energy paper is that by using the netTOA, ocean surface heat flux and OHC data,
 you can infer anomalous heat transports rather than having to calculate them directly
 (which is computationally expensive due to the hourly timescales involved and
