@@ -350,18 +350,18 @@ The models listed below have relevant data available for the piControl, historic
 | ACCESS-ESM1-5 | :heavy_check_mark: | :heavy_check_mark: | P-E: Done all three runs |
 | BCC-CSM2-MR | :heavy_check_mark: | :x: | P-E: `r1i1p1f1` done; need to download `evspsbl` for `r2i1p1f1` and `r3i1p1f1` <br>no `wfo` data |
 | CanESM5 | :heavy_check_mark: | :heavy_check_mark: | P-E: `r1i1p1f1` done, `r[1-10]i[1-2]p1f1` available <br>`wfo`/`so`: budget doesn't close on short timescales but does on longer? |
-| CESM2 | :heavy_check_mark: |  | P-E: `r1i1p1f1` done; need to download `pr` and `evspsbl` for `r2i1p1f1` and `r3i1p1f1`<br>no `wfo` data |
+| CESM2 | :heavy_check_mark: | :x: | P-E: `r1i1p1f1` done; need to download `pr` and `evspsbl` for `r2i1p1f1` and `r3i1p1f1`<br>no `wfo` data |
 | CNRM-CM6-1 | :x: | :heavy_check_mark: | budget closes |
 | FGOALS-g3 | :heavy_check_mark: | :white_check_mark: | Need to download `wfo` and `so` data |
-| GFDL-ESM4 | :heavy_check_mark: |  |  |
+| GFDL-ESM4 | :heavy_check_mark: | :x: | no `wfo` data |
 | GISS-E2-1-G | :x: | :no_entry_sign: | budget doesn't close |
 | HadGEM3-GC31-LL | :x: | :heavy_check_mark: | budget closes |
 | IPSL-CM6A-LR | :heavy_check_mark: | :white_check_mark: | budget closes; need to download DAMIP salinity data |
-| MIROC6 | :heavy_check_mark: |  |  |
+| MIROC6 | :heavy_check_mark: | :white_check_mark: | need to download `wfo` (plus other?) data |
 | MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
 | NorESM2-LM | :x: | :no_entry_sign: | budget closes; `wfo` on different grid to `thetao`/`so` and there's no `tos`/`sos` |
-| Total :heavy_check_mark: | 8 | 0 |  |
-| Total :white_check_mark: | 0 | 5 |  |
+| Total :heavy_check_mark: | 8 | 4 |  |
+| Total :white_check_mark: | 0 | 3 |  |
 
 Issues to resolve:
 - Crazy salinity values dotted throughout timeseries
