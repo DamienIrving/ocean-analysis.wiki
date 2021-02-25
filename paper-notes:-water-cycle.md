@@ -356,12 +356,12 @@ The models listed below have relevant data available for the piControl, historic
 | GFDL-ESM4 | :heavy_check_mark: | :x: | no `wfo` data |
 | GISS-E2-1-G | :x: | :no_entry_sign: | budget doesn't close |
 | HadGEM3-GC31-LL | :x: | :heavy_check_mark: | budget closes |
-| IPSL-CM6A-LR | :heavy_check_mark: | :white_check_mark: | budget closes; need to download DAMIP salinity data |
+| IPSL-CM6A-LR | :heavy_check_mark: | :heavy_check_mark: | budget closes |
 | MIROC6 | :heavy_check_mark: | :x: | no `wfo` data for the hist-GHG experiment |
 | MRI-ESM2-0 | :x: | :no_entry_sign: | budget closes; ocean volume problem with gn and gr |
 | NorESM2-LM | :x: | :no_entry_sign: | budget closes; `wfo` on different grid to `thetao`/`so` and there's no `tos`/`sos` |
-| Total :heavy_check_mark: | 8 | 4 |  |
-| Total :white_check_mark: | 0 | 1 |  |
+| Total :heavy_check_mark: | 8 | 5 |  |
+| Total :white_check_mark: | 0 | 0 |  |
 
 Issues to resolve:
 - Crazy salinity values dotted throughout timeseries
