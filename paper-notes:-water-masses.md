@@ -29,7 +29,13 @@ Possible targets are:
 - `sf-raw-exp`: Surface flux binning for a particular experiment. The `EXPERIMENT` and `SF_VAR` variables are required.
 - `sf-raw-cntrl`: Surface flux binning for the piControl experiment. The `SF_VAR` variable is required.
 - `water-mass-exp`: Water mass (i.e. ocean volume) binning for a particular experiment. The `EXPERIMENT` variable is required.
+- `water-mass-cntrl`: Water mass (i.e. ocean volume) binning for the `piControl` experiment.
+- `surface-water-mass-exp`: Surface water mass (i.e. ocean surface area) binning for a particular experiment. The `EXPERIMENT` variable is required.
+- `surface-water-mass-cntrl`: Surface water mass (i.e. ocean surface area) binning for the `piControl` experiment.
 
+The `EXPERIMENT` can be `historical`, `hist-GHG` or `hist-aer`.
+
+The `SF_VAR` can be `wfo` or `hfds`.
 
 #### File coordinates
 
