@@ -12,10 +12,26 @@ Holmes et al (in prep). [Observed and Modelled Ocean Heat Content Change in Temp
 
 #### Code
 
-Workflow: [`water_mass_analysis.mk`](https://github.com/DamienIrving/ocean-analysis/blob/master/workflows/water_mass_analysis.mk)   
-Main scripts: [`water_mass_binning.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/water_mass_binning.py), [`calc_basin.py`](https://github.com/DamienIrving/ocean-analysis/blob/master/data_processing/calc_basin.py)
+Binning can be done by cloning the code from GitHub and then running the relevant Makefile.
+For example:
 
-#### Coordinates
+```bash
+$ git clone https://github.com/DamienIrving/ocean-analysis.git
+$ cd ocean-analysis/workflows
+$ make sf-raw-exp -f water_mass_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=historical SF_VAR=wfo BIN_FREQ=mon
+```
+
+The `MODEL` (see table below for model names)
+and `BIN_FREQ` (which can be `mon` for monthly binning or `yr` for annual)
+variables need to be provided for all targets.
+Other variables might be required depending on the target.
+Possible targets are:
+- `sf-raw-exp`: Surface flux binning for a particular experiment. The `EXPERIMENT` and `SF_VAR` variables are required.
+- `sf-raw-cntrl`: Surface flux binning for the piControl experiment. The `SF_VAR` variable is required.
+- `water-mass-exp`: Water mass (i.e. ocean volume) binning for a particular experiment. The `EXPERIMENT` variable is required.
+
+
+#### File coordinates
 
 The coordinates used in the data files include:
 - `year`: "year"
