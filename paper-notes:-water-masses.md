@@ -21,9 +21,7 @@ $ cd ocean-analysis/workflows
 $ make sf-raw-exp -f water_mass_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=historical SF_VAR=wfo BIN_FREQ=mon
 ```
 
-The `MODEL` (see table below for model names)
-and `BIN_FREQ` (which can be `mon` for monthly binning or `yr` for annual)
-variables need to be provided for all targets.
+The `MODEL` and `BIN_FREQ` variables need to be provided for all targets.
 Other variables might be required depending on the target.
 Possible targets are:
 - `sf-raw-exp`: Surface flux binning for a particular experiment. The `EXPERIMENT` and `SF_VAR` variables are required.
@@ -33,9 +31,17 @@ Possible targets are:
 - `surface-water-mass-exp`: Surface water mass (i.e. ocean surface area) binning for a particular experiment. The `EXPERIMENT` variable is required.
 - `surface-water-mass-cntrl`: Surface water mass (i.e. ocean surface area) binning for the `piControl` experiment.
 
-The `EXPERIMENT` can be `historical`, `hist-GHG` or `hist-aer`.
+Variables:
+- `MODEL` can be the models listed in the tables below
+- `EXPERIMENT` can be `historical`, `hist-GHG` or `hist-aer`
+- `SF_VAR` can be `wfo` or `hfds`
+- `BIN_FREQ` can be `mon` (for monthly binning) or `yr` (for annual)
 
-The `SF_VAR` can be `wfo` or `hfds`.
+Other useful make options:
+- `-n`: dry run (i.e. show the commands but don't run them)
+- `-B`: force make (i.e. regenerate the target even if it's up-to-date)
+
+e.g. `$ make water-mass-cntrl -B -n -f water_mass_analysis.mk MODEL=CAMS-CSM1-0 BIN_FREQ=mon`
 
 #### File coordinates
 
