@@ -64,6 +64,8 @@ The coordinates used in the data files include:
 
 #### File types/contents
 
+(`Oyr` and `Omon` in file names denote annual and monthly binning, respectively.) 
+
 `wfo-tos-sos-binned`
 - `wfo_tbin(year, tos, basin)`        "water_flux_into_sea_water_binned_by_temperature"
 - `wfo_sbin(year, sos, basin)`        "water_flux_into_sea_water_binned_by_salinity"
