@@ -21,6 +21,9 @@ $ cd ocean-analysis/workflows
 $ make sf-raw-exp -f water_mass_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=historical SF_VAR=wfo BIN_FREQ=mon
 ```
 
+(When you first clone the repo you'll need to update the `DATA_SCRIPT_DIR` and `VIZ_SCRIPT_DIR` variables at the top of `ocean-analysis/workflows/cmip_config.mk` so they point to wherever the cloned `ocean_analysis/data_processing` and
+`ocean-analysis/visualisation` directories are on your machine.)
+
 The `MODEL` and `BIN_FREQ` variables need to be provided for all targets.
 Other variables might be required depending on the target.
 Possible targets are:
@@ -113,6 +116,9 @@ $ git clone https://github.com/DamienIrving/ocean-analysis.git
 $ cd ocean-analysis/workflows
 $ make full-depth -f ocean_depth_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=historical BASIN=atlantic
 ```
+(When you first clone the repo you'll need to update the `DATA_SCRIPT_DIR` and `VIZ_SCRIPT_DIR` variables at the top of `ocean-analysis/workflows/cmip_config.mk` so they point to wherever the cloned `ocean_analysis/data_processing` and
+`ocean-analysis/visualisation` directories are on your machine.)
+
 Valid targets are `full-depth` (for the zonal mean depth changes) and `surface` (for the sea surface salinity).
 The `MODEL` and `EXPERIMENT` variables need to be provided for both targets,
 while the `full-depth` target also requires a `BASIN` variable which can be set to
