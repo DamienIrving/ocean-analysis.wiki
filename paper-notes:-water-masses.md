@@ -102,7 +102,7 @@ The coordinates used in the data files include:
 - `thetao_volcello_tsbin(year, so, thetao, basin)`  "sea_water_potential_temperature_times_ocean_volume_binned_by_temperature_and_salinity"
 
 
-### Sea surface and zonal mean salinity
+### Sea surface and zonal mean salinity (and temperature)
 
 The salinity / freshwater changes paper has a plot showing sea surface salinity trends
 (with a temperature percentile overlay)
