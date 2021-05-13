@@ -105,6 +105,7 @@ The coordinates used in the data files include:
 ### Sea surface and zonal mean salinity
 
 The salinity / freshwater changes paper has a plot showing sea surface salinity trends
+(with a temperature percentile overlay)
 as well as the zonal mean depth trends for the Atlantic and Indo-Pacific. 
 
 Surface and zonal mean depth data for each CMIP model (remapped to the same grid as the observations)
@@ -114,13 +115,13 @@ For example:
 ```bash
 $ git clone https://github.com/DamienIrving/ocean-analysis.git
 $ cd ocean-analysis/workflows
-$ make full-depth -f ocean_depth_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=historical BASIN=atlantic
+$ make full-depth -f ocean_depth_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=historical BASIN=atlantic VAR=thetao
 ```
 (When you first clone the repo you'll need to update the `DATA_SCRIPT_DIR` and `VIZ_SCRIPT_DIR` variables at the top of `ocean-analysis/workflows/cmip_config.mk` so they point to wherever the cloned `ocean_analysis/data_processing` and
 `ocean-analysis/visualisation` directories are on your machine.)
 
-Valid targets are `full-depth` (for the zonal mean depth changes) and `surface` (for the sea surface salinity).
-The `MODEL` and `EXPERIMENT` variables need to be provided for both targets,
+Valid targets are `full-depth` (for the zonal mean depth changes) and `surface` (for the sea surface salinity or temperature).
+The `MODEL`, `EXPERIMENT` and `VAR` (which can be `so` or `thetao`) variables need to be provided for both targets,
 while the `full-depth` target also requires a `BASIN` variable which can be set to
 `atlantic`, 'indo-pacific` or `globe` (which excludes the marginal seas). 
 
