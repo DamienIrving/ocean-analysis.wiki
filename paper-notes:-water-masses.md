@@ -125,6 +125,14 @@ The `MODEL`, `EXPERIMENT` and `VAR` (which can be `so` or `thetao`) variables ne
 while the `full-depth` target also requires a `BASIN` variable which can be set to
 `atlantic`, 'indo-pacific` or `globe` (which excludes the marginal seas). 
 
+To remap the corresponding surface heat (`hfds`) or freshwater (`wfo) flux,
+run the following (the `VAR` choices are `hfds` and `wfo`):
+```
+$ make all -f surface_flux_remapping.mk MODEL=ACCESS-CM2 EXPERIMENT=historical VAR=wfo
+```
+
+It will process the control experiment as well as the selected forced `EXPERIMENT`.
+
 ### Models
 
 All models listed below have archived the `thetao` and `so` variables
