@@ -123,7 +123,7 @@ $ make full-depth -f ocean_depth_analysis.mk MODEL=ACCESS-CM2 EXPERIMENT=histori
 Valid targets are `full-depth` (for the zonal mean depth changes) and `surface` (for the sea surface salinity or temperature).
 The `MODEL`, `EXPERIMENT` and `VAR` (which can be `so` or `thetao`) variables need to be provided for both targets,
 while the `full-depth` target also requires a `BASIN` variable which can be set to
-`atlantic`, 'indo-pacific` or `globe` (which excludes the marginal seas). 
+`atlantic`, `indo-pacific` or `globe` (which excludes the marginal seas). 
 
 To remap the corresponding surface heat (`hfds`) or freshwater (`wfo`) flux,
 run the following (the `VAR` choices are `hfds` and `wfo`):
