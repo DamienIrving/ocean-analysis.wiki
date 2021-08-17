@@ -40,7 +40,7 @@ Variables:
 - `SF_VAR` can be `wfo` or `hfds`
 - `BIN_FREQ` can be `mon` (for monthly binning) or `yr` (for annual)
 
-The workflow is configured for one particular run (e.g. `r1i1p1f1`), but you can hack that configuration by overriding the run at the command line (e.g. `ACCESS-ESM1-5_EXP_RUN=r12i1p1f1`).
+The workflow is configured for one particular run (e.g. `r1i1p1f1`) for each model and experiment combination, but you can hack that configuration by overriding the run at the command line (e.g. `ACCESS-ESM1-5_EXP_RUN=r12i1p1f1`).
 
 Other useful make options:
 - `-n`: dry run (i.e. show the commands but don't run them)
